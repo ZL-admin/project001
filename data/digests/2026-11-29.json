@@ -1,0 +1,945 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T05:58:34.716583Z",
+  "article_count": 133,
+  "important_events": [
+    "三星自研人形机器人确认将于CES 2027（2027年1月）全球首秀，采用折叠屏铰链技术赋能灵巧手，计划率先在自有工厂部署",
+    "宇树科技机器人身着水袖戏服杀进美国达人秀总决赛，中国机器人首次登上国际顶级娱乐舞台",
+    "开源鸿蒙社区发布具身智能操作系统RoboOH 2.0，国产机器人操作系统生态迈出关键一步",
+    "全球人形机器人工厂部署量奔向25000台，双足与轮式两种形态争夺工业标准主导权"
+  ],
+  "html": "<h2>🤖 具身智能 · 家政养老科技 全球日报 · 2026年11月29日</h2>\n\n<h3>🔔 昨日重要事件跟进</h3>\n<ul>\n  <li>【跟进】<strong>智元精灵G2获联合国工发组织奖</strong>：今日多家媒体跟进报道，上观新闻、广州日报等强调这是国产具身智能产线方案首次登上联合国国际领奖台，舆论热度持续发酵。<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE42dzA0Sk56SHloemU2dU9sZ1I1OFJrQ0xNdDlDd05QWnI5a0hlRDhqalR5NVNhZkhuQWRBTVNOMWhjeFhPeUgwUFFHZjBpRmJuU3JuVUkybEd0UQ?oc=5\">↗</a></li>\n  <li>【跟进】<strong>高盛\"卖出\"宇树科技</strong>：今日网友大规模反驳高盛逻辑，宇树同日发布\"身外化身V3.0\"遥操作系统（同步率99.8%），以技术亮相回应估值质疑。<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IdXJjYjZDMWN4NzZLWjZINEpPSXladnhqeEp6RHVEbmRwRHp3ek1kX2YtZUV3MXhNNVA1X1Y2eTNsaDJKQ1hTYm9tSU5DRlJvN2xYRmhrU2QydE4zM3lUYVJscw?oc=5\">↗</a></li>\n  <li>【跟进】<strong>特斯拉拟收购德国机床商EMAG</strong>：凤凰网科技、新浪网今日进一步报道，强调此举意在加强Optimus供应链掌控，特斯拉垂直整合战略意图明确。<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BeTI4N2R0UlJSZ0w2d3hvckJFMG5qVDlwWkJnY0wtZ1Y3NFNjU1VBSDJWMmw3b0pXYTdkTDZXZDJlNGNsbS1FdC1FTVg?oc=5\">↗</a></li>\n</ul>\n\n<h3>💡 今日洞察</h3>\n<p>\n  今日最值得关注的趋势有两条。<br><br>\n  <strong>其一，三星入局重塑竞争格局。</strong>三星确认将于CES 2027首秀自研人形机器人，并以折叠屏铰链技术应用于机器人灵巧手——这不是偶然的技术移植，而是消费电子巨头将成熟供应链优势平移至机器人赛道的战略信号。三星同时拥有芯片（Exynos）、传感器（ISOCELL）、显示铰链精密制造三张王牌，若整合得当，其制造成本和精密度可能对现有玩家构成降维压力。<br><br>\n  <strong>其二，人形机器人的\"商业化信号\"从Demo跳到交易。</strong>小鹏IRON在广州车展不仅完成无脚本主持、接待观众，更实际售出首台P7——这是一个极具象征意义的节点：机器人从\"展示工具\"变成\"销售员\"，从技术验证跨入商业闭环。宇树机器人登上美国达人秀总决赛，则是另一条文化渗透路径，软实力与硬技术双线并进。<br><br>\n  <strong>思辨性问题：</strong>当人形机器人既能卖车又能上达人秀，\"通用性\"的边界在哪里？行业正在用娱乐场景和销售场景证明机器人的\"有用\"，但真正考验其通用能力的家庭非结构化环境，依然是几乎无人攻克的难关。<br><br>\n  <strong>容易被忽视的深层规律：</strong>今日产业链报告（大摩48家名单、具身智能大脑蓝皮书、德勤出海报告）均指向同一方向——竞争重心正从\"身体\"（执行器、关节、结构件）快速上移至\"大脑\"（端到端模型、具身操作系统）。RoboOH 2.0、Any2Act等底层软件的密集发布，预示着下一轮壁垒将在软件生态而非硬件规格上筑起。\n</p>\n\n<h3>📌 今日要闻（3条最重要新闻）</h3>\n<ol>\n  <li>\n    <strong>[三星电子]</strong> 确认将于2027年1月CES全球首秀自研人形机器人，原型已向董事会展示，手部采用折叠屏精密铰链技术，计划率先在自有工厂部署。消费电子巨头正式入局，意味着人形机器人顶级玩家阵容再扩容，供应链与量产能力的竞争维度随之升级。\n    <br><a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5\">阅读原文 →</a>\n  </li>\n  <li>\n    <strong>[小鹏机器人 IRON]</strong> 在2026广州车展完成无脚本主持、现场接待并实际售出首台P7汽车，标志着人形机器人从技术Demo正式进入商业销售场景闭环；何小鹏同时宣布，中国市场交付后一个季度即进入欧洲市场，全球化提速。\n    <br><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4TDN2ZjNEVVJKcVE5T0phb1E5dlQ5MzdBVW9sWGpzV3VBOFhkTkpzVFJLQ1JTMXJUSWNGY1pIT2RUUHN4bWd1Vmo0YWh5R2FUa2lWUWdNWDRHWkczQkJYUFlORmx2bnNmaXZDX21xNjZ1UGZFcW5Cbmc?oc=5\">阅读原文 →</a>\n  </li>\n  <li>\n    <strong>[开源鸿蒙社区]</strong> 发布首个基于OpenHarmony打造的具身智能操作系统RoboOH 2.0，标志着国产机器人操作系统生态从零到有的关键跨越，有望成为国内人形机器人\"软件底座\"标准化竞争的重要变量。\n    <br><a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbmNCdkN4b1BsVEhmU2xycXo1eHpMN19MSWpSNjdYaEtnMU56MjgwMnhrS0lPUkNQNnNlYkxvTjN0VjVJQ21jTW1CUnV1SXlLNjI0V21aVGw?oc=5\">阅读原文 →</a>\n  </li>\n</ol>\n\n<h3>🦾 具身智能 · 人形机器人</h3>\n<ul>\n  <li><strong>小鹏机器人 IRON</strong>：广州车展实现无脚本主持、接待与售车首单，明年计划全球上市，出海欧洲提速。<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9taVhYTWlqLVpQNjFiSHAwU2tIXzMyVmZJZFVuNmE1cVdPNmtQRERjSkRqVXotU0xmLU9GMTNtOVZYSWhveVhnV2FwbTVUcGhSYWIzZG5kckQxWDQ?oc=5\">↗</a></li>\n  <li><strong>小鹏机器人 IRON</strong>：在小米展台将何小鹏认作雷军，算力\"被喊爆\"，何小鹏回应称正在扩容。<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFJCRDVwMERua1FZeW8taUFuV0dNb2ZWNlZpVm0wbm1vck5Ta05YWEs4YzZJS0FnWDU5a1FEbVh1MVdtUGNKMk5hUWdQNUNmYngyUlp4OXFVYVROZllZWVI3TWdtQ1BJX2RWcmUxZ0JXRUxqbEc4eXE0Wk9TMGQ1NQ?oc=5\">↗</a></li>\n  <li><strong>马斯克</strong>：在社交媒体点赞小鹏机器人，引发广泛关注。<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTNlckg1d25rWVNFQ1U1ZUFxNFZ4Ty1rNW5zSC1va3ZNYW5GV2VYZnd3eW5BM0dMVDRpbkFocWx2bmJJYlh6MF85UTVYUnFuVmtZYlRpMVdsRlBsaWpzR0dhdmFlc3k1UVdIUV9TcV9tR1ZiUzVCaUxGcFRLVFU2T3JRc21oSFBGalE?oc=5\">↗</a></li>\n  <li><strong>三星电子</strong>：自研人形机器人将于CES 2027首秀，手部采用折叠屏铰链技术，主打工厂场景。<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE85c3VGblp4TFU2THVDSmlXTkpqaGt5RVJOOXZoTXFOSGxrWEFlSy1oaDRiOGlrWkhzRkFuWnFUaE9EYXJkS0FuZ1p5R2w?oc=5\">↗</a></li>\n  <li><strong>宇树科技</strong>：机器人身穿水袖戏服亮相美国达人秀总决赛，惊艳全场但未夺冠，中国机器人文化输出首次登上国际顶级娱乐舞台。<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MbktBZ1BNR3JOSTJTV2hyaWFMRzhlVFNTUllTWFpRcDNvZFBDd3AyU0J4OFBRTzZNZ0gyM0o4bjl5VDYyUHBIRVp1OWkzZXduMkdnVFlqUVI?oc=5\">↗</a></li>\n  <li><strong>宇树科技</strong>：发布身外化身V3.0遥操作系统，最高同步率达99.8%。<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2Vk5xQlo3dTBEY0d4RzdxTTRmUWZzdVExRGNZN3Fjdk5GYVVQX3JXOGV3cDN4YTJaczRXbGN4RGQwSHJ5V090MnQ4ZUw?oc=5\">↗</a></li>\n  <li><strong>开源鸿蒙社区（RoboOH）</strong>：发布具身智能操作系统RoboOH 2.0，首个基于OpenHarmony的机器人OS正式落地。<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbmNCdkN4b1BsVEhmU2xycXo1eHpMN19MSWpSNjdYaEtnMU56MjgwMnhrS0lPUkNQNnNlYkxvTjN0VjVJQ21jTW1CUnV1SXlLNjI0V21aVGw?oc=5\">↗</a></li>\n  <li><strong>清华/港大/银河通用</strong>：联合发布Any2Act，将五类异构跨本体数据转化为\"视频提示词\"用于机器人策略学习，无需训进权重。<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBBR0JBRE1iTG5JbzJjcWNEWVdFejlzQXdYT2hCZlF2SUt0VVhvdEdnd2JDc1BBMXl4OUlzV2pIRUpCZ3BSQWNITUQxWEkwSGstNjdPM2lRUUZiSHAwUDFXa1o4cl9seEwwSEE0LU9GX084UkNC?oc=5\">↗</a></li>\n  <li><strong>小米汽车</strong>：发布世界模型2.0，打通生成与决策，同时赋能辅助驾驶与具身智能。<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1sMTBULTV5TG5UQTJJckxPYUpSQXFvNzJuRFdpMm1wRlN6TGc2WDFzVEY1VnlOU18tWW12d2t2QkxqOE16TV94cW5EUjROV0dObzVCa3Z5V3R1bVZEdWVjNVlSU1EwWnY3Z1ZmUzVudTB3QQ?oc=5\">↗</a></li>\n  <li><strong>沃尔沃</strong>：确认在比利时根特工厂培训AEON人形机器人，计划2027年中正式上岗生产线。<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tUURtRWlKbjlRMVpySUpmTjRzSmFDUVVRbXVTMWlEUnFVMFpLQk1STUUzLUVFVDJlRlk2ZXA2XzdMS1hkWkt3WXZDdlRUVGY2ZlEtSkg3dmc?oc=5\">↗</a></li>\n  <li><strong>2026人形机器人开发者大会</strong>：在北京亦庄举办，众擎开放大小脑生态吸引大量开发者聚集。<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdldOY1hDVktIX2hqU0tlZUk2TW1XSDdRZG9ENjdVZVZob3Znd3VWMnZVZUU4WXQwOEVnZUQ2cWV2Vm42WUI3U1p6cXFnQy1mRzFqSjhhVk1McHNUeTJNYnk1VnF2Y1F4LTg1V0pYS040?oc=5\">↗</a></li>\n  <li><strong>郑南宁院士</strong>：发布《机器行为与具身智能》报告全文，从学术权威视角系统阐述具身智能发展路径。<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNOXBpdnN3TUJBMXpmME9hMlhyWmxjRFZjZWV4M1RFdUU1VVJyTDZWSk5VRkh6LUV2M3loWUVLZkEtYjhjZENnNEtxNklGZXpXZ0dmd0JFOE9DVG4yN09LNUQyR0hCNVVlVjZ0WHBDeW9OQmdlVHRHZzJJeGMtUXJveXdmNFZ0eHJhU1o?oc=5\">↗</a></li>\n  <li><strong>大摩</strong>：发布中国人形机器人产业链48家企业全景报告，指出竞争重心从供应商转向\"大脑\"（AI企业），地平线位列三家大脑企业之一。<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV29GWGlkNEpINHE1UmpsYU1XNUphQVVfSi1YNjEyZ05PUFI5bXpRdG1vMXIwbGI4bUhvcHlNeG03YU9hbExfVGRoZjI4N1pqbmtfZHdZOU5ON3RRRlRMWkdhZS0tNnVKdWN6bUp2THZBd2hmbkdtSDd0U3ZGc3lxUXRaRmtqckRO?oc=5\">↗</a></li>\n  <li><strong>2026具身智能大脑产业蓝皮书</strong>：指出产业竞争已从\"身体竞争\"进入\"大脑竞争\"阶段。<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE43c3pwbGF5Sllac3p4SHY3WnhSNDhlaTBEWVZNWHNqcjlBbHJ0RU9NbkFwelFEQzgza1NkRDhhQzF0TmNpSGkzSEppWTJWTlJxaGlF?oc=5\">↗</a></li>\n  <li><strong>德勤</strong>：发布《2026年中国具身智能产业出海报告》，系统梳理中国机器人企业全球化路径与挑战。<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuMUU0dUdCcXBFYTgyTEVfQUdRMF9UVDh6Sk4wekU4TTVkZ3hULW5JOWxSQ0xFcTJOWUNEcWZCM3lkbGV6R1RzdUNmNVlnNHpjWkJN?oc=5\">↗</a></li>\n  <li><strong>韩国采购商</strong>：高交会上点赞中国人形机器人\"很漂亮，想买回韩国\"，国产机器人获国际市场认可。<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5pd05Pai0xNDhxbTBvMDBkVmhNc0tHd29Jcnhrb3MxdmJKQWFVZ0s1SERrQXNKbV9tOUtVbzdnM2lyUDBNWV9jaHM1Z0gxSGctaGFUbFJNRE03VVB5clM2OVl5RnFhVmNOa0ZJMlNfQ29FVmpyZTZVWXFWVUxHdw?oc=5\">↗</a></li>\n  <li><strong>璇玑动力</strong>：亮相高交会，以实战方案展示具身智能落地能力。<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjFFVXFWUFlnTmNYTjBDNUl1ekRzUnctQTM1N3Jnd0dhOUdTcFJ1RnFNOENiSUxYNXZYcWE2YVdIeEI3M082VkZpMzFYWDloN0RCMERpOWRjNlI2VXJjXzFzTWpHMmgzam9VRGhPZ19xNDF3WXNfbzRnWmc2M0p0c1JOaHV3cEViYUFHZS1aZndCbk1rengtNkNR?oc=5\">↗</a></li>\n  <li><strong>新华网</strong>：走进人形机器人出厂考核现场，揭示出厂检验流程标准化进展。<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQc0xCc1RxN2x6ZVBseTBmYmQyeURLdEtWM1RHb2pMR3ZMY2l6cjJXWEswbWR5aWVyWTdTWXJuNExYUTdiVnNyVkRIQ3pjN0JJLVpTYVBvdHVLdjVmN1ZvUnNtZ3JRVlpZblloZXJ0M3NOYUpnM1ZRdDlEemJKYUVzUFdR?oc=5\">↗</a></li>\n  <li><strong>汉高</strong>：发布报告，探讨功能性材料与粘合剂技术如何塑造人形机器人形态与功能。<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE84bk8tOEVPaGhhWmQ0THRZSFdoeEF1MmNBU2lVMkFYNElZYTZLX3lDc3ZoNTZWT2ZMd0RtcUJ1YmJJbFlBLVByTkJ6ZmxVT2o2Ujln?oc=5\">↗</a></li>\n  <li><strong>全球工厂部署</strong>：人形机器人工厂部署量奔向25000台，双足与轮式形态争夺工业标准主导权。<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9ISUpqc0xHVnB0cXNnZGlGRFFSZVQ1SjFkaFB4SUI3NE5oT0sycFpmR0t5TVpwVlJpdTg1ai1qdnNtWlNoVDUxVWVSSWg1dzZwd0s4aTZybEhFd1pSN3ZDb0I1bXQ2eW90MnViTFNLOXkzc1N2X3c?oc=5\">↗</a></li>\n  <li><strong>上纬新材</strong>：万台机器人下线，\"具身智能\"转型加速兑现，股价屡创新高。<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYmpFZ005Qk1tdXlac1BWa0hkbnZpTW01TUtBS1QwbU1NSmxQWUY5WDlldXhjUmFFbmFHM1liQkdwZmNLYmN2UF9WN2Y3Vms2UWxNc1VidmpxTVVJY19QdzdYcF9uTEw0V0dYMnZ4Vlo2QmROaHRhTFlBWC1JVWFkWVVhdlVZdGZJ?oc=5\">↗</a></li>\n  <li><strong>吉林省</strong>：举办具身智能产业研讨与人才对接活动，地方政府加速布局产业生态。<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NZmFrTzcwRWN6RXdQWFpmZ284VDdVUEhhR1EtM3dmbDIySXhnSWcxZEJoSEtYdmpLV0VsWDNobnNMZGdtVy1qTms4QjRTZE1oLUpURkY1b3dBSndIY2s3YnVR?oc=5\">↗</a></li>\n  <li><strong>Interesting Engineering</strong>：年终回顾Physical AI如何在2026年赋予机器视觉、触觉与常识推理能力。<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTi1UWjlSNDdoRHlPQXVQMUpQRl9Fbmp3OGZZRnpiMi1kVlpvOThCZWxjMmNNQXpFRW5pNkJMdVJOX1dsZ2Yzc2pzblRhZGNlSmFFYWxkb25MUGk1b3JIR1dyeTFDYmsyMDJtUzhjS3Y2T1QzbE1VU2laTDg0SmFqMzh0ckltZkQ0X2ln?oc=5\">↗</a></li>\n  <li><strong>朝鲜日报</strong>：评论韩国Physical AI战略忽视服务机器人领域，工业机器人占比过重。<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEd5dzNrNndfSjZKZ2NKZnN6U2dxX0xYUDE0RjJIOThNWVFIZEVVNGxTLXAtbUlNUU1xd25zamQwQWdTdkU4cndaR3F2UlNjVHJ4TkRncmxxaTdSQ1kzaEE2OWZmY1RGUmNMeDJ6Sm5ZOWNIeDZLdUxFMWRDNHFWNThkLWlKRHdT?oc=5\">↗</a></li>\n  <li><strong>优必选</strong>：董事长周剑\"珍惜做牛马时光\"言论再度引发舆论热议，折射人形机器人替代劳动力的社会焦虑。<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBtNmg1VW1rSkpTd1NiSFJhbGs5NWRNRUlzVFhUR1RNSmh1eFN2bGRJNnRyTkRDSmhkeVBOejY0VElXZi1FMWFJMTlIM1J5MEw3THUtSzJwalE1THl6M25DT0lxY05tUUFPOVBYa3RhbWcwM3RPdlVibA?oc=5\">↗</a></li>\n  <li><strong>香港数码政策办公室</strong>：推出\"Smart Silver\"计划，借助人形机器人提升长者数字素养，科技赋能银发群体。<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcmVxMXpkWjJzQ2EtclBsTWhOdE1leTNKSTl6QVpyOFk0M3ZNdjdZZmdyY0JVdEtWMEUyLXoyYlhWbUdXR2o4NWk5V0RnZndndmFvbnc5WHI0S1U0UXFfZDFxZWNoaVN1SmNWQmgxUVVkYS10akcxdHp0Q1p0bjR6d1UxQkp0bXMtX1d2c0haMVlqYnptZkxlWFkxems1eUNLSm92dEVlZHRDLVZNbW9GTm5OTjRoUE0tTlU5UDd5WVl6cUtXSUZtY24xcjFmRmFnTkQ2M0FFWmdsd3VmYWE4QmZORHRPMlhlOGNfUmYtdHprSGRid0xaUzZFNWY?oc=5\">↗</a></li>\n</ul>\n\n<h3>🏠 家政与养老科技</h3>\n<ul>\n  <li><strong>\"全能\"家务机器人</strong>：高交会首秀，可完成收纳、浇花等多项家务，全程自主无需遥控，明年计划量产。<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFB5TUxEcUpwcHpLcHoxY2dNMlhacGJBZWYxRld2S00tVzlTVnlTVFpUNFRYdTlhSUdDNWk1XzZjaHpaVGIxN2J0U29EU2RZVzZXaWlwSGEtM3Z4LVBzTFhkUVhyc08xSk9nTDRLY3dXX3pYYm9KdnN3LVEzTGM0QQ?oc=5\">↗</a></li>\n  <li><strong>养老机器人（广州老博会）</strong>：\"组团\"亮相，助力\"百岁人生\"，多款产品展示护理与陪伴功能。<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE40TUllTjBkOElabzZNbk1oUmNLQWVqd1pYV1dxRjJubm5nY3FFVHlIN0pzYjVEVjUyY3JSUXdHeERWT1pPeFpWekJSNDdsbHJCSEg1VUU3bzhXa1V2ck81MmFLaUlTUWNUb3BiV08tUTNxRTFaNDhHRnNRVQ?oc=5\">↗</a></li>\n  <li><strong>海港人寿</strong>：发布\"乐养宜家\"居家养老服务体系，探索保险+居家养老融合模式破解中国式养老困局。<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVh1aGcwN3dtMW1yanVoRzlnV2Frdkg4a1NKMXdOUGJ5clUtc2d6d2wtZU9aYld5a2xVc3FKbl9yMHZWTktKRW8xcHdKdkt6V2JQZU1sUDhnMmpQMExnNk03djhtZnFUZnAyS2o1ak80SzdBeFZQdHZKc0RiRGFkVExodjlnQU1JUVJNUw?oc=5\">↗</a></li>\n  <li><strong>广州首届社区养老创业大赛</strong>：51个创新项目角逐\"社区入场券\"，养老创新创业生态加速成型。<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVlzNzgzeElJYWhvNS1abzhPZnNOYXNIMVUwWjNDYkw1dWdWOWlsTzQtN09VOWdpTlFnZVpBRUd0R1dGYnBKVFE2cmZYT2UyVTJCSUJET2g3QTZacVpMUHRfR0ZSbzg0cjZYV25RRzUyR3RENHVjdGtNaWZhN3h5TXB2WW5xUkNMX3lVVlRkOA?oc=5\">↗</a></li>\n  <li><strong>眉山市中医医院</strong>：入选第二批全国医养结合示范机构，为全市唯一。<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE80LXlnMmNxd3dPLThmVlc2VU9pbHJSQXpPS0pER1BIZ1BlazVMUWNMR0k2TVNHa3dxZmdYeEh6NjgySG\n<div style=\"margin:28px 0;padding:18px 24px;background:#f0f7ff;border-radius:10px;text-align:center;\"><p style=\"margin:0 0 12px;color:#444;font-size:14px;\">对今日洞察有疑问？想深入探讨？</p><a href=\"https://claude.ai/new?q=%E6%88%91%E5%88%9A%E8%AF%BB%E4%BA%862026%E5%B9%B411%E6%9C%8829%E6%97%A5%E7%9A%84%E3%80%8A%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%C2%B7%E5%AE%B6%E6%94%BF%E5%85%BB%E8%80%81%E7%A7%91%E6%8A%80%E5%85%A8%E7%90%83%E6%97%A5%E6%8A%A5%E3%80%8B%E3%80%82%E6%88%91%E5%9C%A8%E4%BB%8A%E5%A4%A9%E7%9A%84%E6%97%A5%E6%8A%A5%E9%87%8C%E7%9C%8B%E5%88%B0%E4%B8%89%E6%98%9F%E7%94%A8%E6%8A%98%E5%8F%A0%E5%B1%8F%E9%93%B0%E9%93%BE%E6%8A%80%E6%9C%AF%E5%81%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%81%B5%E5%B7%A7%E6%89%8B%E2%80%94%E2%80%94%E6%B6%88%E8%B4%B9%E7%94%B5%E5%AD%90%E5%B7%A8%E5%A4%B4%E7%9A%84%E4%BE%9B%E5%BA%94%E9%93%BE%E4%BC%98%E5%8A%BF%E8%83%BD%E5%90%A6%E8%AE%A9%E5%AE%83%E5%9C%A8%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%B5%9B%E9%81%93%E5%BC%AF%E9%81%93%E8%B6%85%E8%BD%A6%E7%89%B9%E6%96%AF%E6%8B%89%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%8E%A9%E5%AE%B6%EF%BC%9F%0A%0A%E8%AF%B7%E5%B8%AE%E6%88%91%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90%E8%BF%99%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E7%BB%93%E5%90%88%E5%BD%93%E5%89%8D%E8%A1%8C%E4%B8%9A%E8%83%8C%E6%99%AF%E5%B1%95%E5%BC%80%E6%8E%A2%E8%AE%A8%E3%80%82\" style=\"display:inline-block;background:#0071e3;color:#fff;padding:10px 28px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:500;\">💬 与 Claude 深入探讨今日洞察 →</a></div>",
+  "articles": [
+    {
+      "title": "AgeClub全国领先的银发经济产业服务平台丨AgeClub - AgeClub",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rNWVGbUFzVWhJTEdtcjlYNU5TMjYyOFRQX0syUms0MjB4dzVVcU9iWXp0eTVwMFB3YnhqSlRhSjNTcU5sM0Rhb1VPODZ3YlNMUFZMQlJn?oc=5",
+      "source": "爱老网 AgeClub",
+      "published": "2026-11-28 04:54 UTC",
+      "summary": "AgeClub全国领先的银发经济产业服务平台丨AgeClub &nbsp;&nbsp; AgeClub"
+    },
+    {
+      "title": "双手用上折叠屏铰链技术！三星首款自研人形机器人明年1月亮相 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kNkp5VVJhb2owMl9fWVN2aTN6cVNRTzQxeTV5SEk0TXQ5aktxTXVOcHJxLV9BWVdzQVNDSlVyWmRkaldfY0lJSEF6N0U4VTR1N2xnWHgwaWQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 04:43 UTC",
+      "summary": "双手用上折叠屏铰链技术！三星首款自研人形机器人明年1月亮相 &nbsp;&nbsp; 驱动之家"
+    },
+    {
+      "title": "【大咖观点】何小鹏谈“IRON 人形机器人何时进入海外”：中国市场交付后一个季度，就会进入欧洲 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KbVpJb0xUSERTMVZqYjUtdWJvMlJtaHBVS19SamRaeFJGeTJYU2lMZ2VKWTFSaVlVckdPbDZMU2toWGJTbkZMOFYwejc1b2xJVU43Qmtkc3hoQzdQc25uc000STdhT0J5dGkyNnJpNHFrdw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 03:13 UTC",
+      "summary": "【大咖观点】何小鹏谈“IRON 人形机器人何时进入海外”：中国市场交付后一个季度，就会进入欧洲 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "秀我中国丨走进人形机器人的考核现场 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XT3h4dXd5UkxJcGxlYWxPRXlnWngwOEtpS3ZYU3lXRnd1QWQxMWoyenBNSUtVa1pFRE9DTHZxUWl1T1ZaQ05MT2NzbVFMR0R6Q19YN3R2OGJSeGJ1d3h0VmJENURXV05PMzlpNTMxdWNHM1ZKdnNVMkFOMVlGZw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 10:35 UTC",
+      "summary": "秀我中国丨走进人形机器人的考核现场 &nbsp;&nbsp; 新华网"
+    },
+    {
+      "title": "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控 - 凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BeTI4N2R0UlJSZ0w2d3hvckJFMG5qVDlwWkJnY0wtZ1Y3NFNjU1VBSDJWMmw3b0pXYTdkTDZXZDJlNGNsbS1FdC1FTVg?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 23:33 UTC",
+      "summary": "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控 &nbsp;&nbsp; 凤凰网科技"
+    },
+    {
+      "title": "【视频】小鹏人形机器人IRON，把“智能体”具象化了 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iRmJPVFpLZURsQWRyMFQwLUdtb0U3MmF1REl6WTdBaTNwc0VLNERNX1AwdGd1TVJJU09KT1dZY09CQjRweFJCUnlYb19faU5yRTQtZDJiVkFqZWM?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 12:59 UTC",
+      "summary": "【视频】小鹏人形机器人IRON，把“智能体”具象化了 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "大摩最新中国人形机器人产业链48家全景：大脑提速，供应商先受益 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV29GWGlkNEpINHE5UmpsYU1XNUphQVVfSi1YNjEyZ05PUFI5bXpRdG1vMXIwbGI4bUhvcHlNeG03YU9hbExfVGRoZjI4N1pqbmtfZHdZOU5ON3RRRlRMWkdhZS0tNnVKdWN6bUp2THZBd2hmbkdtSDd0U3ZGc3lxUXRaRmtqckRO?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 10:00 UTC",
+      "summary": "大摩最新中国人形机器人产业链48家全景：大脑提速，供应商先受益 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "汉高：塑造人形机器人的形态、功能与未来 - 电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84bk8tOEVPaGhhWmQ0THRZSFdoeEF1MmNBU2lVMkFYNElZYTZLX3lDc3ZoNTZWT2ZMd0RtcUJ1YmJJbFlBLVByTkJ6ZmxVT2o2Ujln?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 04:07 UTC",
+      "summary": "汉高：塑造人形机器人的形态、功能与未来 &nbsp;&nbsp; 电子工程专辑EE Times China"
+    },
+    {
+      "title": "秀我中国｜走进人形机器人的考核现场 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc0xCc1RxN2x6ZVBseTBmYmQyeURLdEtWM1RHb2pMR3ZMY2l6cjJXWEswbWR5aWVyWTdTWXJuNExYUTdiVnNyVkRIQ3pjN0JJLVpTYVBvdHVLdjVmN1ZvUnNtZ3JRVlpZblloZXJ0M3NOYUpnM1ZRdDlEemJKYUVzUFdR?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 03:26 UTC",
+      "summary": "秀我中国｜走进人形机器人的考核现场 &nbsp;&nbsp; 新华网"
+    },
+    {
+      "title": "瑞典沃尔沃汽车计划2027年在比利时工厂部署人形机器人 - 维度网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tUURtRWlKbjlRMVpySUpmTjRzSmFDUVVRbXVTMWlEUnFVMFpLQk1STUUzLUVFVDJlRlk2ZXA2XzdMS1hkWkt3WXZDdlRUVGY2ZlEtSkg3dmc?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:04 UTC",
+      "summary": "瑞典沃尔沃汽车计划2027年在比利时工厂部署人形机器人 &nbsp;&nbsp; 维度网"
+    },
+    {
+      "title": "三星自研人形机器人将于CES 2027首秀，主打“进厂打工”能力 - 凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85c3VGblp4TFU2THVDSmlXTkpqaGt5RVJOOXZoTXFOSGxrWEFlSy1oaDRiOGlrWkhzRkFuWnFUaE9EYXJkS0FuZ1p5R2w?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:35 UTC",
+      "summary": "三星自研人形机器人将于CES 2027首秀，主打“进厂打工”能力 &nbsp;&nbsp; 凤凰网科技"
+    },
+    {
+      "title": "韩国采购商点赞中国人形机器人：很漂亮，想买回韩国 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pd05Pai0xNDhxbTBvMDBkVmhNc0tHd29Jcnhrb3MxdmJKQWFVZ0s5SERrQXNKbV9tOUtVbzdnM2lyUDBNWV9jaHM1Z0gxSGctaGFUbFJNRE03VVB5clM2OVl5RnFhVmNOa0ZJMlNfQ29FVmpyZTZVWXFWVUxHdw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 07:50 UTC",
+      "summary": "韩国采购商点赞中国人形机器人：很漂亮，想买回韩国 &nbsp;&nbsp; 中国新闻网"
+    },
+    {
+      "title": "人形机器人出厂要过哪几关？走进考核现场一看究竟 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyZlBfaTRneHNkdUlhbUNfTENGR3VGdlc5eW14LU5YYjhOMWN2dU1wOG84VzRsSmJqaHd2Nlh6Sk1IWlp1Z3FsNEQxQnIyd1FNRjByOHpTQWVpTUZRX0E?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 13:29 UTC",
+      "summary": "人形机器人出厂要过哪几关？走进考核现场一看究竟 &nbsp;&nbsp; 京报网"
+    },
+    {
+      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了 - 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TWnV4NG5iVmg5ckU3a01wdmpDeVpIRHZJaWhLUHVST2NteVFCUi1jUmtMeHZrWGYtczhGdEZQZTU5bFdqRTVfWQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 11:00 UTC",
+      "summary": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了 &nbsp;&nbsp; 智源社区"
+    },
+    {
+      "title": "小鹏人形机器人IRON广州车展“上岗”，明年5款国际车型海外上市 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9taVhYTWlqLVpQNjFiSHAwU2tIXzMyVmZJZFVuNmE5cVdPNmtQRERjSkRqVXotU0xmLU9GMTNtOVZYSWhveVhnV2FwbTVUcGhSYWIzZG5kckQxWDQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 03:28 UTC",
+      "summary": "小鹏人形机器人IRON广州车展“上岗”，明年5款国际车型海外上市 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "金工量车｜人形机器人首次车展主持：小鹏IRON从技术Demo到商业场景的0→1信号 - 网通社",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnXzIwTkNEc2xHcFhfUmZkUmVpOEhQaEQyRl9senRqUDBnRkNjeUlJUVoybzVvakFJbXZOR0lxa19fVU5aVXRLcFRQczdMQlNiQWRxMWF4Vm5pXzA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 19:06 UTC",
+      "summary": "金工量车｜人形机器人首次车展主持：小鹏IRON从技术Demo到商业场景的0→1信号 &nbsp;&nbsp; 网通社"
+    },
+    {
+      "title": "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPclozemRBLXJOc0E4MlNjQ2ZFOEdmMEROUUo1YVNrbXlTaVdHb18zZG9PMDlvUWpYaHJZY0diaFo3d2xxMEw5cWZ4Sk5SOVF5RG1CQlVHeHV1all6NEktSGtETFdPeUJjbEJhSUNzdHdmNFk0Uk1Ud3JUQjFJRGR4ai1LNXpoaFhzc0pvbk5yaDhycldTQnJxektKa2c?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:30 UTC",
+      "summary": "三星明年1月推出首款自研人形机器人 计划先在自有生产基地投用 &nbsp;&nbsp; 新浪财经"
+    },
+    {
+      "title": "三星将于CES 2027首秀自研人形机器人 - DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iSzFtY3oxZU1fOWV0dUwtYlZxeGhXX1FVc0dqSWx0VUhza3QzSml2Qll6UnRJOXVVU096Y3M5NkRoa09rOHRJOUtFSTNsb1pNUVV4cXltcjdZc0t2U0E?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:39 UTC",
+      "summary": "三星将于CES 2027首秀自研人形机器人 &nbsp;&nbsp; DoNews"
+    },
+    {
+      "title": "三星电子计划于1月发布首款人形机器人 提供者 Investing.com - 英为财情 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MUXJZNm5kWkVYTmRDdG9jOGpub3NLbEFvcnhCMTAxUk9Jd0NCMGZLSDZvZHZWV0o5S3JUako1Z0FiUFN6Mmh6NGkyNXI1allna0RDTGdpeTRpVXljSG5OUS1HUlpsZkZubGc?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 04:19 UTC",
+      "summary": "三星电子计划于1月发布首款人形机器人 提供者 Investing.com &nbsp;&nbsp; 英为财情 Investing.com"
+    },
+    {
+      "title": "三星首款人形机器人亮相CES 2027 折叠屏精密技术赋能\"灵巧之手\" - 亚洲日报",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NeHhBQ2htMEpxTTVTLThNY2t4M3JCQ2JWaTFvQnN0ZkRfZnVZYmxxWTJYMk1DRnZqRlRjSENWT3p1a3lhY1VNSzh2b3lvZEV1WlljR0h2OV9oY1E?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:49 UTC",
+      "summary": "三星首款人形机器人亮相CES 2027 折叠屏精密技术赋能\"灵巧之手\" &nbsp;&nbsp; 亚洲日报"
+    },
+    {
+      "title": "穿戏服、甩水袖惊艳四方 宇树机器人杀进美国达人秀总决赛 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MbktBZ1BNR3JOSTJTV2hyaWFMRzhlVFNTUllTWFpRcDNvZFBDd3AyU0J4OFBRTzZNZ0gyM0o4bjl5VDYyUHBIRVp1OWkzZXduMkdnVFlqUVI?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 00:05 UTC",
+      "summary": "穿戏服、甩水袖惊艳四方 宇树机器人杀进美国达人秀总决赛 &nbsp;&nbsp; 驱动之家"
+    },
+    {
+      "title": "小鹏人形机器人IRON全球化上市在即，海外门店本地化服务迎来新机遇 - 网通社",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oUGxHWnhmSzBwdkRxejZVc2hBNHZDdU9wWXZ2UDNBdGkxUFJ3NDZXajRfSE0zb2FvWlZ3eGNTczZjeW1QY0tzbG81N08xVTYybVloMG1WUWgweDg?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 12:24 UTC",
+      "summary": "小鹏人形机器人IRON全球化上市在即，海外门店本地化服务迎来新机遇 &nbsp;&nbsp; 网通社"
+    },
+    {
+      "title": "2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdldOY1hDVktIX2hqU0tlZUk2TW1XSDdRZG9ENjdVZVZob3Znd3VWMnZVZUU4WXQwOEVnZUQ2cWV2Vm42WUI3U1p6cXFnQy1mRzFqSjhhVk1McHNUeTJNYnk5VnF2Y1F4LTg1V0pYS04?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 08:38 UTC",
+      "summary": "2026人形机器人开发者大会暨具身智能嘉年华在北京亦庄举办 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "三星人形机器人将亮相CES 2027 手部操控成亮点 - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81SHVqb0Q1dk9EVUpWUHNJcjF1QkkzSHVhYm5qS3BJNWhNSHpLYUoyY1BUY3ZvQTZlN2RtOHVTZ1dTdVpMRl8zMFN6cnk?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:37 UTC",
+      "summary": "三星人形机器人将亮相CES 2027 手部操控成亮点 &nbsp;&nbsp; www.itsdw.cn"
+    },
+    {
+      "title": "三星电子计划明年1月推出首款自研人形机器人_7x24快讯_新浪财经 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GOFZNaGZjMVU2RTNja1hUeUJkUG4zMklGRWdxLWxJN05YUUp4ZzRCb3hKazMzOEhEbVRBQkFBQ3JtX2ZrWkR3UnVaaw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:28 UTC",
+      "summary": "三星电子计划明年1月推出首款自研人形机器人_7x24快讯_新浪财经 &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "智元精灵G2产线方案斩获联合国工发组织“可部署解决方案奖” - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42dzA0Sk56SHloemU2dU9sZ1I5OFJrQ0xNdDlDd05QWnI5a0hlRDhqalR5NVNhZkhuQWRBTVNOMWhjeFhPeUgwUFFHZjBpRmJuU3JuVUkybEd0UQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 07:52 UTC",
+      "summary": "智元精灵G2产线方案斩获联合国工发组织“可部署解决方案奖” &nbsp;&nbsp; 上观新闻"
+    },
+    {
+      "title": "三星电子计划在 CES 首次公开展示人形机器人原型 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSk5ZZ3VrVUJWdWRyOVp4UktQbnVaRDdLVHJ0dzBILUlsRmJ4cjFDRkFkY2x2LUJVbXVvS1NDOEJnOWRPdWEzY0R2RkdrT01vTzlRemRwWlFSeGRhejF6cjRFdk81ejRmeHYtUVBDU3RWOFR1ZlBqNTU2VDhqaFNBQlZaUVRodDhNNjd3VEFsNA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 03:50 UTC",
+      "summary": "三星电子计划在 CES 首次公开展示人形机器人原型 &nbsp;&nbsp; Unite.AI"
+    },
+    {
+      "title": "小鹏机器人IRON车展卖车首单成交，从2024年特斯拉Optimus到今天的AI销售，人形机器人走进门店的历史轮回 - 网通社",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LcGdmSXlORk8xQVlSYzdBVFIxdnVtSTM2dVNmUnNoOHBzRlgta2lJVVZ2RmhONjVnc0hsSUlmV0prYUNIWFlyb1N2TWxxUmw2NXh5NURSQl84VWpF?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 18:27 UTC",
+      "summary": "小鹏机器人IRON车展卖车首单成交，从2024年特斯拉Optimus到今天的AI销售，人形机器人走进门店的历史轮回 &nbsp;&nbsp; 网通社"
+    },
+    {
+      "title": "#2026广州车展# 小鹏展台，人形机器人IRON才是流量担当[并不简单] ​ - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOekRLaWRPV0lBMmU1VUxMelNmNWRYUlFKMDVBNjFHamNBdVFwOXRmaHJ6N2dnMFBqaDlPWjlLZm96SU5adHVQbG53dmtaNlkxUGpNSjlJYUhKRUs2M0dpUm1FekFreUF6NFMyWklXdXVTOWVJQ3o1ZEVFUmRNRGEtcQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 09:18 UTC",
+      "summary": "#2026广州车展# 小鹏展台，人形机器人IRON才是流量担当[并不简单] ​ &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "2026广州车展：小鹏人形机器人上岗，技术与出海双向奔赴 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLUC1vVGZWa0hEMkQwT193TG1MeXhFYUZkZW1aa3VsSkJSMDFNN1RqZWkzR1IwOUh2RG8xOGJWTGx6ZXM2d2ZzeG9hSWEyTjJCV1VpZ1Q1ZjJ0MTg?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 08:57 UTC",
+      "summary": "2026广州车展：小鹏人形机器人上岗，技术与出海双向奔赴 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "人形机器人成小鹏汽车广州车展“主角” - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWV2TXFEV252c0xqN251XzRETUY1djNiTHdOM1RtcGZ4NTFydG1uUXJjNW9uYm5SUlpkVnlmbFJlT0RpVWRXSlVxVEE0eUtHaGcybWl0bV9ZRGRtOW1CTl9sSktZMmNUTE5EX1hBZkRPVVQ3aEh6U1RsVEg1MWZZMWxtYjY2alRk?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 08:46 UTC",
+      "summary": "人形机器人成小鹏汽车广州车展“主角” &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "何小鹏带IRON机器人到小米展台互动，回看2024年人形机器人上车热潮何其相似 - 网通社",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGbnpjcHhGVm9BR0lYUTRaYk9uLXdCNFpfMTVkWXJwR1BSWHR2Sm13YlRUTzdxT0ZBUU5ER1dYRHBjSjhzWFhxajZCNXF6dUYtSmUtUkxoX20tMUpi?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 04:32 UTC",
+      "summary": "何小鹏带IRON机器人到小米展台互动，回看2024年人形机器人上车热潮何其相似 &nbsp;&nbsp; 网通社"
+    },
+    {
+      "title": "会演讲能接待，小鹏 IRON人形机器人有点意思 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYlRHVDN0blZ5Qm9BNjQ0ejVLbVZoRy1zTkk0UGpyUTFMVmI2akRtMDBaYzg0SWIta09EcFN5WUN1dlhyallDYThtX0FKMmQ2cHkyN0NKUVFKeVU?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 11:43 UTC",
+      "summary": "会演讲能接待，小鹏 IRON人形机器人有点意思 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "【视频】人形机器人IRON登台2026小鹏科技日 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jQklGVGdCNW0tcC0yWW04WHl2V0pKU3NJeVY2S0hNQXVlU2ZNTUt4Vk5WUFFCdmRWR2NKRER1OFQwTUlJbG5nc3M2VzlMS0R1Z2RzUzBqSHJhSFE?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 09:53 UTC",
+      "summary": "【视频】人形机器人IRON登台2026小鹏科技日 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "小鹏亮相2026广州车展：高阶通用人形机器人IRON正式上岗并登台演讲 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHkwWmpzMmlRckZwSXBFNW5BUWc3Y2tzRkEtTkxzWGtGSkpNempyS1NfRWl0ZnZxdGpHbl96NGtlZUlnS2xRUUpYNWZ6bDFtd2hJd25EZ293M0I1SWdJZ1dfNldqdElUTXZQLUlVTUJJeVZzR2M5eVhJeE5CM2hfR0NRMGxIeUdFRFY2UElR?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 05:03 UTC",
+      "summary": "小鹏亮相2026广州车展：高阶通用人形机器人IRON正式上岗并登台演讲 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55bVBJOXBzSFNLb2dCcDB0Y1FKaENoQzk0Q2FFdDhLUm8zaG5laUdBWExKb0ZnR3VSYzVjSTMxMHFfQ0ozUFNmWHQ3RFcwcXkxR3pJZUpOQUtOdDRjc2VwQWtYZGJRNzAwZEN5ZUdDem4?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 23:27 UTC",
+      "summary": "特斯拉拟收购德国机床制造商Emag，加强Optimus人形机器人供应链掌控 &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "【视频】广州车展名场面！小鹏人形机器人IRON“无脚本”实战上岗 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qb3pBeUY5ZFR5aXFCNko5eGRpNm03RHBhaTAxZGxQamRBaURBMm9RdkdDYWs5dkJQdkE3ZjhzTGk3WXlrcERQVmZfZnJpdjZBNEFSaEVKYXdJQ1U?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 12:01 UTC",
+      "summary": "【视频】广州车展名场面！小鹏人形机器人IRON“无脚本”实战上岗 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "三星电子首款自研人形机器人将于2027年CES亮相 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdEdVd0NYMVFLVmdqSDBVQmxmUldYVnVUYTMtTWhZMjdZbW9wY0ZFb2Z6T1prYzJUWFlXT3ppTXVQbU1NMU1BOHJDaWl0a2lkeWlTaVM0RHJhcXpoLWJ2bHN4VlI4V1lUU0ZadWJzZGd3RE9Pand0bjdycXQ0X0VubThWRzN1bE9xNUZpRFFJd0YzN0puYkR3Q0JwbmhRV3NhdlU5UlV1WHJJRnpa?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 01:35 UTC",
+      "summary": "三星电子首款自研人形机器人将于2027年CES亮相 &nbsp;&nbsp; 富途牛牛"
+    },
+    {
+      "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期 - 华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iMERpN1pCWUU3LUt0QlNZZGJhbm9aZ1NCbndtd3Z0Wm00N2duT1l2VDljbEFyUDJPSHlFNzJSUjJnUGJraFBxUnRRRVNGVDcxaXlJ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 05:10 UTC",
+      "summary": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期 &nbsp;&nbsp; 华尔街见闻"
+    },
+    {
+      "title": "三星首款人形机器人将迎CES首秀：原型已向董事会展示，1月公开亮相 - 区块周刊BlockWeeks",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1GOVNqRVZCZ09yaHZhb2VRVS0wb2wtdXBsOGN4ZV8zX0lqWE1WXzJWckphOHRhX0hYQkdGaW1DS1VOaVJGTlQtODBB?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 03:58 UTC",
+      "summary": "三星首款人形机器人将迎CES首秀：原型已向董事会展示，1月公开亮相 &nbsp;&nbsp; 区块周刊BlockWeeks"
+    },
+    {
+      "title": "2026广州车展|小鹏人形机器人上岗，技术与出海双向奔赴 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwUHo3R0g4SHJPaVFGempkUVJ0ZS1odnhJeUtucVBvQm45R1dnWjAtUGtwaldUN0R4ODJudjl4aDVzM05qTGRRM0RlbTFhbHNyUGdBRlMwTGxPejF4ZGhDT195WWM5SHQ3b1VNN3pGNVdqSVpCSVFEQQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 03:53 UTC",
+      "summary": "2026广州车展|小鹏人形机器人上岗，技术与出海双向奔赴 &nbsp;&nbsp; 新浪财经"
+    },
+    {
+      "title": "2026广州车展：小鹏人形机器人IRON首次公开亮相 多款车型亮相 - 太平洋汽车",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uNVBzaXF3NDJmb1JmTjJzT29HZXk5aVlqVWgtMlROQzJLVUpNQXJqRDlmcmxSbjYzc29YU0R4bjNEMmN5TERSaW10QkZyOXl0YXBwa3J5a1o5bDNLM3FEcg?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 04:50 UTC",
+      "summary": "2026广州车展：小鹏人形机器人IRON首次公开亮相 多款车型亮相 &nbsp;&nbsp; 太平洋汽车"
+    },
+    {
+      "title": "小鹏IRON在车展上岗，车企为何开始布局人形机器人？ - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ycVhFY2xkb21SRy00RDJVNVRYUGRaR25kZWEtTFExbmdTX2dkVk0wbkNCV0xnbHp5enQ0cGVYdWZsYmpheW81Wm0xMFdtaEpnV3pQSXdGVFI1OXM?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 03:54 UTC",
+      "summary": "小鹏IRON在车展上岗，车企为何开始布局人形机器人？ &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "宇树机器人杀进美国达人秀总决赛 中国团队首秀惊艳 - 中华网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iaVFaWlJkTG1FMVo1ZDJucEduMWw0X1F4ZmVlWkNxVXY0c05HUEhsMHVVRVFULS12ZXEtQUd2VXZIZkpYSndJRl96S1NxOHdVWWp0VHpkQ0lCVXVKRXgxNDRWZDZ0eW93R0F5cTBtakE?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-29 02:36 UTC",
+      "summary": "宇树机器人杀进美国达人秀总决赛 中国团队首秀惊艳 &nbsp;&nbsp; 中华网"
+    },
+    {
+      "title": "广州车展来袭，小鹏带来了高阶通用人形机器人IRON？ - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZTRaTVgwdzVHOVYtOWJfSUs2eE5VZG1VRFFRNTV3elB2RzFuY3pqd3pvSlo0bW9rVER4RUR0bjJoRDY4WmlUc2pXQmViOVVSQy1xVE9FREY3cU0?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 03:59 UTC",
+      "summary": "广州车展来袭，小鹏带来了高阶通用人形机器人IRON？ &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "小鹏人形机器人展台实战上岗2026广州车展，计划2027年全球上市 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWmtxakE4VlN1aGQ2YjU2OHBDN01hRHowbVRVZTR6OS1YdGMxdlRpOHVmNVh1dll3enJsbjN4UlBoVkEtMFgxNllWSXlpS1phRkE?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-11-28 09:38 UTC",
+      "summary": "小鹏人形机器人展台实战上岗2026广州车展，计划2027年全球上市 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "首个开源鸿蒙社区打造的具身智能操作系统RoboOH正式发布 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbmNCdkN4b1BsVEhmU2xycXo1eHpMN19MSWpSNjdYaEtnMU56MjgwMnhrS0lPUkNQNnNlYkxvTjN0VjVJQ21jTW1CUnV1SXlLNjI0V21aVGw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 10:01 UTC",
+      "summary": "首个开源鸿蒙社区打造的具身智能操作系统RoboOH正式发布 &nbsp;&nbsp; 驱动之家"
+    },
+    {
+      "title": "做好一件小事，才是具身智能的真考验 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSjUtSW5JOHkzS2cxbzRmajdDVmVKS0FLYV8taHhYcjJ1WlE1RXZRbDgwaFJDU3ZRYnhJbzdTZ1NmQVd5TnhmR0ZIbDBSdTg3V1k2SUhycGZnZjV1WllWbFhvZm9JNGZhMllmaXVodEZyS2lzMkVKUzB0N2lXalIybkxXZnpndGdZOVBF?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 15:33 UTC",
+      "summary": "做好一件小事，才是具身智能的真考验 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "2026具身智能大脑产业发展蓝皮书：从“身体竞争”到“大脑竞争” - 电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43c3pwbGF5Sllac3p4SHY3WnhSNDhlaTBEWVZNWHNqcjlBbHJ0RU9NbkFwelFEQzgza1NkRDhhQzF0TmNpSGkzSEppWTJWTlJxaGlF?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-29 04:07 UTC",
+      "summary": "2026具身智能大脑产业发展蓝皮书：从“身体竞争”到“大脑竞争” &nbsp;&nbsp; 电子工程专辑EE Times China"
+    },
+    {
+      "title": "万台机器人下线、股价屡创新高，上纬新材“具身智能”转型加速兑现 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYmpFZ005Qk1tdXlac1BWa0hkbnZpTW01TUtBS1QwbU1NSmxQWUY5WDlldXhjUmFFbmFHM1liQkdwZmNLYmN2UF9WN2Y3Vms2UWxNc1VidmpxTVVJY19QdzdYcF9uTEw0V0dYMnZ4Vlo2QmROaHRhTFlBWC1JVWFkWVVhdlVZdGZJ?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 05:03 UTC",
+      "summary": "万台机器人下线、股价屡创新高，上纬新材“具身智能”转型加速兑现 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "具身智能汽车全域安全 - 东风汽车集团有限公司",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBUEcxNUktSVYtRktTMjhIQkpDc2hpUFhPVU1LbnphaDVMTFJGN0lqYkxUeHBUYnU5aVJPOUxKRlgwaWxyVmF6OEtLS1B6ODNrRkhwYTRZTjYtdy1LTWc?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 11:51 UTC",
+      "summary": "具身智能汽车全域安全 &nbsp;&nbsp; 东风汽车集团有限公司"
+    },
+    {
+      "title": "“梅西”都来了？具身智能机器人在高交会现场开运动会 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5TXhqY3dlM1JROFRqRU9OR05jX2tmak9WZTV4ckhiZHV5d0RneFdCQWxWTVA3cDA3OHpWSmlUY09kTGZLVEpwUWJURzM0NkFrQlV1V0FySm9WWW8xSXgwekNJR0t5dkpkbkp0NGZYcXRpZkx1aUt3NDhB?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 04:16 UTC",
+      "summary": "“梅西”都来了？具身智能机器人在高交会现场开运动会 &nbsp;&nbsp; 中国新闻网"
+    },
+    {
+      "title": "“具”才引智“身”赴未来吉林省具身智能产业研讨与人才对接活动在长春举行-中国吉林网 - cc.cnjiwang.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NZmFrTzcwRWN6RXdQWFpmZ284VDdVUEhhR1EtM3dmbDIySXhnSWcxZEJoSEtYdmpLV0VsWDNobnNMZGdtVy1qTms4QjRTZE1oLUpURkY1b3dBSndIY2s3YnVR?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 05:22 UTC",
+      "summary": "“具”才引智“身”赴未来吉林省具身智能产业研讨与人才对接活动在长春举行-中国吉林网 &nbsp;&nbsp; cc.cnjiwang.com"
+    },
+    {
+      "title": "德勤：2026年中国具身智能产业出海报告 - 电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuMUU0dUdCcXBFYTgyTEVfQUdRMF9UVDh6Sk4wekU4TTVkZ3hULW5JOWxSQ0xFcTJOWUNEcWZCM3lkbGV6R1RzdUNmNVlnNHpjWkJN?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-29 04:07 UTC",
+      "summary": "德勤：2026年中国具身智能产业出海报告 &nbsp;&nbsp; 电子工程专辑EE Times China"
+    },
+    {
+      "title": "从固尔琦布局看具身智能的产业机会 - 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanB0bGZsYm14TWRFNW5yWEJXTm5OQW1GUkZ0SnRKRXE4dUJReWVXaVU4cFZfUEpsNTlLMlR0WW9hOGJlR0dWZEtjcmFzc0VKRkhnd3lvMWRoVElvX3BoN1diZmhTdFJhNTI3MVpqektmU2hZLXU1U2I3ckpSU2MxTw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 07:21 UTC",
+      "summary": "从固尔琦布局看具身智能的产业机会 &nbsp;&nbsp; 经济参考报"
+    },
+    {
+      "title": "“中国科技第一展”高交会开幕 璇玑动力以实战方案展示具身智能落地能力 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjFFVXFWUFlnTmNYTjBDNUl1ekRzUnctQTM1N3Jnd0dhOUdTcFJ1RnFNOENiSUxYNXZYcWE2aFdIeEI3M082VkZpMzFYWDloN0RCMERpOWRjNlI2VXJjXzFzTWpHMmgzam9VRGhPZ19xNDF3WXNfbzRnWmc2M0p0c1JOaHV3cEViYUFHZS1aZndCbk1rengtNkNR?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 07:52 UTC",
+      "summary": "“中国科技第一展”高交会开幕 璇玑动力以实战方案展示具身智能落地能力 &nbsp;&nbsp; 新华网客户端"
+    },
+    {
+      "title": "锚定物理AI赛道 发布具身智能硬核成果 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVBOYmhKMDBPeEVkLTByWTlxck9nQTBLMzFGNFNtUWNKUU9GUUlYVG9JbklwYVdheTBBTmJyUldaeFliU2RBc0o2aDBGa3lkZUVaeldlZnlVY2pqWVZhaDZ1M3hNQjJPbDRaRUNRUlBadU02SzA1VzJRWkJONlRXVA?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 14:37 UTC",
+      "summary": "锚定物理AI赛道 发布具身智能硬核成果 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "郑南宁院士《机器行为与具身智能》 | 报告全文 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOXBpdnN3TUJBMXpmME9hMlhyWmxjRFZjZWV4M1RFdUU5VVJyTDZWSk5VRkh6LUV2M3loWUVLZkEtYjhjZENnNEtxNklGZXpXZ0dmd0JFOE9DVG4yN09LNUQyR0hCNUJVZVY2dFhwQ3lvTkJnYVR0R2cySXhjLVFyb3l3ZjRWdHhyYVNaVA?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-29 02:42 UTC",
+      "summary": "郑南宁院士《机器行为与具身智能》 | 报告全文 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "联合国工发组织颁发“可部署解决方案奖”，中国具身智能产线方案入选 - 广州日报新花城",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRGF0dlBLdTlHc3ZodXEyVmdfdXhzMEpzQVpneG0wYzhsazg3aW5qTi0wZ083ZGh5dWgtVGdGLVZXbFFXMUZNMDhWQTRuMWtXRUxtQWxpZ0V1QTM3YnNzb3I2Y1FRU1FzeGxueERLTlE1NXIzQ1k0MHhtTUNFMnhEMTgwc1lYVWg0bWc?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 04:13 UTC",
+      "summary": "联合国工发组织颁发“可部署解决方案奖”，中国具身智能产线方案入选 &nbsp;&nbsp; 广州日报新花城"
+    },
+    {
+      "title": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODlxeEcyWkdzWjlTTEpiY0VJalhBSVR0QmNKWWYxLWJFSFhjckwxWTFqd0ZmaUVhTUhnUTZRNVc3a2JPVmNjUUYxekFGLVhRMmQwOWg2Q0VQRHdYOVJjeUowTEw0MTV5djNjNzZzb3FaWDdWZjJKMUE3RUFLSmF4ZnIwNWsycnhqaW5oNXo5aUpkTWJ4?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 11:41 UTC",
+      "summary": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "见证中国力量！国产具身智能方案登上联合国国际领奖台 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXF4c0pEb2hVNnZKTFVnYnozMmEyQmtkYml0R2VHdzZGWE9rWDlneUdzcjM3QlBMM2ZxV1NUazNUeDkzeUtKTTd0MFZheko4SEFJeDBUdmRqZlVtRFU1eVVubTdJVFM1ak4zNUpKSnlxa09XUHNHZjloNHVSemZDZnh3WmhsUlFjNENGRw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 04:42 UTC",
+      "summary": "见证中国力量！国产具身智能方案登上联合国国际领奖台 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "开源鸿蒙RoboOH 2.0具身智能系统发布 - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOZ3o1V3lFY3FPZmZ6TVlHQjBvdFpzbHROc2Q5Zm5KTnE5WFVpUElTejhrZ0ctLWxvaG4yMmJ1ZE85amJmZ21jN2Nhc28?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 11:06 UTC",
+      "summary": "开源鸿蒙RoboOH 2.0具身智能系统发布 &nbsp;&nbsp; www.itsdw.cn"
+    },
+    {
+      "title": "首个开源鸿蒙社区具身智能操作系统RoboOH 2.0正式发布 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzZ1ZDloSklxa2FSWWdDa1JMY3dxY1d4c1FkanhUVFgwYzR0VENPQ19GUWFpZkpQMzZvRnZVLU1WQ3JGN3JhbzZXaURtSkI3VGtwTlM4MFhMbEo0blpydDg4QUxVZnBTeDJzRngyZ1lFckhfSUJQVXljb2dUNnFRWWwwaHVDNVRl?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 16:27 UTC",
+      "summary": "首个开源鸿蒙社区具身智能操作系统RoboOH 2.0正式发布 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "科学馆具身智能展厅拟下月试运 - TDM",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeFRxby1jUkV2azJQOEo3czdWUVhUVHZUb2tUVUpOcGNQVEZ2Mm5ZYTAtek9USnF6SUxKdnJMWDAxN3JydFNvN0pBcGNOX3UwSDBmRXVSazJMUTJ5QTIxa0pNdVFfbUxQTVk3X1BSOGJfUmtWVXcwakZ5cWNhUm9FOWRZZw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 09:15 UTC",
+      "summary": "科学馆具身智能展厅拟下月试运 &nbsp;&nbsp; TDM"
+    },
+    {
+      "title": "小米汽车世界模型2.0发布：打通生成与决策，赋能辅助驾驶与具身智能 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sMTBULTV5TG5UQTJJckxPYUpSQXFvNzJuRFdpMm1wRlN6TGc2WDFzVEY5VnlOU18tWW12d2t2QkxqOE16TV94cW5EUjROV0dObzVCa3Z5V3R1bVZEdWVjNVlSU1EwWnY3Z1ZmUzVudTB3QQ?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 12:57 UTC",
+      "summary": "小米汽车世界模型2.0发布：打通生成与决策，赋能辅助驾驶与具身智能 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15MktWcktQU1dNTVAwQWZQeVl6R3NUaFlVNVhXR3lNYVl4T2E5OEhzTldtMG5CWk5pcjdOclNBQ20wakl3cm9EYm02MW1IYmxUOGVUMXpSZldSRWJiZzA3YzFKaTM2NHI0ajhEUEVvWlUtV0hzYmFWNG9FbVlsdHM?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 10:46 UTC",
+      "summary": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布 &nbsp;&nbsp; 新浪财经"
+    },
+    {
+      "title": "2026青岛国际能源盛会圆满落幕｜量子智能，以具身智能守护能源安全 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbFhIVEw5RC1lcmY1Q2RLd2dSLUgxczlUZ0d1OFUtX2kzMnY3UXJ0c1FOblZCWGtoUkc0eVFwSGpkWVROT21zWDBvcGl0eEl0YThxVkxFWlFOMFRhck5SZU9JMjJkekcxa0hFZTY1cnY2M0U2Y0JXNjZNRElFcXBZUXdHdVkwMkMz?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 12:40 UTC",
+      "summary": "2026青岛国际能源盛会圆满落幕｜量子智能，以具身智能守护能源安全 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "开源鸿蒙发布具身智能操作系统RoboOH 2.0 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oa0JsM0c4a29aNFlIOWJZZjF6OTV6Wi1zUWdfVFJkMHE0cWVOa1lhbFhTbF9xdHBFUHFpMTR1bzY0QkV3NDdzbjlBS3FzZDg?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-11-28 10:22 UTC",
+      "summary": "开源鸿蒙发布具身智能操作系统RoboOH 2.0 &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "优必选董事长周剑曾说打工人“珍惜做牛马的时光” 当时争议很大 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtNmg5VW1rSkpTd1NiSFJhbGs5NWRNRUlzVFhUR1RNSmh1eFN2bGRJNnRyTkRDSmhkeVBOejY4VElXZi1FMWFJMTlIM1J5MEw3THUtSzJwalE1THl6M25DT0lxY05tUUFPOVBYa3RhbWcwM3RPdlVibA?oc=5",
+      "source": "Google News: 宇树优必选傅利叶智元",
+      "published": "2026-11-29 03:35 UTC",
+      "summary": "优必选董事长周剑曾说打工人“珍惜做牛马的时光” 当时争议很大 &nbsp;&nbsp; 新浪财经"
+    },
+    {
+      "title": "宇树机器人亮相美国达人秀总决赛 身披水袖未能夺冠 - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2dDhkVXE3aldmQ3FrTkJ1YXRmUEZXSGlWSVI5MXMwNGJyeXU2d3A0YUlhdHBjWkdVMTRNQTlvVUFGNWk1amYtWGwtN0I?oc=5",
+      "source": "Google News: 宇树优必选傅利叶智元",
+      "published": "2026-11-29 02:09 UTC",
+      "summary": "宇树机器人亮相美国达人秀总决赛 身披水袖未能夺冠 &nbsp;&nbsp; www.itsdw.cn"
+    },
+    {
+      "title": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期。网友反驳 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IdXJjYjZDMWN4NzZLWjZINEpPSXladnhqeEp6RHVEbmRwRHp3ek1kX2YtZUV3MXhNNVA1X1Y2eTNsaDJKQ1hTYm9tSU5DRlJvN2xYRmhrU2QydE4zM3lUYVJscw?oc=5",
+      "source": "Google News: 宇树优必选傅利叶智元",
+      "published": "2026-11-29 01:11 UTC",
+      "summary": "高盛首次覆盖宇树给予“卖出”评级：股价已提前透支未来十年的增长预期。网友反驳 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "宇树发布身外化身V3.0 最高同步率99.8% - www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2Vk5xQlo3dTBEY0d4RzdxTTRmUWZzdVExRGNZN3Fjdk5GYVVQX3JXOGV3cDN4YTJaczRXbGN4RGQwSHJ5V090MnQ4ZUw?oc=5",
+      "source": "Google News: 宇树优必选傅利叶智元",
+      "published": "2026-11-28 14:18 UTC",
+      "summary": "宇树发布身外化身V3.0 最高同步率99.8% &nbsp;&nbsp; www.itsdw.cn"
+    },
+    {
+      "title": "高盛首次覆盖宇树即“卖出”：股价已提前透支未来十年的增长预期 - 币界网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vOWRWWk96SmhjSmd5ZTYybWxyX1BpODg4M0kyaG9NZHdSODFIaFlFN2FoeDBQYkRxYlVodm9vWXQtNm05ZTR0bFBSQjZkRGY0RGt5eVlPNGxmRjlpMWpj?oc=5",
+      "source": "Google News: 宇树优必选傅利叶智元",
+      "published": "2026-11-28 05:35 UTC",
+      "summary": "高盛首次覆盖宇树即“卖出”：股价已提前透支未来十年的增长预期 &nbsp;&nbsp; 币界网"
+    },
+    {
+      "title": "异构数据一定要「训进权重」？清华、港大、银河通用联合发布Any2Act：五类跨本体数据都变成「视频提示词」 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBR0JBRE1iTG5JbzJjcWNEWVdFejlzQXdYT2hCZlF2SUt0VVhvdEdnd2JDc1BBMXl4OUlzV2pIRUpCZ3BSQWNITUQxWEkwSGstNjdPM2lRUUZiSHAwUDFXa1o4cl9seEwwSEE0LU9GX084UkNC?oc=5",
+      "source": "Google News: 银河通用开普勒逐际星动",
+      "published": "2026-11-29 04:18 UTC",
+      "summary": "异构数据一定要「训进权重」？清华、港大、银河通用联合发布Any2Act：五类跨本体数据都变成「视频提示词」 &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "蛰伏六年，小鹏机器人走过漫长的季节 - 机器人大讲堂",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9obmI4cWMyZ09BY1FrQTBER01VOEwxaWZFWkNpVm1xcGxjejF6SmdnbXZyMk1wekthTkFNa2ZPLTl4WXhVTXRxek1pNnRfUQ?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 04:47 UTC",
+      "summary": "蛰伏六年，小鹏机器人走过漫长的季节 &nbsp;&nbsp; 机器人大讲堂"
+    },
+    {
+      "title": "小鹏机器人拎麦开场，巴黎过招FSD！「超级大脑」蒸馏上车 - 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hdVN4UVVQS1JHbEhyU21NY1ZVT2x5M01pZ3I5eTBJN2dSUlp2Q05veG04NDFhdXRlVEtvbUlCUllwWHhmNnBZZA?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 12:00 UTC",
+      "summary": "小鹏机器人拎麦开场，巴黎过招FSD！「超级大脑」蒸馏上车 &nbsp;&nbsp; 智源社区"
+    },
+    {
+      "title": "采访小鹏机器人Iron，问1000万和50万以内好车及辅助驾驶方案看法 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVTNLejlFRlJYazF6MEdqQWNkUWV6VHExREt1SkxGaG5ZcFEwenVlelZSMUtxWFZMdnBBUGFTUmY2aTJmU01nNks0UGRSSWhVbWEtejg0ajUtRTBsTGFsNWR5Yy04QWhvdlB4NjFoNWEwWFlWZEdfTTEtVDRwaVJoVw?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 15:19 UTC",
+      "summary": "采访小鹏机器人Iron，问1000万和50万以内好车及辅助驾驶方案看法 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "小鹏机器人小铁与观众击掌，无遥控时代将至 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VdGs2c2ZZNmhic1NkNnFKb1FXdnN6MHlfSDF1dGhNWGQya185TlUtS2lDSzNrRHVSdUxaZFhHQTI3cWlMQUF6M0R4dU1DUjRyU0Fta1h1RmdNVDh5SDBfQjFPVF9XTGlwN3RCLXJiUzVQeDQ?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 09:48 UTC",
+      "summary": "小鹏机器人小铁与观众击掌，无遥控时代将至 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "小鹏机器人IRON上台演讲 调侃首日干CEO的活 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRWRfSjVESFhYcnJlLXFNOTFpMnZQM0w3VGsyNVFfam03dHhPUmVvR1p1YjdHNnJRMzZwWENKQ1VBVm5Qc3B4WmR2cUJKdkdzemJoVkVCNUNQa1hqSnp3WXpmWjhheVV3SlFUU1Eya2hvOGZ4Tkh0cFRZZzRCLXNBZQ?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 14:13 UTC",
+      "summary": "小鹏机器人IRON上台演讲 调侃首日干CEO的活 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "广州车展差异化观察：小鹏机器人上岗，商业化节奏跑在行业前列 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zMDlScDhYZGRUMlUySmVnd3drWFFpRl9rTVpzTy04dEx2WXlJNHhxcmw3bU9hZkxocGl0TXdJQ3otdktOYld5SE5NemhfT1Y1bnUyNllpYkZMWU9MZEE?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 05:45 UTC",
+      "summary": "广州车展差异化观察：小鹏机器人上岗，商业化节奏跑在行业前列 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "何小鹏回应小鹏机器人算力被喊爆 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFJCRDVwMERua1FZeW8taUFuV0dNb2ZWNlZpVm0wbm1vck5Ta05YWEs4YzZJS0FnWDU5a1FEbVh1MVdtUGNKMk5hUWdQNUNmYngyUlp4OXFVYVROZllZWVI3TWdtQ1BJX2RWcmUxZ0JXRUxqbEc4eXE0Wk9TMGQ1NQ?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 08:34 UTC",
+      "summary": "何小鹏回应小鹏机器人算力被喊爆 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "小鹏机器人把何小鹏认成雷军：一直喊我雷军雷军 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXNtanhPRDZ4OG9DOWc2VmZ4QzJYTXM1NUpJZ3EycGdOTlQxcDdTTzBLR2RSOUNWM2FRdGdpbklXSU1nRmd4eDhYZloyLW1BMk0xSUJfT1dSQ1FudmlFOHE3Tjg4QXMxRWctYkhlOXMxVEhJOE8tS0xrVkg5NUFQZmR4QTU?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 05:44 UTC",
+      "summary": "小鹏机器人把何小鹏认成雷军：一直喊我雷军雷军 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "【视频】问了小鹏机器人三个问题，听听她怎么回答 - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IVjlkSnBLejV0M1NDVnNscFdhdHVYSkt2OWtHUy1raXBNQ09jendRSVRyNXBPZTZueXJwX1Q3cm5EWU5ac0dLXzk2dVJWQmFvaXFONVJ0eUVsM1ZmQlVvaF9nXzNUcGM?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 10:38 UTC",
+      "summary": "【视频】问了小鹏机器人三个问题，听听她怎么回答 &nbsp;&nbsp; 汽车之家"
+    },
+    {
+      "title": "小鹏机器人IRON广州车展售出首台P7 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TdHFNaGx5TEhqV19qeEVXZEdlNzN3cXVNMjIxUGNPRGZUN1UzSWdvREx4ZXVfdUgyRFdYcXZCejZnS0dkaUJfQXdTYS1JdEZOendYLW50WjVQUUNZQVluM0FLVjVvdzFQVmlnZ2E4NTdDUWM?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 17:01 UTC",
+      "summary": "小鹏机器人IRON广州车展售出首台P7 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "小鹏机器人大突破，代替何小鹏主持发布会，明年新车出海计划公布 - 爱咖号",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYekY1N0l5Z0FVV2NxZ1pTLXBMTEprN08zb0ZqMUtVNEZIZ2pWWFNzUW9GbG9mNDVrQkJXYnpyaXNELU1lYzVURk5sRHF6YlkyUVFzcUYwVHctUQ?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 08:33 UTC",
+      "summary": "小鹏机器人大突破，代替何小鹏主持发布会，明年新车出海计划公布 &nbsp;&nbsp; 爱咖号"
+    },
+    {
+      "title": "马斯克点赞小鹏机器人 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTNlckg5d25rWVNFQ1U5ZUFxNFZ4Ty1rNW5zSC1va3ZNYW5GV2VYZnd3eW5BM0dMVDRpbkFocWx2bmJJYlh6MF85UTVYUnFuVmtZYlRpMVdsRlBsaWpzR0dhdmFlc3k1UVdIUV9TcV9tR1ZiUzVCaUxGcFRLVFU2T3JRc21oSFBGalE?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-11-28 09:11 UTC",
+      "summary": "马斯克点赞小鹏机器人 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "全市唯一！眉山市中医医院入选第二批全国医养结合示范机构 - 四川在线",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80LXlnMmNxd3dPLThmVlc2VU9pbHJSQXpPS0pER1BIZ1BlazVMUWNMR0k2TVNHa3dxZmdYeEh6NjgySGx4c0g5blJFbFJYdjc5UnJSZkFGV2d6U1VZYURwRi1KUDA?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-28 14:22 UTC",
+      "summary": "全市唯一！眉山市中医医院入选第二批全国医养结合示范机构 &nbsp;&nbsp; 四川在线"
+    },
+    {
+      "title": "首届社区养老创业大赛广州开赛 51个创新项目应考 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVlzNzgzeElJYWhvNS1abzhPZnNOYXNIMVUwWjNDYkw5dWdWOWlsTzQtN09VOWdpTlFnZVpBRUd0R1dGYnBKVFE2cmZYT2UyVTJCSUJET2g3QTZacVpMUHRfR0ZSbzg4cjZYV25RRzUyR3RENHVjdGtNaWZhN3h5TXB2WW5xUkNMX3lVVlRkOA?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-28 10:32 UTC",
+      "summary": "首届社区养老创业大赛广州开赛 51个创新项目应考 &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "“村哥”“村嫂”搭把手 居家养老不用愁｜互助性养老服务让农村老人的需求被看见、有回应 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOEdQbmMzSVJZQVFuY3dKWk9oeWMwSWVsTGJTdUNvcDQ3Q296Z0Y1TmNWc1BzRE9YN3FReFYyTXRhTHZBOWJaOFlwWmllRHFZdGlmbzlKNlNQMWJkVlh6YU1TMkJNb3ZwUFBxSWtnaVZYMW95dFRhUG5FLTNvd290czU1RTVPdkRYV05YVg?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-28 22:24 UTC",
+      "summary": "“村哥”“村嫂”搭把手 居家养老不用愁｜互助性养老服务让农村老人的需求被看见、有回应 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "首届社区养老创业大赛广州开赛，51个项目角逐“社区入场券” - 广州日报新花城",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc01aZ1ktTElxSm9LOXlxQVI0X1g2OVBnd0ZIUC1DbWZSM1lpcHNLVVpUVmpaYkhCMW9IVDdwZU1ibmllcUVTV0MwYldXSzFHZllZQVBOMDJOX1gzazI0S3FyZnV6SlZMb3Z4aE96NjkyMTdTY0M5eFdjRWFzZ2lDNFZyVTM?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-28 11:56 UTC",
+      "summary": "首届社区养老创业大赛广州开赛，51个项目角逐“社区入场券” &nbsp;&nbsp; 广州日报新花城"
+    },
+    {
+      "title": "权威发布：“ A l +健康公平”抗衰老与医养结合学术交流活动胜利召开！ - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYk5IZ215ZHYyZ0VGQWo2Q2dwOHdNYXo4a1BFYjEya0VXU1kyQnNXQ0lTZFdKd3dKU3N0Vi1rMk9tREFXYTBXVUxDZmYxN2hMTG9mMUtnZlotVGRlQm43MUQ1SDI5ckF3UFZPM2h4c2pxOWw2WnRMbC1tWGxZM2JIekNCdmhvTnJwYTd1dQ?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-29 04:11 UTC",
+      "summary": "权威发布：“ A l +健康公平”抗衰老与医养结合学术交流活动胜利召开！ &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "探索破解中国式居家养老困局 海港人寿发布“乐养宜家”居家养老服务体系 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVh1aGcwN3dtMW1yanVoRzlnV2Frdkg4a1NKMXdOUGJ5clUtc2d6d2wtZU9aYld5a2xVc3FKbl9yMHZWTktKRW8xcHdKdkt6V2JQZU1sUDhnMmpQMExnNk03djhtZnFUZnAyS2o1ak80SzdBeFZQdHZKc0RiRGFkVExodjlnQU1JUVJNUw?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-28 04:28 UTC",
+      "summary": "探索破解中国式居家养老困局 海港人寿发布“乐养宜家”居家养老服务体系 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "海港人寿加码居家养老服务 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTE4TUs4Nl9sTklUTWwxSkxJc0ZTc1FhdEttbDJQZWxLLUVjNWk0MHpoYWYyUUs0MUYtaFpPMno2LXJNSzZHX3BCdGZibG9GRVQtUkdZajBoNTFWUy1vN2hESjVOQ1NjMDZpeUd6M1pqdkZNa2dDeW5aMkx2a0VLNjlRa0lhcl9TRXhVWQ?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-11-28 04:21 UTC",
+      "summary": "海港人寿加码居家养老服务 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "成都多举措强化养老护理员队伍建设 今年已发放奖补资金340余万元 - 川观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56aW16UVRzajE4ampaQWlJSUFERlEtNWZCQ3d3SVpwcndvRUpIVW91TlVhY08wWVRPMXdpbFJYTkVDVno4U0FnMVg0bUg5Zw?oc=5",
+      "source": "Google News: 养老护理员培训",
+      "published": "2026-11-28 10:32 UTC",
+      "summary": "成都多举措强化养老护理员队伍建设 今年已发放奖补资金340余万元 &nbsp;&nbsp; 川观新闻"
+    },
+    {
+      "title": "覆盖五级至一级的养老护理员评价体系落地：打通康养人才成长通道 - 衡阳新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13bW5aVjcxU3VSTDRGaVJjM0trTkMxaFFUc2l1Vmt5cnBiNUVHOU1oOFh4ZjUwRmVEMXlkdkU2RTMtWjJ5T3VKc3EtQ0NZUURXU3J0NzQwemVGdTROZ2dycEE0RTI?oc=5",
+      "source": "Google News: 养老护理员培训",
+      "published": "2026-11-28 09:39 UTC",
+      "summary": "覆盖五级至一级的养老护理员评价体系落地：打通康养人才成长通道 &nbsp;&nbsp; 衡阳新闻网"
+    },
+    {
+      "title": "【西宁市】西宁城乡居民养老保险多元筹资惠及2735人次-政务公开 - 青海省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoM0JDZ2R6NnRweWR1emNRby1QUGgyWnNEeXVYQTF5bjFVaEdtX21xY2Y1S0hlQzl2YUZfUC0tUG5CT25ENm1jcjVyaEZEbXdIaVBEUDZUNXI5VFhaVFFNcERNNkEzQkJPd1RlRmlkVU9kZw?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-11-28 22:53 UTC",
+      "summary": "【西宁市】西宁城乡居民养老保险多元筹资惠及2735人次-政务公开 &nbsp;&nbsp; 青海省人民政府"
+    },
+    {
+      "title": "南宁长护险五年惠及1.95万失能人员 覆盖人群向未就业城乡居民延伸 - 广西新闻网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsMkRKWTh2bkozSlhvTFRtUUJkYkc0TmwtSk5pVGFfRmY0R1lLcDduOHh2OVJaUUNtblc2MGtURl9PeWVtUUIxWEJtMzNsS056dEtZNUJhTDRWQURmemZhQUpFY01PMG5VaVRMcHhCUUlEaGJpNnJxMFlmTUVVQlU?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-11-28 05:57 UTC",
+      "summary": "南宁长护险五年惠及1.95万失能人员 覆盖人群向未就业城乡居民延伸 &nbsp;&nbsp; 广西新闻网"
+    },
+    {
+      "title": "心血管健康：健康老龄化与长寿的核心驱动因素与预防策略 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsd3Z0SjJEYndISXRpRU53V1k4WFZFLWFWX1RZSTc1NkxwUlJNNTZqVVZBMXpXTHpHcTBsajAzaHJpUkZLdkx0aEZQbG5FUC1tZldDUlJFTFo2cjdkU29ua3J3YmdsNGIzaVIyR0ln?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-11-28 23:57 UTC",
+      "summary": "心血管健康：健康老龄化与长寿的核心驱动因素与预防策略 &nbsp;&nbsp; 生物通"
+    },
+    {
+      "title": "银发经济——挖掘老年人资源，创造发展机遇（第一部分） - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDJENDJ5cXMyd1llLUpBaV8zTzRSel9GUEd1dFNNZzl6bmRkZ0YtblNZNFBTdzEyWlNqUnlmOEFSYzc1M09ZcUhIX0VwalVUd0RHRklKZVpjaVA0eTR1NkVKV292QWE2bTBRS0FUVkk4MVZiQkhvaWNkUWZCN2w5akVkeGhoOFJlQjB6ZmQ2STdtd1JMS0dsd3hB?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-11-29 05:47 UTC",
+      "summary": "银发经济——挖掘老年人资源，创造发展机遇（第一部分） &nbsp;&nbsp; Vietnam.vn"
+    },
+    {
+      "title": "柔性视频内窥镜市场展望2035：人口老龄化与微创诊疗支撑5%–7%复合增长 - 新闻和统计 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSmE5SVMtNmh6eWRTZVU2Q21xaWVCVndxSUJrX00yb1BPSHdQTENhU0RWR0hrX3huN3Nta0x0d21RRFFPTWx2cGNwZUZmSE9UY3hjOENvMWVzU05TWjVJNlNMeWlJVG5TQ3IzSUlNSkUtWFg0dmQtRFFqaThfaF82dkdWX2RIbFZRRW03blBvWGdydkl3cDhfbjFnUDZrOGxtTjNhTDBYZUF0UW93OTVMRDRmYTQ2WEw1NzJpSUdFbjNjLW9nS0tPV2lpWTAwd2Jxa2xNdTR3U1M4RmZnRkRoZA?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-11-28 16:31 UTC",
+      "summary": "柔性视频内窥镜市场展望2035：人口老龄化与微创诊疗支撑5%–7%复合增长 - 新闻和统计 &nbsp;&nbsp; IndexBox"
+    },
+    {
+      "title": "免费培训送技能家政服务促就业——德安县人力资源和社会保障局开设低起点家政服务员培训班 - 九江新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UHJpbmZTUHFFRzk5ZE5ZdXVmZEdOZGlqZUNyWHJLZEtzSUtiTWNrR3Q3eW9odER0aXg4VkdYajM4T24yck5RSlBMVWZaVHA3QWQ0ZGRnbzBKZjJVeVE4?oc=5",
+      "source": "Google News: 家政服务行业",
+      "published": "2026-11-28 08:26 UTC",
+      "summary": "免费培训送技能家政服务促就业——德安县人力资源和社会保障局开设低起点家政服务员培训班 &nbsp;&nbsp; 九江新闻网"
+    },
+    {
+      "title": "“全能”家务机器人高交会首秀：收纳、浇花……样样能干 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5TUxEcUpwcHpLcHoxY2dNMlhacGJBZWYxRld2S00tVzlTVnlTVFpUNFRYdTlhSUdDNWk5XzZjaHpaVGIxN2J0U29EU2RZVzZXaWlwSGEtM3Z4LVBzTFhkUVhyc08xSk9nTDRLY3dXX3pYYm9KdnN3LVEzTGM0QQ?oc=5",
+      "source": "Google News: 养老机器人家政机器人",
+      "published": "2026-11-28 04:41 UTC",
+      "summary": "“全能”家务机器人高交会首秀：收纳、浇花……样样能干 &nbsp;&nbsp; 中国新闻网"
+    },
+    {
+      "title": "全程自主没遥控！演示一遍就会的家务机器人，明年要量产了 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aU0I1cjlIeU9WV3BYQ0I4Z3g5TzVJdGpxNFBiWGNJZXZKTURMeHo4M1dJQlF3WDVyc2R4dkpIRDZJUWhGdmI4SENBb3dna2dwaEkyRFhGc01mU1ZrZXh3U3Z1ZjJSM1E?oc=5",
+      "source": "Google News: 养老机器人家政机器人",
+      "published": "2026-11-28 06:35 UTC",
+      "summary": "全程自主没遥控！演示一遍就会的家务机器人，明年要量产了 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "养老机器人“组团”亮相广州老博会：“百岁人生”渐行渐近 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40TUllTjBkOElabzZNbk1oUmNLQWVqd1pYV1dxRjJubm5nY3FFVHlIN0pzYjVEVjUyY3JSUXdHeERWT1pPeFpWekJSNDdsbHJCSEg5VUU3bzhXa1V2ck81MmFLaUlTUWNUb3BiV08tUTNxRTFaNDhHRnNRVQ?oc=5",
+      "source": "Google News: 养老机器人家政机器人",
+      "published": "2026-11-28 07:56 UTC",
+      "summary": "养老机器人“组团”亮相广州老博会：“百岁人生”渐行渐近 &nbsp;&nbsp; 中国新闻网"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 03:31 UTC",
+      "summary": "Samsung Electronics gears up for debut of its first humanoid robot &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Samsung Electronics Demonstrates Humanoid Robot Ahead of CES 2027 Unveiling - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjFPSnlMcDNhUzlmQkhlQkRMMFhEZzJ6WlZ4cVVVNlF4UWY4cjBQeGpGZlIxd1h0NzhFLUpXVkxRblRodTc2QTZvVG9PcjltYTZFSzZJNTJFajdLeWpXcGFaVWx2d3hXbFo3QkVnTTVWLWVMZm5fVnZ1Z01EOEJQM2dfQzNjS0VP?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 04:49 UTC",
+      "summary": "Samsung Electronics Demonstrates Humanoid Robot Ahead of CES 2027 Unveiling &nbsp;&nbsp; 조선일보"
+    },
+    {
+      "title": "Samsung readies its first humanoid robot for a CES debut - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhaGhWVkxjZVFNWGpzYy1vYldidy1vTTc5RzNxbGl2WnktUFdCUzYtMFo3YzdVSFRjcUdJSE1JM2hZZHJJX3hnZzVyNFloS1B1d1lGZC1CQ0NPR0ZJLUZ5aGhJcEZuUXYybVZBeA?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 03:54 UTC",
+      "summary": "Samsung readies its first humanoid robot for a CES debut &nbsp;&nbsp; Crypto Briefing"
+    },
+    {
+      "title": "Samsung Electronics plans to unveil first humanoid robot in January - Reuters - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYXNBblJEdW9xeVdHbTF0N2k4bW5PNWpsSzdJZ0lDNDZIWU9kdzB6U0tSRVVPM3VpQ2FFVkNJbHUxX2RwTVBDUTdCR0NORUtURnZiNnF6MkdLMi11R1R2R0w4VHFPenBZSFFJT0NXWGFzQlk5MXpXTU5JU2lFQmRUTzltSUNHRDlaVkFwYzNzNkkyT2xYM2FSR1BiYkJaRHJKOGJnbE9pWDNVM0ppcFYyOEZIOVZpNl9ZWFBQX3JFOFN1azU4bmxr?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 04:20 UTC",
+      "summary": "Samsung Electronics plans to unveil first humanoid robot in January - Reuters &nbsp;&nbsp; Investing.com"
+    },
+    {
+      "title": "Samsung Electronics to unveil in-house humanoid robot in 2027 - Tech in Asia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV016MmttdzllWFY0R1lLQmJ4eFNCbFFpNFg3dVdNMzdnWldEdzZJLW5ydUFxV2UtcmNYYi1vdkJwc0lDVFZKdm0xRzdZbElDYnJvM01tdndYcDc3M1lISFpBdERaR3pBVjBvcy1hbW95d25ETW5QeUxIcUlJSDZuVWZ4WWM1bDdLRXp3bVpfMA?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 01:49 UTC",
+      "summary": "Samsung Electronics to unveil in-house humanoid robot in 2027 &nbsp;&nbsp; Tech in Asia"
+    },
+    {
+      "title": "Samsung's Humanoid Robot Set for CES 2027 Debut, Will First Be Put to Work in Its Own Factories - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZThJNEkyR1lUeUF2SFk2M3VIcDFmR0dKSWxtWUhVbHdhRC1TVDN5dmMxODBWenQ3TjFTbzltdk9Va1BOa3kxeDZfd2xfOU8tVmdJcmo3QkkxdGhyN2lNdEsxNmJDNFNuOHItUVFCN01KeGtTalE?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 02:05 UTC",
+      "summary": "Samsung's Humanoid Robot Set for CES 2027 Debut, Will First Be Put to Work in Its Own Factories &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNE0zUGE0ZU9MOGxtYUc3ZGozeWo3dGV5YVk1QjJYMGZUTEZCeEIzcVFwLTlMZG5LV3cwVS1Pczc0V1N5X2RBOUw0anQxejNwT05mUThyR18xQTlmOThMSW1KamkxSTRIQjFDdUduc2ZlbmZ4OWpIc3JXTDVVd3RVVWxtUU1JZExPR204N05RVzdwX29hYlkwanRrQmNiOWFlVnVjdFJfeWV6Wkg0SlMweUg3ZGhMNWRSYTZV?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 03:30 UTC",
+      "summary": "Samsung Electronics gears up for debut of its first humanoid robot &nbsp;&nbsp; marketscreener.com"
+    },
+    {
+      "title": "Samsung Is Taking Its Humanoid Robot Public In January - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ1g2eHlxQ2ZCcTRwWGhlaHEweXgtbDZCdXBrWVZra1BkYXF3TENjZFVMN1NpMXp1OG5YREtqSHFPcU9qel94VGhQdG8tM1ZfRjRVcEpLSlltRkprZUFFY0FKN0Jhc2Rjd0tOM216VDdEZ0szczN4TlFIRmRxX2hRV1BKcVFySDMyU0pZ?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 23:34 UTC",
+      "summary": "Samsung Is Taking Its Humanoid Robot Public In January &nbsp;&nbsp; Finimize"
+    },
+    {
+      "title": "Samsung to debut its 1st humanoid robot at CES 2027 - Yonhap News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNRmJMUGpUTnFoY2hIdU80VWI0SXRQc3dMVm84S2wtVXItUk5mNUE2d00wWkJCLUxHYjRIT2doZ1JQNkdfcVRPYkl6bTJ2aE1SSUFuNXFVRVZSZw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 05:13 UTC",
+      "summary": "Samsung to debut its 1st humanoid robot at CES 2027 &nbsp;&nbsp; Yonhap News Agency"
+    },
+    {
+      "title": "Volvo Is Training Humanoid Robots To Work Alongside Humans - Autoblog",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1A0WGJIUVZoRG5aZnlTWTFRMFBUeEE5amUtUkUtZnVTRVFPMUlBSUYzUTUyWkw4LThRRzN4alNVRmFmRnRZdzB1eURVT1JaSmZXNmVQVmhVY3Q1cFpFNUhzUjNOUVZNakpzYndJTmlhcExtU29RMks5UC1Ud1VHN0VrNHZaSHJDRGtOWm4yY1I1dw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 23:01 UTC",
+      "summary": "Volvo Is Training Humanoid Robots To Work Alongside Humans &nbsp;&nbsp; Autoblog"
+    },
+    {
+      "title": "Samsung Electronics Plans CES Debut for Humanoid Prototype - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQlJYT3VmTW1VMDMtdXJaSXhWb3h0a0RNbmtHSjFRd3Bjbk13N1JCbjlJemZ0d0NmM3E1SkZpVTJQTkRUaWQ1d2h0Y1M1dEd2eE1uSWRJR18tVlFaMVV4ak1YV2NhcGxzU1dhN0JNMmxXaUJOZ1BYT2xlamRFemJUWUhGZ1JQX1k?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 03:50 UTC",
+      "summary": "Samsung Electronics Plans CES Debut for Humanoid Prototype &nbsp;&nbsp; Unite.AI"
+    },
+    {
+      "title": "Samsung To Unveil First Humanoid Robot - BusinessToday Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVhnTjA3c3BmVzVjUWV0bWpoQkxIVkZmYUxGY2FKdUk2WjY5b2FUZzRxWlJHTXZabzMzRk1GWTJXYlhYeng2Rm8xRUczelJNSzFmU1pBV3BQRFVWNVM1LTdzRi1ieTI1ZEtnZHRvSTk0dm13SHNBNFl5LS1XQXQtNk5zRnJYZGxRS053?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 05:05 UTC",
+      "summary": "Samsung To Unveil First Humanoid Robot &nbsp;&nbsp; BusinessToday Malaysia"
+    },
+    {
+      "title": "Humanoid Robots Head for 25,000 Factory Deployments as Bipedal and Wheeled Designs Battle for Standard - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ISUpqc0xHVnB0cXNnZGlGRFFSZVQ1SjFkaFB4SUI3NE5oT0sycFpmR0t5TVpwVlJpdTg1ai1qdnNtWlNoVDUxVWVSSWg1dzZwd0s4aTZybEhFd1pSN3ZDb0I1bXQ2eW90MnViTFNLOXkzc1N2X3c?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 01:35 UTC",
+      "summary": "Humanoid Robots Head for 25,000 Factory Deployments as Bipedal and Wheeled Designs Battle for Standard &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Bipedal vs Wheeled: Humanoid Robots Compete for Industrial Standard - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2FvS1Jmc1dsYU1BSlBGdGozRERnTHJkOTA0N25fbHFzWTh6VzhtUTlWMEs3VmFsaHg3aDZIT1laOWRhR2pieE5FTU5pbHZHV01VYk9mUC1KbTlUUEdoRm1qLTZWUUdnS1RFbFZMOVlfM19PWFJKdGI5ak5XbF8yc1VTbFNEVzVu?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 15:47 UTC",
+      "summary": "Bipedal vs Wheeled: Humanoid Robots Compete for Industrial Standard &nbsp;&nbsp; 조선일보"
+    },
+    {
+      "title": "Samsung Electronics to Unveil Its First Humanoid Robot at CES 2027, Accelerating Push into Physical AI - Korea IT Times",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QWFdLV0xsb0dMZkxucDB6X3hBbW91S0RFNk1HWnYwUFN3UVF4QkllWFdWWGRNLXY1ZmZfQmJsaUxVQ0FEemVQY1lKVDRjN3NuMkVUQTg1aDlRdmJTZExycXZibm5IMDFVSzM2OGNTVWY?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 02:28 UTC",
+      "summary": "Samsung Electronics to Unveil Its First Humanoid Robot at CES 2027, Accelerating Push into Physical AI &nbsp;&nbsp; Korea IT Times"
+    },
+    {
+      "title": "Samsung readies its first humanoid robot for a January CES debut - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkhtX2xyVDJOZ1pJaEJ5djJRbllMai1yZFgyeV9OMTJBX1hlMWNRVkhBQkhJb3piTWxrOFJVQjB0SFNReG92bkFVQWEtYnUyaTNnSXBpWUZLN2U4dHJFRXNuaEc1anRiN1A4RFNVeWRTUDBTTEp0T3ZmNE1WeTYzNUtURG5mLVNJVWNCT3pR?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 05:03 UTC",
+      "summary": "Samsung readies its first humanoid robot for a January CES debut &nbsp;&nbsp; MLQ.ai"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNGRjZ3VSU2ZCUFg2RElxejhxc21aSVdrQTZnTXkycU1yUWF2UGNXTHNUTjk4em9qMEJOU2pfd0hEQW9TWEU2cjIzQ09aLURTc1prdno3Z2xWcmFEQndBcFBoVTVzZ3JOVUQ4QWJLMTJRRXlsS1VtTmJIMGoyNVlvdDlhY2t1SXBrdEZKNlZ5WGdiRTNKbE5HMGZ1UlJUSHNSVGtrWWx1MVRFY2tYLVRTQUtZWFdLLWVFNGhtQnhOeElKQmR4Ri1CZU9NamUyUdIB1AFBVV95cUxPUnhPaEpZeEtEMF9XSE9vZmtPNGlHMkFyQ3F0N3IwUkt5UXZYR25ROVBwQm44QWJrMUxfRjdBSVdJUG4xUENPMWx4MUhaSFBNaFMyczRQQ2JXZGFuMTNkT0lKOUdVN0dPRXRCN1lNVmlnRlZFMTR3QjdrQmhhU2J5MUtKOXR1T0huT0hQNjh0Wl93RVdEV0lldUhJdEFDd3lrSzZkNllYSjJkVmpYUUViM2lvWlY1eE0zd3B1WEpiU0pNa29qMlBUdTRLV0RIZ1RWU3c1Zw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 03:57 UTC",
+      "summary": "Samsung Electronics gears up for debut of its first humanoid robot &nbsp;&nbsp; BusinessLine"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot - RNZ",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMlg4SzY5VVpqS2V5X1dRS09hSnEyQXFVclpUMThvYy1Nd3hZUlhTRDQwMkZsaDVjU1dFQVVickxDRXVWT3BGUUo0RGg1M05qV01DeVhXTEpXcmxhbU84ell4WnhITDlhUFJUSlFGcFlNdUxTMGE0UlBtV0tLVGVkcE0wcXhaT3k3eDBEbnNCWm5yNURqZ0l4RHZrRkhsU1lVV2wxYnVKUUNOb05ZUG9aU19vTWJHRzRfbGhwM05tbzZKUQ?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 04:15 UTC",
+      "summary": "Samsung Electronics gears up for debut of its first humanoid robot &nbsp;&nbsp; RNZ"
+    },
+    {
+      "title": "🇨🇳 China's XPeng is preparing to mass-produce humanoid robots, but its CEO admits that building them is 20 TIMES harder than building cars. XPeng unveiled its next-generation humanoid, IRON, this week in Guangzhou, with hardware mass production sch - X",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80SFQwRWRMaG03WUQyeWEzUXpvd0JjUXJHTll0alkzTlE2SVRCNnlxa00zZnF5cDF6VjhwYklXanhMTGJ5cC1fR1BDQWVmLW8wWHBhQUhNd25aTGhmZFlCSi1TTHBKeW9uZXF6Sg?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 14:10 UTC",
+      "summary": "🇨🇳 China's XPeng is preparing to mass-produce humanoid robots, but its CEO admits that building them is 20 TIMES harder than building cars. XPeng unveiled its next-generation humanoid, IRON, this week in Guangzhou, with hardware mass production sch &nbsp;&nbsp; X"
+    },
+    {
+      "title": "Volvo Trains AEON Humanoid Robots at Ghent Factory Ahead of 2027 Production Pilot - Electric Cars Report",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEUxWUd6UEZYc3l4dGlZMlJKOUJhZ2psU0dNRGV3TkJ2ZGdHeGVVclBoZXZ0WWJoTHc0eGF6d1cycWNJc3o2a2FVa3lURzQ1NE1HTWFscW5nU0EwRE56TEVmeUVlT2R0cEkxeEJ5OVJja0UzdGhKMy1EbGdBU2QyWXpLS2NBM25zSDlMRFZveWVPTnFv?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 07:57 UTC",
+      "summary": "Volvo Trains AEON Humanoid Robots at Ghent Factory Ahead of 2027 Production Pilot &nbsp;&nbsp; Electric Cars Report"
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot - Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVTZrWldXMkMzSm1FdGN0c2cxWTRCLXFhbWJlakcyZThlbVc3S3Y4OWZXS1NVLXlqdkJJaWhsbHBJandtbE5OU1JuTXUzUTFyTktLTEozczV4M29vcTBUX2N0QTlVRGtzd2xYQTIxcWlCaFNrX0tWTVBKWFFGdGVDVG9PeVZJZ1F6aVV6RHk4YVBOREthQ1gxMXExOUJKZ2MtLU16YjZBYl9iUWVIaUtXa2NtY1MzUDVPX082QTBjc1BXOE9OMUtNSw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 03:47 UTC",
+      "summary": "Samsung Electronics gears up for debut of its first humanoid robot &nbsp;&nbsp; Free Malaysia Today"
+    },
+    {
+      "title": "Volvo to deploy humanoid robots in its car factories by mid-2027 - Engineering and Technology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1diOVNldkk3aDcxUlNiRU1ZM0NWVVA1YnJkVzRSMkZmVjJKLXZaZkJGVG9fcFdHTHFGQkNqTkFocDlIQ0tfcU5hQkp6ZF93SGpROVA1ajBZUDJDLXpnakdCTGpEUVJZTFNIcWZEbW5FZXMtOHNFNFF6eWlNSF9HdXljb0ZrYUh0TTRyTXZESjhYY0l3RGc?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 06:51 UTC",
+      "summary": "Volvo to deploy humanoid robots in its car factories by mid-2027 &nbsp;&nbsp; Engineering and Technology Magazine"
+    },
+    {
+      "title": "Digital Policy Office Launches 'Smart Silver' Program to Boost Seniors' Digital Literacy with Humanoid Robot Initiative - 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcmVxMXpkWjJzQ2EtclBsTWhOdE1leTNKSTl6QVpyOFk0M3ZNdjdZZmdyY0JVdEtWMEUyLXoyYlhWbUdXR2o4NWk5V0RnZndndmFvbnc5WHI0S1U0UXFfZDFxZWNoaVN1SmNWQmgxUVVkYS10akcxdHp0Q1p0bjR6d1UxQkJ0bXMtX1d2c0haMVlqYnptZkxlWFkxems1eUNLSm92dEVlZHRDLVZNbW9GTm5OTjRoUE0tTlU5UDd5WVl6cUtXSUZtY24xcjFmRmFnTkQ2M0FFWmdsd3VmYWE4QmZORHRPMlhlOGNfUmYtdHprSGRid0xaUzZFNWY?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 02:00 UTC",
+      "summary": "Digital Policy Office Launches 'Smart Silver' Program to Boost Seniors' Digital Literacy with Humanoid Robot Initiative &nbsp;&nbsp; 巴士的報"
+    },
+    {
+      "title": "Volvo ushers in the era of humanoid robots at its factories - MedyaPress",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYndGZU1tcThCMUlqTGhYQ0ZXc2wxWmNsVXRlSmpVbHVyS0RILU5GalZfTG14THFjckdZY1BQUDA4aHIxaUlXLWNjUXZFZ0c1VXFxdmU3R2ZBaFEtbEEwLVJDUWNRYjlMTS1SLTBTQmRKMUIzU3R5d2l0YVJTY0xWd0dxaG5COUI5eWNr?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-28 19:15 UTC",
+      "summary": "Volvo ushers in the era of humanoid robots at its factories &nbsp;&nbsp; MedyaPress"
+    },
+    {
+      "title": "Samsung to Debut Its First Humanoid Robot in January - https://www.businesstimes-bd.com/",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ra09SWUJveUNWTE9mLWtSZVFDMG5tenUzSDNpbzNkT2t1SUJxaWUzSkhKTXVLcnVlSUJoeUVwZGJRMEF5WnNyc01oamsyaVpDUkdHNUhwZFlkQmhNbGc?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 05:15 UTC",
+      "summary": "Samsung to Debut Its First Humanoid Robot in January &nbsp;&nbsp; https://www.businesstimes-bd.com/"
+    },
+    {
+      "title": "Samsung Electronics to unveil first humanoid robot at CES next year… Pushing for deployment in manufacturing sites - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wRTZWcGZIa1BaemtVbE1MQUZpbWtvdTkwbGNKWXcyM2RySDdCSEhSWVVUQTRVU3JESVlrZWhFaWQtdUhNSmk3VVJteGdhRUlDUFluekVENGlGcVlVTE5ROVQwVUR6RVIxOUZ4ZU85OUM?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 02:20 UTC",
+      "summary": "Samsung Electronics to unveil first humanoid robot at CES next year… Pushing for deployment in manufacturing sites &nbsp;&nbsp; 머니투데이"
+    },
+    {
+      "title": "Samsung Electronics to Unveil Its Self-Developed Humanoid for the First Time at CES 2027 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5idlVxcXlDRXpldzVNUjVaTTJPcDc5MVFtVVlOSjdhTkdNV2QyYk1xN1lFeTZfS1E0OXQ5V0E3aUl0X1puNVNXMnFVQ3hITjhxakF5QUZuZGxnRGRTMHBRSjg5ZE4?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-11-29 02:07 UTC",
+      "summary": "Samsung Electronics to Unveil Its Self-Developed Humanoid for the First Time at CES 2027 &nbsp;&nbsp; 아시아경제"
+    },
+    {
+      "title": "How physical AI gave machines eyes, touch, and common sense in 2026 - Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTi1UWjlSNDdoRHlPQXVQMUpQRl9Fbmp3OGZZRnpiMi1kVlpvOThCZWxjMmNNQXpFRW5pNkJMdVJOX1dsZ2Yzc2pzblRhZGNlSmFFYWxkb25MUGk5b3JIR1dyeTFDYmsyMDJtUzhjS3Y2T1QzbE1VU2laTDg0SmFqMzh0ckltZkQ0X2ln?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-11-29 03:12 UTC",
+      "summary": "How physical AI gave machines eyes, touch, and common sense in 2026 &nbsp;&nbsp; Interesting Engineering"
+    },
+    {
+      "title": "Korea's Physical AI Strategy Overlooks Service Robots - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEd5dzNrNndfSjZKZ2NKZnN6U2dxX0xYUDE0RjJIOThNWVFIZEVVNGxTLXAtbUlNUU1xd25zamQwQWdTdkU4cndaR3F2UlNjVHJ4TkRncmxxaTdSQ1kzaEE2OWZmY1RGUmNMeDJ6Sm5ZOWNIeDZLdUxFMWRDNHFWNThkLWlKRHdT?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-11-29 05:13 UTC",
+      "summary": "Korea's Physical AI Strategy Overlooks Service Robots &nbsp;&nbsp; 조선일보"
+    }
+  ]
+}
