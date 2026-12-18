@@ -1,0 +1,1149 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:14:08.345253Z",
+  "article_count": 162,
+  "important_events": [
+    "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》，明确2028年建成标准体系目标",
+    "DeepSeek首次对外投资，入股97年博士创办的具身智能公司理格万物，红杉、逐际动力同步跟投",
+    "Agility Robotics（AGLT）股价单日暴涨24%，订单突破3亿美元，市场测算人形机器人9亿美元商机",
+    "Physical AI全球融资2026年全年达139亿美元，a16z领投World Mechanics 3000万美元Pre-Seed轮",
+    "养老机器人迎百亿风口：手环订单4000台、康复机器人销量翻倍"
+  ],
+  "html": "<h2>🤖 具身智能 · 家政养老科技 全球日报 · 2026年12月18日</h2>\n\n<h3>🔔 昨日重要事件跟进</h3>\n<ul>\n  <li>【跟进】<strong>DeepSeek入股理格万物</strong>：昨日披露DeepSeek布局具身智能，今日进一步确认其为首次对外股权投资，被投公司创始人曾任逐际动力基础模型负责人，红杉中国同步跟投，标志大模型厂商从\"提供API\"转向直接持股具身智能赛道。<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZWUyMlRGRk9pUWpLZ0kyWHZPZ0VoRktfVF9xNzhkTWJCeVNTQXRDNGROZDhnS1lRX0l6aWFPU2ZrcXFnRGltaGlMNlYtU3IwRi1QVmczbVQ\">↗</a></li>\n  <li>【跟进】<strong>Physical Intelligence π1模型</strong>：市场对昨日π1发布反应持续发酵，今日分析文章探讨\"具身大模型是否真的又行了\"，业界对其任务执行时长提升10倍的实际工业落地意义存在分歧。<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UzluS1NPajAzekozOHJGeEloTWVqOGhuVEhFQjdXd1Z1N0haX2V4UDJLYnQxbjl1VXJGT1o2VWpubmM2aGhCenBKNS1FOEZHNkphaDR3\">↗</a></li>\n  <li>【跟进】<strong>美国人形机器人第一股Agility Robotics</strong>：昨日披露订单超20亿元，今日股价单日暴涨24%创历史新高，分析师测算其可触及市场规模达90亿美元。<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0QwbUFobUNnNWJqeEQtYWdVYjBieU1KY01XRUQ0V2w0STlPWjBDTjA4TmlQeFFlMURTUEhxMTBROG0wLWlkcDMwSm5TUlh5WnJ3SUJET0U0eTRUdUh1Q0pBYVZnVksxM3lFbTJDMk1mamZ4Y3NzS2NSc3pGZkJDTDlUZVQwX0FyaDY5NWdYZzhhRmM2OEtCQg\">↗</a></li>\n</ul>\n\n<h3>💡 今日洞察</h3>\n<p>\n  今日最重要的信号叠加出现：<strong>国家标准落地 × 大模型跨界 × 出货数据印证</strong>，三重催化剂同时引爆。<br><br>\n  <strong>趋势一：标准化是产业规模化的前置条件，九部门联发标准体系意义深远。</strong> 2028年目标并不遥远，100项关键标准、200家以上骨干企业的具体量化指标，意味着\"野蛮生长\"阶段即将终结，合规成本将成为新的筛选器，有能力参与标准制定的头部企业将获得定义行业规则的权力。<br><br>\n  <strong>趋势二：大模型公司正在从\"租大脑\"变成\"买身体\"。</strong> DeepSeek首投、OpenAI发布Skydive、Anthropic联合Arm推Physical AI硬件标准——这不是巧合，而是大模型厂商意识到：具身智能的数据飞轮必须通过自有机器人才能闭合。这对\"做大脑\"的纯软件具身智能初创公司构成生死级威胁。<br><br>\n  <strong>思辨性问题：</strong> 当全球近70%的人形机器人出货仍流向研究与数据采集（非商业部署），行业真正的落地元年究竟何时到来？2027的乐观预判是否只是资本叙事？<br><br>\n  <strong>容易被忽视的深层规律：</strong> 养老机器人手环订单4000台、康复机器人翻倍——家政养老赛道的真实订单增长，正在悄悄跑赢工业场景的PPT，消费端的刚需正在悄然定义人形机器人的第一个可持续商业模式。\n</p>\n\n<h3>📌 今日要闻（3条最重要新闻）</h3>\n<ol>\n  <li>\n    <strong>[工信部等九部门]</strong> 正式发布《国家人形机器人产业标准体系建设指南（2026版）》，明确到2028年建成系统科学、协调配套的产业标准体系，涵盖100项关键标准、培育200家以上骨干企业，是迄今最具约束力的顶层标准文件，直接影响产业准入门槛与供应链格局。\n    <br><a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BaGt1RnVuOUtTQmtTS2U3RlB5ekZZaVBEUko0enEzSks2U1oyc2czcy10Nm00dEFfSGYwVThRUUtyc2NJQTk4SEVreGxFdFl3bUdtYVlDQ3U\">阅读原文 →</a>\n  </li>\n  <li>\n    <strong>[DeepSeek / 理格万物]</strong> DeepSeek完成首次对外股权投资，入股97年博士（前逐际动力基础模型负责人）创办的具身智能公司理格万物，红杉中国、逐际动力同步跟投。这是大模型头部厂商首次以股东身份直接绑定具身智能初创，标志AI\"大脑\"与机器人\"身体\"的资本融合进入新阶段。\n    <br><a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZWUyMlRGRk9pUWpLZ0kyWHZPZ0VoRktfVF9xNzhkTWJCeVNTQXRDNGROZDhnS1lRX0l6aWFPU2ZrcXFnRGltaGlMNlYtU3IwRi1QVmczbVQ\">阅读原文 →</a>\n  </li>\n  <li>\n    <strong>[养老机器人市场]</strong> AgeClub报道：手环订单4000台、康复机器人销量翻倍，养老机器人正迎来百亿元级风口。与工业场景相比，养老场景的真实商业订单增速更为扎实，或将成为人形及服务机器人率先跑通商业模式的突破口。\n    <br><a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zYXdUeS1SLTJ1N1NvV2JTQnpmSXNYNTlpM05lZjllY3preHM2QzZydlphY1QwQ0hVQ1VqS2FSa2pPRjBQMTRlRTd6VXQxQ1hxbWc0QllFOA\">阅读原文 →</a>\n  </li>\n</ol>\n\n<h3>🦾 具身智能 · 人形机器人</h3>\n<ul>\n  <li><strong>自变量机器人</strong>：发布XRZero-G1全身移动操作平台，八项任务平均成功率63.75%，支持\"人类示范一次、多款机器人复用学习\"。<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5OX3UxbDJyWncyUUlPbzhkSEZQQXJsSnBuOV9vTXNQV3BiQXJmdlp0WENIb1Uydno1YUVmaHcxYlU1NHlmNWZOcVNYdUV3SlA5dnV1c2E2ZGMwdnpPc21yVXA1dVlVeTN3a3hsWmU0cnFOUGJuVmVtaEhBMDZ0czg\">↗</a></li>\n  <li><strong>灵心巧手</strong>：发布具身智能体DexRUA，专注灵巧手操作方向。<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PLW9ZOXdCSzlrVHVqc2hGZXdVX0pXUy1KV2dkNTNndkFpYnc3ckliN3M5eVNNS29sck5sTE00TkJSa09ZanJSYUpXWmRkYWc\">↗</a></li>\n  <li><strong>开普勒机器人</strong>：接入OpenAI GPT-6.3 Astra，具身智能能力实现较大提升。<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqY0ZYbHN6bkE3c2NfZ1lOc3RNLVozNmxjbkZYSVlCSnhCQnBJVzM0Zm5wZ3NFY2VnSTByS0lYUm52M1pFX3ZucVVydw\">↗</a></li>\n  <li><strong>OmAI联汇</strong>：发布OttoPlex御行F1智飞盒子，构建无人机具身智能通用大脑软硬一体布局。<a href=\"https://www.qbitai.com/2026/12/517693.html\">↗</a></li>\n  <li><strong>中联重科</strong>：人形机器人参赛\"机器人世界杯\"长沙赛，工程机械企业跨界布局机器人赛事。<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNalNSaWpuc2xIdURORElwVzJnaUNsdFlPVTBfWkQ5SnVNRTBSbTFReWd2Z3hUQ2l6RENraFBaZFZPRHctaUY0TDZpTi1zZ2VlUUJIQWdNeDFlSUtCR2dwZk9vZzJSZ1V4emp4dnZlU09yNWxZS3F3cl94TnVjNHZwS2pRb0EwLVhxOGZtMg\">↗</a></li>\n  <li><strong>云深处</strong>：人形机器人护航哈尔滨大雪人景区，赋能冰城文旅智慧升级，拓展文旅服务场景。<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE51UDNGOWtiaXhrMnF3VUVwdkc0a242RUdMVlBJSHhGYjIycnExMlJnTjktYUNSR2tTWmpTQkY1VlFMeTB5WVk1RGxOY3IxRGJzVERraldQbGl3SGRHNkRFT0R5bU5BbzlC\">↗</a></li>\n  <li><strong>智身科技</strong>：区域总部落子广州天河广棠科创城，加速华南具身智能产业集群化。<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ1NpY2V4NF9HekdraU1wMU9NcllDWkJBMDJCaDM4dVRoRGNTVURBT0VidlFNa3I4UGFXaDhrR2xoeFkycHFIWHYzSjlUSjJLRGsyUzc0ODd6am9OMTdlUFRKUFA3QjRfMWg2MWR4VFRoYVkwVGg3alV0OHFORkQwN2dOTkN6Zll1ZERmTg\">↗</a></li>\n  <li><strong>贵安新区</strong>：机器人关节实现量产，具身智能供应链群初步成形。<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nS0dBSUJhRXBfMmdDa0tWM29PZmR0YURVdWZYaHQtLTB6Um9lQ1lzZHFBekNCN1dUUFMtTGtWeHFLT0JkaWFyN3gwMHNhUWFGdGdwNA\">↗</a></li>\n  <li><strong>新时达</strong>：荣获高工金球奖，以核心部件技术突破助力具身智能量产破局。<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE95d2ZaT2F0NS1DUzYzMExrR0Y1VXRfN3VhdjZKc003TUVFd0tiVHFOZjh0QTlQbW9PdGtVaHl3MGJ1ZkdPc24tRlZ0NzdhcGFwZEp2cVVBQzk\">↗</a></li>\n  <li><strong>逐际动力</strong>：150亿估值压在241台已交付机器人上，业界关注其商业化进度与估值逻辑。<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9ibGFGWkY0M21CRDY0eGV1LTJoQmRwQWZOZ1pubXNLejkteXFOUEY5c2RLUk9xRHRyTWpPTDdXYi05enBfT21lVWQxd3RDQkRFQnY5NnloV2FocEtlclBTTnlWLXRzNFlZcU0xY3BB\">↗</a></li>\n  <li><strong>优必选CFO张钜</strong>：指出人形机器人定价锚已转向交付与现金流，点名三大溢价方向。<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yb1dsQ0V3ekM0SGVvOGlRM0lrdG5XZ3dYblFFRVg2QzRwd2oxTk5EeXR5ZC1Jd0w1TUEydGs3LXhaWjVUU3VSZldTOFlvYmFOb3QzY2hzWG9sR2RvZkVYTUxNMA\">↗</a></li>\n  <li><strong>豪能股份</strong>：机器人减速器前三季度收入增737%，核心零部件放量明显。<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIV25CYXJzN1ZoVTZSdWgzZGxVZFh3T2ZrdmExeF8zakhOWDVFZUkwSTRGMzM1eDdWQzJXY0owQzVDMHliLUV1TXFEZktWZmJGbFQ3bXh0aXlRXzZwYkdWend3\">↗</a></li>\n  <li><strong>松井股份</strong>：已为亚马逊Astro等机器人提供涂层方案，布局人形机器人表面处理赛道。<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVG5xWlgyUmJxRWhrYUs3MEZwRlZNaGFna1RzN01Cc3kyZ0c3eG1pU0RQV0s2TFJfZENwU0VYR0lsRzhWNkJEWjEyelh5T1lyNGZUOTNCN3d4RjRWM3BQOFh3\">↗</a></li>\n  <li><strong>索辰科技</strong>：聚焦物理AI与合成数据中心建设，为具身智能训练提供数据基础设施。<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yQVh4bjdoWGRJYWNJM2FzVEV4VU52UW1lMW1SMFh1cEtMdXlmcUo5akVrbDNhT1ZrX2NnSl9ubE5EWllTWlJoUFZmLThCS0s3ZjU5akJXRExMeE1PNWtiVFRn\">↗</a></li>\n  <li><strong>人形机器人出货数据</strong>：第三季度出货超1.6万台，2026全年出货预计超3.8万台，但约70%仍流向研究与数据采集。<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xbEowY08za0JUY1ZpRW9ZcnVZOGxOdUFXQjlKSW5PdFdLT2Q0b1RXdThLVm5mY3pNQnB5LWdWbThJRUYyeW9EYnJrM0txTUliNzVSMVlJdDdhOGMzQXlZOEZn\">↗</a></li>\n  <li><strong>特斯拉</strong>：马斯克停产多款车型，押注自动驾驶与Optimus人形机器人，2027年目标量产而非仅发声明。<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mSXNoc1FOYXhNSGc3MHVsbmlfUlVEMXBTWk1kaEp6YXdpN05sS2wwWVhQdXdGdHlQeUp3MUQ0dDc5elQ1Um9BRkxKRGpXZWtpVXc\">↗</a></li>\n  <li><strong>小鹏汽车（XPENG）</strong>：将人形机器人引入自有汽车展厅，探索汽车零售与机器人展示协同场景。<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDhTLXBIU2FWeDFzMm9nbWlqZVlNOHBQQkpYVEdETGRmckJGbGNhLUR4UGlEeVp2ZnQwVW9MY0Npb2NoRHo1alZuVXhha0dGSTBkVzJieTliUnE5UjBxODRYYUlydjc3TzBTbkw5SkNwXzVaOXl0eHdLR3o0Z2JDRUFHMXotSW9JSFJVOEhzUWJUVE95RVBSWVRlMWV0QW9kUXpLTENaRm1MMUpFNkdqTHo5QXBfQ2FzcmxDZkVhNWZhd0tr\">↗</a></li>\n  <li><strong>国产电池</strong>：具身智能机器人出海，国产能量电池成重要支撑，电池技术开辟新市场。<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5Pa19ZR3ctZHZIT0hNeVZhb0VjUlJsUnl6dF9OaE1ja3pvSEZMLVZ1VjBteUNGMGlxaUU2d3hUSElXZ1JBUEUwU3lzdmEyVWhTalh2ZXhjZEdOMEphemF5NGZFVlUzZngxSkpCR25qdk8\">↗</a></li>\n  <li><strong>2026四川省具身智能大会</strong>：在成都开幕，产学研汇聚，推动四川省具身智能产业生态建设。<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9yTzRaWlJaZmxKWl9iaHdKcGFNREhvcXVIajl5UmZ4c2pOODZyX2lvRnVmWnhUczcybmt4SkxZQ1VTT1pTQUdXdUo0bExCY1dqekJuVnlpNjd3UGJUSkxaNUd3OGwwdk1JLTI4NWhXWXZKa3h1RFk3OFpDaS0wdkU\">↗</a></li>\n  <li><strong>山东省</strong>：突破50项左右核心技术，全面发力具身智能产业创新，区域竞争格局进一步扩大。<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE12RWZONTZ4dXNFNFZKQm1SUGE1SEM4RmdydEwwNHRsb1pDMml1ZmR4SXNQNks5VFF2V1ZOeEJxWjZudTBONlNVNTBlMHhJZm5QSjFxRmdHUnhhWGlrUHdvNjY3MVdLbjNO\">↗</a></li>\n  <li><strong>湖南未来产业投资联盟</strong>：正式成立，产学研用联动赋能湖南具身智能产业，工程机械大省转型布局。<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE80aU1mby1pMmtBWDN1MjFLUFBmdl9CZGNhUEtUQXVzd19BNXljV0Myb3I3V3hucGF3UDhfSmVXeUM4N2xQOWJCOTliNWRtNVBDWDdDQmF6Zkl0T3dNOXEw\">↗</a></li>\n  <li><strong>具身智能行业冷静期</strong>：正行创新CEO姚颂坦言行业进入冷静期，策略调整为控制开销、加快落地。<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BRVlpMldVbExXYi15Sk1FeXYySnFkZXhzRnlCSlNBSFVXRVU0RWlsWV91TnN5Qy1GdFo5djFuLUMwWDNBRi15RjFJVGRkSXBDOWd1UERuSVI3eFJ3eTdyS2oyREFTZw\">↗</a></li>\n  <li><strong>投资人熊伟铭</strong>：预判2027年市场告别\"AI狂热\"，具身智能投资热潮或已结束，警示泡沫风险。<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zclNhNldpdU5kdkx6VmdmMEUyek5TcHdNLUxKT0NnLTVnVDlUMXBjYjhIVWdKNFk1anlNVHRyV1NBQk1LdHhmdk5SZjk4QkxxTXlrTVpn\">↗</a></li>\n</ul>\n\n<h3>🏠 家政与养老科技</h3>\n<ul>\n  <li><strong>养老机器人市场（AgeClub）</strong>：手环订单4000台、康复机器人销量翻倍，养老机器人迎来百亿元级风口。<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zYXdUeS1SLTJ1N1NvV2JTQnpmSXNYNTlpM05lZjllY3preHM2QzZydlphY1QwQ0hVQ1VqS2FSa2pPRjBQMTRlRTd6VXQxQ1hxbWc0QllFOA\">↗</a></li>\n  <li><strong>上海市（政策）</strong>：出台\"人工智能+消费\"三年方案，明确加快养老机器人、陪伴机器人、AI生活助手等智能服务应用。<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1Qd1I1eU1za1d0VEtQZUpDNGVRSnZacjJQUFBPTG5QanpsSWhSUmdzZ1dlUk9iSkRkSFB5aVZzNkRqNFEtMmdHbXdoZTRYcFdzalJBWEFEajU5ekRmYXBiaGNwVE43YU1ndk9QSVNnc1Ixbm5leDRKc29n\">↗</a></li>\n  <li><strong>银发科技产业园（AgeClub研学）</strong>：走进上海养老科技产业园、百联繁花里、太保家园，从真实场景探寻银发科技产品落地路径。<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EV1lWZ1NtNThIVzctcjV5NTRXRFg3OXk3N1d1RnRMQ3VkNU1RSVp4ajVmOGRtR0dNMEt1ekJ3UXNjcjZWcDJSWlJic1d0X0lBb1ptUWd1TQ\">↗</a></li>\n  <li><strong>北京西城区</strong>：明年将新增不少于1000张家庭养老床位，同步配备毫米波雷达等智能监测设备。<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHhOSUtqQ3hfTWFWZ1RDdVBmbmhOUFJfYmZwblFBeGhfX1FZQXlENTRYTWY5d1NJSmg4Uy1TZVNIOHFwdkVJc1hNVWJRdllpWnFOeU1zd3VDbVFIbUhYLXA3VFlSRlRDWUhFZWYtNGJmUHo2OElQS180NW9mVVBQcXdxUDJzZDVC\">↗</a></li>\n  <li><strong>长护险（Sohu分析）</strong>：长护险机构十年暴增十倍，青岛踩刹车、杭州猛放量，行业真正分水岭正在出现。<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNVS1JaXJ5X0NjNFZoNHBCUGJYOEZGT05uY3g2emF5a24xWHhDUU5CbEtjMzhPblRYdGoxLVNlUVVqaWlNcU1MOWpSWUpFSGFLR21talFCUlVQOTNLTVduV2tIUGR1U05ZYlpGOXZfanphcGp1ZnNDbmJpQ3pMQXZwMjFRM002Zm1kNVV0OA\">↗</a></li>\n  <li><strong>中国支付清算协会</strong>：倡议运用AI技术提升支付服务适老化水平，推动数字金融场景无障碍化。<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lNDk0WDBiM1R3OUlFbFBGWkVyR2xaVnJxUVUtbVNCeTE5cXFlM1V0dVM1RW1fSmotTmxwWVZwRk8xSG5ranF3OV9RQTdERG1mS29ZbFFmU3VIUWo0RnF2SkF5OA\">↗</a></li>\n  <li><strong>标普警告</strong>：若中国等不限制老龄化相关开支，政府债务或大幅飙升，敲响银发财政可持续警钟。<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5QYml4Y0VNT0pZa0xhTXFVNUxIelp4Y3RwUTlzWEtmWkcyUXNnT1ROcmFpVWpKelFPV29SblgtSy1faUNnblZyT1dvVkVZbnhjWS1PNmpuRk1mV0ZIQTg0cklQVDJOVm9HZ3huQ3BoMA\">↗</a></li>\n  <li><strong>铁旅融合（中国科技网）</strong>：适老化与智能化协同推进，铁路旅游融合发展撬动服务消费新增长。<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1zRTE1ZVNUV1ZUMk1PR2xZZk4zX2RaTllYbUdFSk40OVoxczkwLVA0alM2YTMyZWh0ekJsVk53ZUxBdEgyRTNzR1BYMUlKU3VKMTNiMDczekRUUTFQTUhHUUpvcXlqMTZIU2YxT0MyNmM\">↗</a></li>\n  <li><strong>赛斯/AIROB</strong>：推出首款消费级产品Brio，定位\"全能物理AI助手\"，剑指家用服务机器人市场。<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbmYzOHhWTENJdXlOY2Z3bzQtQ3dQRmFVWldCREh6S19RNk5LUTRMa3NQaGh5YVVyVnhHMnA4YnlNelJfYWdyRTdpUHRlUUhuUUN4YmhkS0p1cnZXUlNBZWh2MklGSHpHQ2xrLTl5MVdUeVBJR0dwM1lHT1g\">↗</a></li>\n  <li><strong>Tau Robotics（美国）</strong>：加州用户预约家政清洁服务，上门的却是穿Tau Robotics工服的人形机器人，服务机器人进入真实家庭引发热议。<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxPNE1GN3ZrQjB4Nm5IZjV1eC1PTVJxUGxMb2N3QmJHdlVPWGVFei1EYzNqcG1seFoySjd3RlZPN0c0UGd0SzVxc3pYYnU4aFJOVU9LR3JncnZYLTJUQVR4S1pPNDhSZ1lkcmhfTUkwLWNOQlE2bFFJa0c2ZzRCYll4S2pkUUJUekRJTGp4OWxaVzVpSlh5UTY3RFdMWG5nWThadERUbWtIazFIc1U0ZTZVUUZ4QmJQNHBRXzc2UTM1bDZ0dHBPZEwzX2NJbzEyaHlfLXRnbTBlTXhEU2J0NlgzZ29sZFZKcUM2ako3TzBCWklCMVNKMVJhS29rb1NkTl9aNVZlXzRHLXBjSXNNTVl3VlgtTWcwYkItQTBRc3UzUlFub00\">↗</a></li>\n</ul>\n\n<h3>🔬 技术突破</h3>\n<ul>\n  <li><strong>自变量机器人 XRZero-G1</strong>：全身移动操作，单次人类示范数据可供多款机器人复用学习，突破数据效率瓶颈。<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lx\n<div style=\"margin:28px 0;padding:18px 24px;background:#f0f7ff;border-radius:10px;text-align:center;\"><p style=\"margin:0 0 12px;color:#444;font-size:14px;\">对今日洞察有疑问？想深入探讨？</p><a href=\"https://claude.ai/new?q=%E6%88%91%E5%88%9A%E8%AF%BB%E4%BA%862026%E5%B9%B412%E6%9C%8818%E6%97%A5%E7%9A%84%E3%80%8A%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%C2%B7%E5%AE%B6%E6%94%BF%E5%85%BB%E8%80%81%E7%A7%91%E6%8A%80%E5%85%A8%E7%90%83%E6%97%A5%E6%8A%A5%E3%80%8B%E3%80%82%E6%88%91%E5%9C%A8%E4%BB%8A%E5%A4%A9%E7%9A%84%E6%97%A5%E6%8A%A5%E9%87%8C%E7%9C%8B%E5%88%B0%E4%B9%9D%E9%83%A8%E9%97%A8%E5%90%8C%E6%97%A5%E5%8F%91%E5%B8%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%9B%BD%E5%AE%B6%E6%A0%87%E5%87%86%E4%BD%93%E7%B3%BB%EF%BC%8C%E5%90%8C%E6%97%B6DeepSeek%E8%B7%A8%E7%95%8C%E9%A6%96%E6%8A%95%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E2%80%94%E2%80%94%E5%BD%93%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%85%AC%E5%8F%B8%E5%BC%80%E5%A7%8B%E6%8A%A2%E5%8D%A0%E6%9C%BA%E5%99%A8%E4%BA%BA%22%E5%A4%A7%E8%84%91%22%E4%BD%8D%E7%BD%AE%EF%BC%8C%E5%8E%9F%E6%9C%89%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E7%9A%84%E6%A0%B8%E5%BF%83%E5%A3%81%E5%9E%92%E8%BF%98%E5%89%A9%E5%A4%9A%E5%B0%91%EF%BC%9F%0A%0A%E8%AF%B7%E5%B8%AE%E6%88%91%E6%B7%B1%E5%85%A5%E5%88%86%E6%9E%90%E8%BF%99%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E7%BB%93%E5%90%88%E5%BD%93%E5%89%8D%E8%A1%8C%E4%B8%9A%E8%83%8C%E6%99%AF%E5%B1%95%E5%BC%80%E6%8E%A2%E8%AE%A8%E3%80%82\" style=\"display:inline-block;background:#0071e3;color:#fff;padding:10px 28px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:500;\">💬 与 Claude 深入探讨今日洞察 →</a></div>",
+  "articles": [
+    {
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "source": "量子位",
+      "published": "2026-12-17 09:34 UTC",
+      "summary": ""
+    },
+    {
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "source": "量子位",
+      "published": "2026-12-17 06:04 UTC",
+      "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子"
+    },
+    {
+      "title": "从真实场景找答案：银发科技产品应用场景研学，走进上海市养老科技产业园、百联繁花里、太保家园 - AgeClub",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EV1lWZ1NtNThIVzctcjV5NTRXRFg3OXk3N1d1RnRMQ3VkNU1RSVp4ajVmOGRtR0dNMEt1ekJ3UXNjcjZWcDJSWlJic1d0X0lBb1ptUWd1TQ?oc=5",
+      "source": "爱老网 AgeClub",
+      "published": "2026-12-18 00:05 UTC",
+      "summary": "从真实场景找答案：银发科技产品应用场景研学，走进上海市养老科技产业园、百联繁花里、太保家园 &nbsp;&nbsp; AgeClub"
+    },
+    {
+      "title": "湾区搭台，银发破局|深圳罗湖举办银发经济增长新路径主题活动，为银发经济打开“出海之门” - AgeClub",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjenBFdW1FUmdMZG5XLW5YeEtKSU5zNHhPaENrMzlzc2JmdzlXZzZKOUJfN0lIRVozZi1kM05VRTNsODlQY2VOOGNaWi1BOWY4enJENVktNA?oc=5",
+      "source": "爱老网 AgeClub",
+      "published": "2026-12-17 02:24 UTC",
+      "summary": "湾区搭台，银发破局|深圳罗湖举办银发经济增长新路径主题活动，为银发经济打开“出海之门” &nbsp;&nbsp; AgeClub"
+    },
+    {
+      "title": "手环订单4000台、康复机器人销量翻倍，养老机器人迎来百亿元级风口 - AgeClub",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zYXdUeS1SLTJ1N1NvV2JTQnpmSXNYNTlpM05lZjllY3preHM2QzZydlphY1QwQ0hVQ1VqS2FSa2pPRjBQMTRlRTd6VXQxQ1hxbWc0QllFOA?oc=5",
+      "source": "爱老网 AgeClub",
+      "published": "2026-12-18 00:36 UTC",
+      "summary": "手环订单4000台、康复机器人销量翻倍，养老机器人迎来百亿元级风口 &nbsp;&nbsp; AgeClub"
+    },
+    {
+      "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6VVcxZ0JkQ05hcGU5R2dxRll2eFpXSVN2RlA1WTB3YXo5bFNkQ3ZveE93eEZqWEN0WFhWc2wwb3JVbVM1M3k3Yw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 23:55 UTC",
+      "summary": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系 &nbsp;&nbsp; 财联社"
+    },
+    {
+      "title": "中国官方要求到2028年建成人形机器人产业标准体系 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTW5UTmIyV1pfYy1NazYxS2plbmN1RVNoMURESWZhOUNpd1dOMXdpT0ZoSm10SGNoSnI2dVpuclRMaXc5TWthUjRDbUttN3RDY2dscEVLNjNFaFNvektmS3gyS2l1T2VxQXdn?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:52 UTC",
+      "summary": "中国官方要求到2028年建成人形机器人产业标准体系 &nbsp;&nbsp; 联合早报"
+    },
+    {
+      "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BaGt1RnVuOUtTQmtTS2U3RlB5ekZZaVBEUko0enEzSks2U1oyc2czcy10Nm00dEFfSGYwVThRUUtyc2NJQTk4SEVreGxFdFl3bUdtYVlDQ3U?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:03 UTC",
+      "summary": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 &nbsp;&nbsp; 36Kr"
+    },
+    {
+      "title": "A股异动丨人形机器人概念股持续走强，优必选CFO点名三大溢价方向 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPem5KYjljUzB1UDdMRmEwcTl5SjcxWjl6YzJLZWs3VkFjaHUtemI5OUNPUmxKN2w3TzQ4cWI4bTBUNnpFREt4c3dadTJSSmxxOWtnaldhLVczdjlITlN2Q3hlaEM1QWp0QzBGMmtiaFJ4a1FxNDRjaHh5TVNzVXJxMGFR?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 02:17 UTC",
+      "summary": "A股异动丨人形机器人概念股持续走强，优必选CFO点名三大溢价方向 &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "日本终于承认输了！中国人形机器人，被嘲笑了20多年后迎来大反转 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00OF9tcXFPUVJxTzBPTWEzcW5FM043T3JVQ1JBaUhOMVpUX254MGNSd09YSnpmTnpQdEF0Nk02MkpZWHhFUDV4QnViU0g2U1pMSEFOZjdmRjVaNmVjMmk0Y09ROEkyemMxcUpyQlNwUWVYUQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 14:09 UTC",
+      "summary": "日本终于承认输了！中国人形机器人，被嘲笑了20多年后迎来大反转 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "中联重科人形机器人征战顶级赛事！“机器人世界杯”长沙赛精彩开赛 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalNSaWpuc2xIdURORElwVzJnaUNsdFlPVTBfWkQ5SnVNRTBSbTFReWd2Z3hUQ2l6RENraFBaZFZPRHctaUY0TDZpTi1zZ2VlUUJIQWdNeDFlSUtCR2dwZk9vZzJSZ1V4emp4dnZlU09yNWxZS3F3cl94TnVjNHZwS2pRb0EwLVhxOGZtMg?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 02:46 UTC",
+      "summary": "中联重科人形机器人征战顶级赛事！“机器人世界杯”长沙赛精彩开赛 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "人形机器人概念多股涨停，3连板牛股1分钟涨停后炸板 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XZW1UUlBSRXhWZzdhVndUY2duNnktdzdoT0ZiY2RkallnTkhBcHR3cWIyc0hFNXJSbmxsUnRJdHhEc0VMaHhCNi1mZEFRbWpPWFVtZ0QwMkU3akF2NkRGWA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 02:39 UTC",
+      "summary": "人形机器人概念多股涨停，3连板牛股1分钟涨停后炸板 &nbsp;&nbsp; 同花顺财经"
+    },
+    {
+      "title": "人形机器人概念近两周持续走高 还能追吗？丨市场辩论会 - 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51MExsUzFrMDNobzE4QjM1b2VKZk5VVGJBbFFkMjctUk9LSjBQbkNTQXBILUktWFFKZFZDS0V4Y2VmQ3Q2a085YjdSbjJnTXZabnR4dw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 07:30 UTC",
+      "summary": "人形机器人概念近两周持续走高 还能追吗？丨市场辩论会 &nbsp;&nbsp; 第一财经"
+    },
+    {
+      "title": "国产能量心脏托举人形机器人出海 电池技术引领新市场 - 中华网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Pa19ZR3ctZHZIT0hNeVZhb0VjUlJsUnl6dF9OaE1ja3pvSEZMLVZ1VjBteUNGMGlxaUU2d3hUSElXZ1JBUEUwU3lzdmEyVWhTalh2ZXhjZEdOMEphemF5NGZFVlUzZngxSkpCR25qdk8?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 16:33 UTC",
+      "summary": "国产能量心脏托举人形机器人出海 电池技术引领新市场 &nbsp;&nbsp; 中华网"
+    },
+    {
+      "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVkctdUJjS3NBMUw5QUZTb1Y3Q04tNjVYV1VmSDkyR1NUZ0NlYm5SaDYxTGw2dFdhVzA1R0RERGJUd3dpRWoxdS16Z2ZSRkFRRnBaX0ZBOVpHSGg3Smg5bg?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 03:50 UTC",
+      "summary": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 &nbsp;&nbsp; 东方财富"
+    },
+    {
+      "title": "盘前大消息，事关人形机器人 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb1YtamwzbGFsLWVwNDBfZmtnRVVVc3RKM0lLajM3OGM2RzVLQWhETFdNdXNoU2hvSVgtOVM5c1MtY3NtUWdCdXBmXzA0WFhkYUhxU004MGlMeDJjWVAyR1QtWnlqWVZXSE5mX0VJNmJPdHV1YWxvM25iTGJjS25pMEJkYlB1aGp3Rl9QTA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:33 UTC",
+      "summary": "盘前大消息，事关人形机器人 &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "2026版国家人形机器人产业标准体系建设指南出炉 - 大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaTkI5SnU0Z1M2bkxtTnQ2YnZoN2ZNOWlSRi11elFzbnRQdmxoOHFUNThrcWl0Sk41eDVZVHpnREFTUkduTlVtUS1sWGZhNUVfZEFnS3poUQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 00:59 UTC",
+      "summary": "2026版国家人形机器人产业标准体系建设指南出炉 &nbsp;&nbsp; 大河财立方"
+    },
+    {
+      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 通信世界网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Zem1rdGVTdVI0bjhWN0RkaWJBa3llMjZWQ0k0a1BoVXpMQndNVXdZQlQ5TkJFaEM2OUQ0ZzlaNVFhOG4tWHdES2N6RVM4ODhpSWp2bW1WN1NwZE5vSjh6X193TmhfYVVJVWg5WnRuTEJCQXNq?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:15 UTC",
+      "summary": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 &nbsp;&nbsp; 通信世界网"
+    },
+    {
+      "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaHg4VnF4ZElEaWpWalk5RW9qaXVNUExTX1Ffc0ZnMG5IQ0s3STI3THdCZVdZTnNyMEJUTkU1cF9ib005YVpHWDIwOEk2dVQ2TFpkZ1Zsb0tEUlFqNHB0VWFVWVpBQm80?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:45 UTC",
+      "summary": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 &nbsp;&nbsp; 中国新闻网"
+    },
+    {
+      "title": "人形机器人第三季度出货超1.6万台 全年出货超3.8万台 - 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xbEowY08za0JUY1ZpRW9ZcnVZOGxOdUFXQjlKSW5PdFdLT2Q0b1RXdThLVm5mY3pNQnB5LWdWbThJRUYyeW9EYnJrM0txTUliNzVSMVlJdDdhOGMzQXlZOEZn?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 23:56 UTC",
+      "summary": "人形机器人第三季度出货超1.6万台 全年出货超3.8万台 &nbsp;&nbsp; 观点网"
+    },
+    {
+      "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》_国内经济_财经 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HNmdfeTc2dkFfRGlMOHNDZUhtbW9FckNsTGU0LWZIQzBsRjRFR05wTTY0bDA2czlVd1NqX1dIeVFOb1ZObEFNM2thc0ZYTXVzd1FXNVhvQzhQRmN4ejBFYQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 02:11 UTC",
+      "summary": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》_国内经济_财经 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "工业和信息化部等九部门正式对外发布《国家人形机器人产业标准体系建设指南（2026版）》 中国基金报 - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByWGxRdnVuVGhNSjdBLVdUeHRCSzdQSjRTdTRlUEhWVi1EVW1NRWZadVJ3dGlfOFBaWm54bEVhMk1YcGlXckpWcjNvbUxUaDlTRUVzQTVKVWRNQnVpallNSHFmWXZ6enhoc1dyQnBhdjJaclJfOW5JYVhB?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:57 UTC",
+      "summary": "工业和信息化部等九部门正式对外发布《国家人形机器人产业标准体系建设指南（2026版）》 中国基金报 &nbsp;&nbsp; 中国基金报"
+    },
+    {
+      "title": "推动人形机器人早日走下展台走上工位 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ReWtNTmhhbzFfbnB1Q0xqWlhFTm9MejFjR3pLMjdOeXlFSGdUT1hwSURwQU9neV9wSkk1YzdIb1AyVTJ2ZGF2M1BSdjVmNFNkTTNEa2tISFhfc05PRGc?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 14:31 UTC",
+      "summary": "推动人形机器人早日走下展台走上工位 &nbsp;&nbsp; 京报网"
+    },
+    {
+      "title": "人形机器人概念走强，*ST宝馨2连板 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWptd3dYaURSd0IyY1ZfbGhRVGE5alJPUFZtTlhPWTRSbFh4cWVKT1RCcVJsSVdaNUY3M1dyMDg4VmwxcWpfV0oxVzh4alBnLTljT05iSmw2REhKVzJXUGtpV3RFNEswekxXb2huTVFhWU1URy1FUVVEalJIMUFTcFlBRGFJZlhxbTdwZQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 03:23 UTC",
+      "summary": "人形机器人概念走强，*ST宝馨2连板 &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "松井股份12月17日回应人形机器人话题：已为亚马逊Astro等机器人提供涂层方案_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVG5xWlgyUmJxRWhrYUs3MEZwRlZNaGFna1RzN01Cc3kyZ0c3eG1pU0RQV0s2TFJfZENwU0VYR0lsRzhWNkJEWjEyelh5T1lyNGZUOTNCN3d4RjRWM3BQOFh3?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 23:03 UTC",
+      "summary": "松井股份12月17日回应人形机器人话题：已为亚马逊Astro等机器人提供涂层方案_公司新闻 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "人形机器人概念，2股直线拉板 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHd5SFdoS1NybGM4QkJzNUpLRW9wa2hqa1JLeGdhNGJvZnEwVzBzVk1kTTg5cWxQb2U4V1k5X194QXpFUC05QS1lamdKVDJLYTJ5T1lqekdxdFpTNzQxMkZ1S3ZEVlkzYVNoUjc5UGNhcFRVblFaZUZ4ODhHcUpTWmlOZi1OMDBrMFlUOA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 02:07 UTC",
+      "summary": "人形机器人概念，2股直线拉板 &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "豪能股份12月17日回应人形机器人话题：机器人减速器前三季度收入增737%_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIV25CYXJzN1ZoVTZSdWgzZGxVZFh3T2ZrdmExeF8zakhOWDVFZUkwSTRGMzM1eDdWQzJXY0owQzVDMHliLUV1TXFEZktWZmJGbFQ3bXh0aXlRXzZwYkdWend3?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 23:02 UTC",
+      "summary": "豪能股份12月17日回应人形机器人话题：机器人减速器前三季度收入增737%_公司新闻 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "人形机器人+AI智能硬件概念爆炒！两只2连板“牛股”紧急澄清 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmNnSDJoV3VxZHNfNW9QSTV1ZFZsY1VBa0o1ZlJfX0kySXgxZmt1RkxmaEpUMnYtcDZIRmRvdldMdjVsSHBkR3BtckhudlJBeXFoaHdxOW1lbExGWEZfRnpBRzZ2cDl5V013bXBrWG03ZGVhVHhEYWxkVmlDMkxJNU02eFpYRFZFUExnMQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 14:55 UTC",
+      "summary": "人形机器人+AI智能硬件概念爆炒！两只2连板“牛股”紧急澄清 &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "优必选CFO张钜：人形机器人定价锚转向交付与现金流 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yb1dsQ0V3ekM0SGVvOGlRM0lrdG5XZ3dYblFFRVg2QzRwd2oxTk5EeXR5ZC1Jd0w5TUEydGs3LXhaWjVUU3VSZldTOFlvYmFOb3QzY2hzWG9sR2RvZkVYTUxNMA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 11:03 UTC",
+      "summary": "优必选CFO张钜：人形机器人定价锚转向交付与现金流 &nbsp;&nbsp; 东方财富"
+    },
+    {
+      "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uV0tUdU45Tm05cFZjbUs4WGtIV2VvSk9uZXp6SmZLWkZkZWdqeHp2S3VvY1doR2JRbGI2c0JzdS1zT1ZRQzZwX20xOWgwdUhKM08zdHZiN2Z5UUNwOG1YXw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:53 UTC",
+      "summary": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系 &nbsp;&nbsp; ThePaper.cn"
+    },
+    {
+      "title": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系 - 财联社电报",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9GT0U4aHQ1dU5qT3QxcU5sT3FmMkk2UFhLbWc0bjBJTWJMcGx4enJPZlNzVGVCbG1ObzFfZGRnbWRpY0VuVWc?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 09:00 UTC",
+      "summary": "九部门：到2028年建成系统科学、协调配套的人形机器人产业标准体系 &nbsp;&nbsp; 财联社电报"
+    },
+    {
+      "title": "云深处人形机器人护航大雪人 赋能冰城文旅智慧升级 - 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51UDNGOWtiaXhrMnF3VUVwdkc0a242RUdMVlBJSHhGYjIycnExMlJnTjktYUNSR2tTWmpTQkY5VlFMeTB5WVk1RGxOY3IxRGJzVERraldQbGl3SGRHNkRFT0R5bU5BbzlC?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 10:19 UTC",
+      "summary": "云深处人形机器人护航大雪人 赋能冰城文旅智慧升级 &nbsp;&nbsp; 紫牛新闻"
+    },
+    {
+      "title": "2连板鸣志电器：机器人（含人形机器人）业务对公司2026年度经营业绩不构成重大影响 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PbXh1a3lYd2lsbkpOMXRPOS1EQUVCdXRxT3YxbVI2Ri0xUWFLb3k4cjhkVk9GbFR4X2tNYlBBQ0VRMS1jS04ycGJ3LW1vRnlzbnZwVndibmdSVm9RQ2Q1UTNn?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 12:55 UTC",
+      "summary": "2连板鸣志电器：机器人（含人形机器人）业务对公司2026年度经营业绩不构成重大影响 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "人形机器人板块持续活跃 电力板块走弱 | 板块牛熊榜 - 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wV2l4VURaMG80TVExTzRWX1lvb2pCYkJiMWNzUWVmNUdOeHJyWjV6VnNvYWg1dnJhejNrYWpwcEpGTk1PQ0wzMklxRlRYY2VKNEVkMQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 21:00 UTC",
+      "summary": "人形机器人板块持续活跃 电力板块走弱 | 板块牛熊榜 &nbsp;&nbsp; 第一财经"
+    },
+    {
+      "title": "个股异动 | 人形机器人概念股维宏股份午后涨停 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EUEc0cFlobWNWRTFOV015c01OYkxLWVNnNXBWcjhzaWIyTDBaNnF1T3hWcnc3N2djVDJrVkwtZDBhRWlDQkRWWkNSYmR6VFVGaGNHRHRDXzFoSnMyb3N4cw?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 05:51 UTC",
+      "summary": "个股异动 | 人形机器人概念股维宏股份午后涨停 &nbsp;&nbsp; 东方财富"
+    },
+    {
+      "title": "鸣志电器(603728.SH)：机器人（含人形机器人）相关应用领域业务营收占比约9%_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpTllqOFFVaXMyVXdCdkpHMnR0c0JxVnNDc21IVEVFMGxlYXlzOHktLXR3OXJBcmtpOS1DMlk4M1FHeE1FM096QnYxLXR4c0d2SXZYblJ6M0Z6M0VxbW82Q213?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 12:51 UTC",
+      "summary": "鸣志电器(603728.SH)：机器人（含人形机器人）相关应用领域业务营收占比约9%_公司新闻 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "半导体、消费电子板块走强，人形机器人持续活跃，医疗设备板块局部拉升；千亿半导体龙头瑞芯微中国基金报 - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiaFNWV0RKM0RmT1NraHJtNDNieTk4VkoxV1YxVnRJbDNRYmhwSzhET1ZpRmZqZ3U5N3psTV9yUENxcG4wUjBScGJ3S1BuOFUyMERyN1VaMkFLSUpJRGpVXzNSeWdHMTBlZjlfak1TYXF4SjNvUVBOMlhn?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 02:31 UTC",
+      "summary": "半导体、消费电子板块走强，人形机器人持续活跃，医疗设备板块局部拉升；千亿半导体龙头瑞芯微中国基金报 &nbsp;&nbsp; 中国基金报"
+    },
+    {
+      "title": "停产多款车型力挺自动驾驶与人形机器人，马斯克押注特斯拉未来 - 人工智能",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mSXNoc1FOYXhNSGc3MHVsbmlfUlVEMXBTWk1kaEp6YXdpN05sS2wwWVhQdXdGdHlQeUp3MUQ0dDc5elQ1Um9BRkxKRGpXZWtpVXc?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 00:06 UTC",
+      "summary": "停产多款车型力挺自动驾驶与人形机器人，马斯克押注特斯拉未来 &nbsp;&nbsp; 人工智能"
+    },
+    {
+      "title": "Optimus被曝明年上岗清洁，Cybercab 人形机器人应用场景再拓展；OpenAI正式发布Skydiv - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRDNDdjZuaFVQT1VfdjNhMlZLVXM2UlhiTnp0WnhLNlE2blQyOXcwNFFxRzZtR08yNEdxTzE2SExsR2xUcjdDdjRPSnI2MEk2UmVCYWluNzZiUVdhZEVBaktNRFhnNVBhc1lYQnZnTXNfVzg0aUtEVE5KZXVtRi1ISjVsRms4bV9SdzZ1MQ?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 02:18 UTC",
+      "summary": "Optimus被曝明年上岗清洁，Cybercab 人形机器人应用场景再拓展；OpenAI正式发布Skydiv &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "A股超2700股上涨！量子科技、人形机器人板块领涨 - huacheng.gz-cmc.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZElGVGZGSzJXMWlwQzA5UDRLRWw0ZTBiWjRkTG5YblVYWnJ6a1dBemNsSkVoWXUxQ1pSalZxT3ZDZ01QSDNhVkJtNWVPeUNTZnVELTQzeUZDaUtPYzR5WWRWN0xKWDdudURZV1Bjdm4xdmw2OVBWdl9iejhZQm1fOHBETklSQUk0akE?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 11:44 UTC",
+      "summary": "A股超2700股上涨！量子科技、人形机器人板块领涨 &nbsp;&nbsp; huacheng.gz-cmc.com"
+    },
+    {
+      "title": "马斯克亲自认证！特斯拉人形机器人明年上岗，专职清洁Cybercab - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRQmVLWGEwbHNiNmJUU1liZDZuTTBlZE41cVB5alJSQmpET285WjladERrSkcxQ3lJUUpPbWx3eTdjcWdjSFp0dTJpMmlBUlJzZDkwVlRfVWhZUmllV3NLRUxqQ2VuVTJVYkQ1ZW04NFlmakN2VjI4TFBJR3NSMTA?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 12:18 UTC",
+      "summary": "马斯克亲自认证！特斯拉人形机器人明年上岗，专职清洁Cybercab &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "A股收评：沪指震荡收跌0.17%，消费电子、量子科技、人形机器人板块表现活跃 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FLU9MY3FMd1ZEU01JYjF4LXl5M1hNVHJwVGtQQkxlZlFVME56dEw0THlTSVRFckEwQlF1dHJEWUM4d1BjZE01d3BIQ1ZGdTF0VEhORFNLRFR2WjZTMFE?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 07:06 UTC",
+      "summary": "A股收评：沪指震荡收跌0.17%，消费电子、量子科技、人形机器人板块表现活跃 &nbsp;&nbsp; 同花顺财经"
+    },
+    {
+      "title": "12月17日秦安股份涨停：人形机器人，消费电子概念，新能源车概念热股_个股掘金 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2b3A1cWRxRnl0cVFIaGltYVNPQXhHbXJudTFnelczeGRtdHN2Z0l3VklQcEhha0lHaU9WN292YktyMGRwNHdNQnhuWXNIZmNBVV8xS3ZGSHlWX1lneDNBdzln?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 08:45 UTC",
+      "summary": "12月17日秦安股份涨停：人形机器人，消费电子概念，新能源车概念热股_个股掘金 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "12月17日北特科技涨停：一带一路，人形机器人，汽车热管理概念热股_个股掘金 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xVjlNclNFRlluNU85UkxoV1NqaW1pQnpIMTJzRHVmYXR5T2J5TFRPRThMVUpXUWZGcTNWcGFwTlRzZS1xS1k4ejE0UjM1RzVjdDF4WjlpS2ZIUVB5bUc3cTlB?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 08:45 UTC",
+      "summary": "12月17日北特科技涨停：一带一路，人形机器人，汽车热管理概念热股_个股掘金 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "工信部等九部门：制定人形机器人产业标准体系结构 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFM5dmROOWVTY1ZCbm1UOUxpYWhfeWRjUFhBdFdMZFNBVGQ1M2hpMno1MzE0Vk45ekNTLWVhZ2ZGQThSQVFVSU9Cb1Z6LWZIUE9JYUxVbmNHM0JSeFZvU0ZoaG9kWllncTMxaDY4eXVIeXFzQ3B1elZMcG9lZFMwRGFnSHk0aWVmMk4zV2Z4RmQzM1MtU2EzV2dJSG44VE1tdDNtTlVCUzZIREVIMFRFa3VDbVpabHM?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 01:02 UTC",
+      "summary": "工信部等九部门：制定人形机器人产业标准体系结构 &nbsp;&nbsp; 富途牛牛"
+    },
+    {
+      "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxEYzZMMVlIMGQza3JxMHhXNERWTE9jT3Q1TlYwSjhFZTF2bGRlUGRjX2xpUU5kRVdaWmtlRi1wSFNvSzhUVHAtOGdNSFFOcFNUbW83SW5VU19saS05NXhwRmhlenpUdDdGMG5FTlNFRFI4SnU0QTJJbW9FNDhRc2RySFh6czNPYTlkSHR2dW5vdmRmRF83Rk0tdy1KS2FiUE5kbVA3Y3ZBeDZH?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-18 00:57 UTC",
+      "summary": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 &nbsp;&nbsp; 富途牛牛"
+    },
+    {
+      "title": "快讯：指数午后震荡 人形机器人概念再度拉升 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WTlFGZWIyaWZXY05nRjBkeEJwRlk0MmhJVE44OWVBd1hZaXFPZDN4ajJCTG1nUEpkX1NIaHAwanFQenZDbURUcVQ1SUEySE9BQndUajJKR09wdjhNU0hLdFp4X3d4XzFMM2FoSVpQZ0VMUWU2amRN?oc=5",
+      "source": "Google News: 人形机器人",
+      "published": "2026-12-17 06:00 UTC",
+      "summary": "快讯：指数午后震荡 人形机器人概念再度拉升 &nbsp;&nbsp; 新浪财经"
+    },
+    {
+      "title": "灵心巧手发布具身智能体DexRUA_7x24快讯_新浪财经 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PLW9ZOXdCSzlrVHVqc2hGZXdVX0pXUy1KV2dkNTNndkFpYnc3ckliN3M5eVNNS29sck5sTE00TkJSa09ZanJSYUpXWmRkYWc?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 01:15 UTC",
+      "summary": "灵心巧手发布具身智能体DexRUA_7x24快讯_新浪财经 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "大模型上新+具身智能放量！物理AI多股涨停 2027成落地元年？ - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qZ2QtX2lGbTk2dWxIOHN5eFBZQ3V0X25SREdEdGNrM3h4aDZ1OFpjLWl6a2p6dVJpRnA0b2xMcEV4bUstWUhOMjJTTU1rdWFSVU9qalIwUkYxOG1OY19oZ0ZvT0M4VTVmU2FFUnBkdktIQm9NMmNPY2NhNnJUZw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 12:30 UTC",
+      "summary": "大模型上新+具身智能放量！物理AI多股涨停 2027成落地元年？ &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "DeepSeek首投95后！97年博士创办具身智能公司 红杉、逐际动力也入股 - 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZWUyMlRGRk9pUWpLZ0kyWHZPZ0VoRktfVF9xNzhkTWJCeVNTQXRDNGROZDhnS1lRX0l6aWFPU2ZrcXFnRGltaGlMNlYtU3IwRi1QVmczbVQ?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 01:29 UTC",
+      "summary": "DeepSeek首投95后！97年博士创办具身智能公司 红杉、逐际动力也入股 &nbsp;&nbsp; 驱动之家"
+    },
+    {
+      "title": "具身智能之思：技术的价值在人的边界之外 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MNlBJNVFfSmplckh1RVlnSHdqbmg0b0NUdTFiTDNLdmZSZnozWGVGQTd1OVdrSFVxOW0yN3YtZXQ3VXJtQjVfOFBMT2VpeUJmbnhqaE4wUUEyWjBVZVBOUV9R?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 03:17 UTC",
+      "summary": "具身智能之思：技术的价值在人的边界之外 &nbsp;&nbsp; 财新"
+    },
+    {
+      "title": "具身智能圈“狼来了”，OpenAI、DeepSeek等大模型集体入局，做大脑的公司最危险？ - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbS1VQ2tYWlQ4S0pNbVcyVjVyNF85cmV1am1lSW9VZDI2TGkwRU9xWDJBM1dlNFdadmJIQUVYUzVmYjJWWGNpd2RnOHJUbGNSZlVsTi0waklOU29CdG5hQk9tZGlqbE1qbDRJN1lDWERjclZXMTV0ODhIV1ktWjBCeGtWRDktX0VZ?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 08:46 UTC",
+      "summary": "具身智能圈“狼来了”，OpenAI、DeepSeek等大模型集体入局，做大脑的公司最危险？ &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "DeepSeek加码具身智能布局，理格万物获投资 - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nWmppZ1BGM1hncmdBZW1xbWl0SWVEN2E3ZzBwOGlsdHFsYk9FSGZUdXV1eDYxZE83NjEzWVVQYl9TV1hBUU1Da3hDcE9ySmRzX18tQmpKc3o?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 11:37 UTC",
+      "summary": "DeepSeek加码具身智能布局，理格万物获投资 &nbsp;&nbsp; Jiemian.com"
+    },
+    {
+      "title": "具身智能行业进入冷静期，企业如何自处？专访正行创新CEO姚颂：控制开销、加快落地 - 每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BRVlpMldVbExXYi15Sk1FeXYySnFkZXhzRnlCSlNBSFVXRVU0RWlsWV91TnN5Qy1GdFo5djFuLUMwWDNBRi15RjFJVGRkSXBDOWd1UERuSVI3eFJ3eTdyS2oyREFTZw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 16:11 UTC",
+      "summary": "具身智能行业进入冷静期，企业如何自处？专访正行创新CEO姚颂：控制开销、加快落地 &nbsp;&nbsp; 每日经济新闻"
+    },
+    {
+      "title": "机器人训练的数据从哪里来？拆解具身智能的第一视角采集链路 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uX2VYbXMtVXhMeDhCU0hXUWhNYk5SQnJLODRqc0FHT191N0p5Z3FEQWd0WHZ2VG1oaXNuUTQ4YkltUE0yMXhKMFlxTDRHcFlfeWhjNExkU1JNTko5OUE?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 06:22 UTC",
+      "summary": "机器人训练的数据从哪里来？拆解具身智能的第一视角采集链路 &nbsp;&nbsp; CSDN"
+    },
+    {
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人 - 电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rallfRUVSalJVVGp0TWFmZFM2WjRJMGVPazdmTmhsalMzTENTaE9sYjYtMG0zQzRQaTVEdExiQnZvQi1aS2ZXXzVmTlNDNUk1Z1Iw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 08:19 UTC",
+      "summary": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人 &nbsp;&nbsp; 电子工程专辑EE Times China"
+    },
+    {
+      "title": "物理世界没有“撤回键”——具身智能安全的前沿挑战 - 信息化观察网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JNTI2MGcxWFo1YW1IYmRQalRrNmRmdFRzRFE2MDMwR2J3RldDMDBmWWNfZU9DQi11UjFyc2xONFF3RER4dkdmenJkMnNiRU5vd3lWQmZnZkZrMEJ1SDMwNw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 01:01 UTC",
+      "summary": "物理世界没有“撤回键”——具身智能安全的前沿挑战 &nbsp;&nbsp; 信息化观察网"
+    },
+    {
+      "title": "索辰科技12月17日回应具身智能话题：聚焦物理AI与合成数据中心建设_公司新闻 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yQVh4bjdoWGRJYWNJM2FzVEV4VU52UW1lMW1SMFh1cEtMdXlmcUo5akVrbDNhT1ZrX2NnSl9ubE5EWllTWlJoUFZmLThCS0s3ZjU5akJXRExMeE1PNWtiVFRn?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 23:04 UTC",
+      "summary": "索辰科技12月17日回应具身智能话题：聚焦物理AI与合成数据中心建设_公司新闻 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "2026四川省具身智能与机器人学术与产业大会在蓉开幕 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yTzRaWlJaZmxKWl9iaHdKcGFNREhvcXVIajl5UmZ4c2pOODZyX2lvRnVmWnhUczcybmt4SkxZQ1VTT1pTQUdXdUo4bExCY1dqekJuVnlpNjd3UGJUSkxaNUd3OGwwdk1JLTI4NWhXWXZKa3h1RFk3OFpDaS0wdkU?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 02:43 UTC",
+      "summary": "2026四川省具身智能与机器人学术与产业大会在蓉开幕 &nbsp;&nbsp; 新浪网"
+    },
+    {
+      "title": "贵安机器人关节量产，具身智能链群成形 - 见道网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nS0dBSUJhRXBfMmdDa0tWM29PZmR0YURVdWZYaHQtLTB6Um9lQ1lzZHFBekNCN1dUUFMtTGtWeHFLT0JkaWFyN3gwMHNhUWFGdGdwNA?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 02:27 UTC",
+      "summary": "贵安机器人关节量产，具身智能链群成形 &nbsp;&nbsp; 见道网"
+    },
+    {
+      "title": "具身智能，该躺平了 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52NnNzQTJPR0lVR2ltbWh4eWpiZ09WdjFfcVdKcmV3LU5GdGNVeFgwUzdGZ0p6eEozMm1kRlU2ZHRfbk5sVGxfZktBYTlMU1NiU3Rnay1vQ0lfZ25vU0tsZDFnZ0tTRndSWE5Damt4UTA?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 10:04 UTC",
+      "summary": "具身智能，该躺平了 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "突破50项左右核心技术，山东发力具身智能产业创新_山东新闻 - 大众网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12RWZONTZ4dXNFNFZKQm1SUGU1SEM4RmdydEwwNHRsb1pDMml1ZmR4SXNQNks5VFF2V1ZOeEJxWjZudTBONlNVNTBlMHhJZm5QSjFxRmdHUnhhWGlrUHdvNjY3MVdLbjNO?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 10:01 UTC",
+      "summary": "突破50项左右核心技术，山东发力具身智能产业创新_山东新闻 &nbsp;&nbsp; 大众网"
+    },
+    {
+      "title": "豆包大模型上车端侧，具身智能SUV来了 - 大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZRl8xQ0IxLVBuczVrbUZEckJyeVV1SmZSNnhjZ0MwTFNlTFpyVmY0NFk3dW11eHR4aFZkOTFSWndNSmpGVjgtcWhLNTlJeXNnUERnQUkwRQ?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 08:48 UTC",
+      "summary": "豆包大模型上车端侧，具身智能SUV来了 &nbsp;&nbsp; 大河财立方"
+    },
+    {
+      "title": "博实结(301608.SZ)：具身智能相关业务尚未产生收入_公司新闻_财经 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yUFVhRkhwSnRGWm1RN3UxMmJxeXZ3eUVuelhxSkVHWWJKa2pNV19jRXRPN21xRF9UcWU5VUFTa0hLemdEMXJ5QkZBcGhtb215THdFZGt6cG9tYy0tdk5wdg?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 13:57 UTC",
+      "summary": "博实结(301608.SZ)：具身智能相关业务尚未产生收入_公司新闻_财经 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "DeepSeek入股具身智能公司理格万物 - 国际金融报",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aSV85dVVKU3dPaUxZR1pueGZBZTZ4RWt4WHE4SGNyZlNpVVBKR2ZwUkktV21naWhWT2tQZWZFMWVnWWVUb3VlX0NrWXRaSUxQNzJkXzNDUVJSZS1yQXZRZUpmbw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 06:18 UTC",
+      "summary": "DeepSeek入股具身智能公司理格万物 &nbsp;&nbsp; 国际金融报"
+    },
+    {
+      "title": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了 - 新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Qd1I1eU1za1d0VEtQZUpDNGVRSnZacjJQUFBPTG5QanpsSWhSUmdzZ1dlUk9iSkRkSFB5aVZzNkRqNFEtMmdHbXdoZTRYcFdzalJBWEFEajU5ekRmYXBiaGNwVE43YU1ndk9QSVNnc1Ixbm5leDRKc29n?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 23:09 UTC",
+      "summary": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了 &nbsp;&nbsp; 新浪新闻"
+    },
+    {
+      "title": "湖南未来产业投资联盟成立 产学研用深度联动赋能湖南具身智能产业 - 新湖南",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80aU1mby1pMmtBWDN1MjFLUFBmdl9CZGNhUEtUQXVzd19BNXljV0Myb3I3V3hucGF3UDhfSmVXeUM4N2xQOWJCOTliNWRtNVBDWDdDQmF6Zkl0T3dNOXEw?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 02:59 UTC",
+      "summary": "湖南未来产业投资联盟成立 产学研用深度联动赋能湖南具身智能产业 &nbsp;&nbsp; 新湖南"
+    },
+    {
+      "title": "智身科技区域总部落子广棠科创城，天河具身智能产业点燃新引擎 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ1NpY2V4NF9HekdraU1wMU9NcllDWkJBMDJCaDM4dVRoRGNTVURBT0VidlFNa3I4UGFXaDhrR2xoeFkycHFIWHYzSjlUSjJLRGsyUzc0ODd6am9OMTdlUFRKUFA3QjRfMWg2MWR4VFRoYVkwVGg3alV0OHFORkQwN2dOTkN6Zll1ZERmTg?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 05:03 UTC",
+      "summary": "智身科技区域总部落子广棠科创城，天河具身智能产业点燃新引擎 &nbsp;&nbsp; 21财经"
+    },
+    {
+      "title": "从工程机械到具身智能，湖南如何赢得未来“主场”？｜00后新闻主播昭霖 - 华声在线",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xVXBHQnlLWnhaRnlNbjlTLTZCMVJKbTVXUGNSMzFZMWE5TjNuUDR6WFRsMTRwMEZfTHBpdmp0VWZ3WWhCbk5jOXlfQnRRT05kU2d3NS1kaW5jNWgxYkFV?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 13:45 UTC",
+      "summary": "从工程机械到具身智能，湖南如何赢得未来“主场”？｜00后新闻主播昭霖 &nbsp;&nbsp; 华声在线"
+    },
+    {
+      "title": "新时达荣获高工金球奖，以核心部件技术突破助力具身智能量产破局- 科技快讯 - 智电网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95d2ZaT2F0NS1DUzYzMExrR0Y1VXRfN3VhdjZKc003TUVFd0tiVHFOZjh0QTlQbW9PdGtVaHl3MGJ1ZkdPc24tRlZ0NzdhcGFwZEp2cVVBQzk?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-18 02:43 UTC",
+      "summary": "新时达荣获高工金球奖，以核心部件技术突破助力具身智能量产破局- 科技快讯 &nbsp;&nbsp; 智电网"
+    },
+    {
+      "title": "投资人熊伟铭：2027市场告别“AI狂热”，具身智能投资热潮或已结束 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zclNhNldpdU5kdkx6VmdmMEUyek5TcHdNLUxKT0NnLTVnVDlUMXBjYjhIVWdKNFk1anlNVHRyV1NBQk1LdHhmdk5SZjk4QkxxTXlrTVpn?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 23:05 UTC",
+      "summary": "投资人熊伟铭：2027市场告别“AI狂热”，具身智能投资热潮或已结束 &nbsp;&nbsp; QQ News"
+    },
+    {
+      "title": "DeepSeek投资具身智能公司理格万物，创始人曾任逐际动力基础模型负责人 - 动点科技",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQjF6UnlPTHNxZWVSQWlZOUpmV3BfaE1RaXRKY0hpWk5OQXF4ME16LW1aY2R1N2QxUVEyMzlwYjBRMWJPUlM4SFdBdW10MGtPRl9HZGdLamRDaHZ3Q0cwUEJwWEdpVnFBSFhObUNUOVE5Mld2ekhoaFRkRWk5YTQ?oc=5",
+      "source": "Google News: 具身智能",
+      "published": "2026-12-17 06:18 UTC",
+      "summary": "DeepSeek投资具身智能公司理格万物，创始人曾任逐际动力基础模型负责人 &nbsp;&nbsp; 动点科技"
+    },
+    {
+      "title": "‍具身大模型成为本届展会的技术主线，2027上海国际智能机器人产业展 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pdHptTzV3SldrZ3J5LXlZX0lpUjUxV3NFUGNWY3lDaVFLMmR6ckZzdllJZFVGWG03bW1USG9ybV9RVVVMaWxaUmdYRlZJN2xEbDBwSkNTUFpnN01wc2lac1ZFS05nVFozd09Oc1N6Ti1KQQ?oc=5",
+      "source": "Google News: 具身大模型",
+      "published": "2026-12-17 07:31 UTC",
+      "summary": "‍具身大模型成为本届展会的技术主线，2027上海国际智能机器人产业展 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "π1 王者归来，具身大模型又行了？-yeeyi - yeeyi",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UzluS1NPajAzekozOHJGeEloTWVqOGhuVEhFQjdXd1Z1N0haX2V4UDJLYnQxbjl1VXJGT1o2VWpubmM2aGhCenBKNS1FOEZHNkphaDR3?oc=5",
+      "source": "Google News: 具身大模型",
+      "published": "2026-12-17 21:18 UTC",
+      "summary": "π1 王者归来，具身大模型又行了？-yeeyi &nbsp;&nbsp; yeeyi"
+    },
+    {
+      "title": "逐际动力的150亿估值，压在241台机器人上 - 中华网财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ibGFGWkY0M21CRDY0eGV1LTJoQmRwQWZOZ1pubXNLejkteXFOUEY5c2RLUk9xRHRyTWpPTDdXYi05enBfT21lVWQxd3RDQkRFQnY5NnloV2FocEtlclBTTnlWLXRzNFlZcU0xY3BB?oc=5",
+      "source": "Google News: 银河通用开普勒逐际星动",
+      "published": "2026-12-17 02:19 UTC",
+      "summary": "逐际动力的150亿估值，压在241台机器人上 &nbsp;&nbsp; 中华网财经"
+    },
+    {
+      "title": "开普勒机器人接入OpenAI GPT-6.3 Astra 具身智能能力实现较大提升 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqY0ZYbHN6bkE3c2NfZ1lOc3RNLVozNmxjbkZYSVlCSnhCQnBJVzM0Zm5wZ3NFY2VnSTByS0lYUm52M1pFX3ZucVVydw?oc=5",
+      "source": "Google News: 银河通用开普勒逐际星动",
+      "published": "2026-12-17 06:13 UTC",
+      "summary": "开普勒机器人接入OpenAI GPT-6.3 Astra 具身智能能力实现较大提升 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "快手被罚没4.17亿元；自变量机器人发布XRZero-G1｜未来商业早参 - https://www.mrjjxw.com/",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15dGdXYkNacHVRUFVuVmtINm9WaFVfY3VMMjVHRk5aWUlzNFBQX3ZfekxrUGRrVU84bzRhVUlKYnpPb2VFR3FxU3RJc29peFNuakJQOE5zWE45Ul8xYS1hZGlPTG1Gdw?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-12-17 22:30 UTC",
+      "summary": "快手被罚没4.17亿元；自变量机器人发布XRZero-G1｜未来商业早参 &nbsp;&nbsp; https://www.mrjjxw.com/"
+    },
+    {
+      "title": "自变量机器人推出XRZero-G1，人类示范一次采集可供多款机器人学习 - 动点科技",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OX3UxbDJyWncyUUlPbzhkSEZQQXJsSnBuOV9vTXNQV3BiQXJmdlp0WENIb1Uydno1YUVmaHcxYlU1NHlmNWZOcVNYdUV3SlA5dnV1c2E2ZGMwdnpPc21yVXA5dVlVeTN3a3hsWmU0cnFOUGJuVmVtaEhBMDZ0czg?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-12-17 06:18 UTC",
+      "summary": "自变量机器人推出XRZero-G1，人类示范一次采集可供多款机器人学习 &nbsp;&nbsp; 动点科技"
+    },
+    {
+      "title": "自变量机器人发布XRZero-G1 八项全身移动任务平均成功率63.75% - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SYUhkZHp6VW9iUkhnWU1UMVRvUVJRdDd3dVJZNHpJaUdxUUc1VVh2Tk5GRGpQb0dPaFZqZGIyNUt6eFRwc2EzVHh3b0w?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-12-17 02:32 UTC",
+      "summary": "自变量机器人发布XRZero-G1 八项全身移动任务平均成功率63.75% &nbsp;&nbsp; 凤凰网"
+    },
+    {
+      "title": "自变量机器人正式发布XRZero-G1 - 腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UjdJT0tnaXdPU3NEOEdPQ2Y1Vnk5ZGF1QlVrLWJxS1JfMWJqY01HQUJZaXkzM0dnWmhWNmRYcnBUWmVkZGo2STI0VlFZeFdjZGU3d19B?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-12-17 02:31 UTC",
+      "summary": "自变量机器人正式发布XRZero-G1 &nbsp;&nbsp; 腾讯新闻"
+    },
+    {
+      "title": "自变量机器人正式发布XRZero-G1_7x24快讯_新浪财经 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jWVkyd2xHeThhQV9YY3Yxdy0ycUEzZXdtRmlzd1BmbEZRaWJPZ1ZBU3l6RGhLNVhUSjkwT0dPalJKSmNoejRUbDVWNA?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-12-17 02:25 UTC",
+      "summary": "自变量机器人正式发布XRZero-G1_7x24快讯_新浪财经 &nbsp;&nbsp; 手机新浪网"
+    },
+    {
+      "title": "自变量机器人正式发布XRZero-G1 - 币界网",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mSUNkdlp6NmdRY1VmeERZSk1lT1BvZEN4SWFTVzVUOXFJb1ppN1lmQ09jTkRyd25kdnF4cGNrTEVZUUtKMjVFQVBGV0t0TGds?oc=5",
+      "source": "Google News: 自变量穿山甲小鹏机器人",
+      "published": "2026-12-17 04:35 UTC",
+      "summary": "自变量机器人正式发布XRZero-G1 &nbsp;&nbsp; 币界网"
+    },
+    {
+      "title": "埃斯顿（002747）12月17日主力资金净卖出6650.05万元 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOE9BdEhEOWhDOWNSLWFfT3lhWkxxWllPSzNRZXN5aVhoZjRDQmRhaXhNV05Ga2NrSlhlMmtQbzVzT3AzRlBkY0xNV0pody1JNnZLUnJZUEl0NXdZZFpsSmVHNFZUSkFjSTRiUGhlY2xxa2dLRjBPNTVoOGJpWHZFSENpeU0wNlJl?oc=5",
+      "source": "Google News: 新松埃斯顿节卡越疆遨博",
+      "published": "2026-12-18 01:20 UTC",
+      "summary": "埃斯顿（002747）12月17日主力资金净卖出6650.05万元 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "温情暖桑榆！东瓜山社区养老服务站开展冬至主题活动 - 华声在线",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DMzhTRDRnTEt0Z0N3Z3d2OHRDdkkySnBZalYyZmtlSnF3NDROX1JhYmdsbTNlc2RLRlo2Y1JXMTdnQ29ZYnpscF95WmxDSlhKSmY1S3ZSQ2treGctdnZ4Ul9Nbw?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-12-17 09:27 UTC",
+      "summary": "温情暖桑榆！东瓜山社区养老服务站开展冬至主题活动 &nbsp;&nbsp; 华声在线"
+    },
+    {
+      "title": "西城明年将新增千张家庭养老床位 #媒体原创 北京日报客户端记者从西城区两会上了解到，西城区明年将新增不少于1000张家庭养老床位，同步配备毫米波雷达等智能监测设备，让老年人居家养老、居家享老更有品质、更有安全保障。关于居家养老服务，西城还有哪些 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHhOSUtqQ3hfTWFWZ1RDdVBmbmhOUFJfYmZwblFBeGhfX1FZQXlENTRYTWY5d1NJSmg4Uy1TZVNIOHFwdkVJc1hNVWJRdllpWnFOeU1zd3VDbVFIbUhYLXA3VFlSRlRDWUhFZWYtNGJmUHo2OElQS180NW9mVVBQcXdxUDJzZDVC?oc=5",
+      "source": "Google News: 居家养老社区养老",
+      "published": "2026-12-17 10:31 UTC",
+      "summary": "西城明年将新增千张家庭养老床位 #媒体原创 北京日报客户端记者从西城区两会上了解到，西城区明年将新增不少于1000张家庭养老床位，同步配备毫米波雷达等智能监测设备，让老年人居家养老、居家享老更有品质、更有安全保障。关于居家养老服务，西城还有哪些 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "关于废止〈关于建立企业职工养老保险缴费年限津贴的通知〉和〈关于我市事业单位参加工伤保险有关问题的通知〉2个规范性文件的通知》政策解读 - 深圳政府在线",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtSm9Wa2dTd2s3bndQeHdLWk1YLWxsNWotNnRlN21XWTBncHpCbGtnUnozOHk2eFNObWF6TWJURVM0WnpUU05MSUFhejRRN2RWX3p0Ukt2RXAtT1o1UkdwNU9Qa3J4R05mUGc?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-12-17 04:52 UTC",
+      "summary": "关于废止〈关于建立企业职工养老保险缴费年限津贴的通知〉和〈关于我市事业单位参加工伤保险有关问题的通知〉2个规范性文件的通知》政策解读 &nbsp;&nbsp; 深圳政府在线"
+    },
+    {
+      "title": "请注意，2026年度镇江市城乡居民基本养老保险缴费即将截止 - 金山网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81ZmFndFdQUWNmUmJBcVVMa1RyYVBLXzBOelZKSGVBTC1mSG01dndaNUJhVXBYWjFuTlVmUUFEUTNTdi1YYzUwa3Z2ZU9UZm84Q3VsYjRTcEctdw?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-12-17 09:02 UTC",
+      "summary": "请注意，2026年度镇江市城乡居民基本养老保险缴费即将截止 &nbsp;&nbsp; 金山网"
+    },
+    {
+      "title": "2026年度城乡居民养老保险缴费流程 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGhDbzlUMmVWbzFIcWpMaEdaZUNQOG5iUW9LQmRPLXVGaDZuc3FoWW1yT1h3UXdIdEY5NG5Kbm9UdjJOYzdFanFzUThCaUJWemxWbmdEaUc5WkR5end2Y002Q1RsTXFRTVUxYUlqWTJQOTF6MTFaRG56MXQyeTRRYWhsMXFScTdn?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-12-18 03:00 UTC",
+      "summary": "2026年度城乡居民养老保险缴费流程 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "泉州泉港南埔镇：多措并举推进医保及长护险参保缴费工作 - 中国网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTkVNajVGV1p0MDZMR2M5MTNmNWVTcUthUlpXUW9xXzQwT3FsemY1NzQ0M2pmTTQ0VGpZa01ZdkZJNEdpOXktakFVMUpEVE5pbkpHS2xwRDdRVjNtMnNoUnRzUko?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-12-17 08:08 UTC",
+      "summary": "泉州泉港南埔镇：多措并举推进医保及长护险参保缴费工作 &nbsp;&nbsp; 中国网"
+    },
+    {
+      "title": "长护险机构十年暴增十倍：青岛踩刹车、杭州猛放量，真正的分水岭出现了 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVS1JaXJ5X0NjNFZoNHBCUGJYOEZGT05uY3g2emF5a24xWHhDUU5CbEtjMzhPblRYdGoxLVNlUVVqaWlNcU1MOWpSWUpFSGFLR21talFCUlVQOTNLTVduV2tIUGR1U05ZYlpGOXZfanphcGp1ZnNDbmJpQ3pMQXZwMjFRM002Zm1kNVV0OA?oc=5",
+      "source": "Google News: 养老保险长护险",
+      "published": "2026-12-17 16:43 UTC",
+      "summary": "长护险机构十年暴增十倍：青岛踩刹车、杭州猛放量，真正的分水岭出现了 &nbsp;&nbsp; Sohu"
+    },
+    {
+      "title": "适老化托底、智能化赋能，铁旅融合发展撬动服务消费新增长 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zRTE1ZVNUV1ZUMk1PR2xZZk4zX2RaTllYbUdFSk40OVoxczkwLVA0alM2YTMyZWh0ekJsVk53ZUxBdEgyRTNzR1BYMUlKU3VKMTNiMDczekRUUTFQTUhHUUpvcXlqMTZIU2YxT0MyNmM?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-17 11:45 UTC",
+      "summary": "适老化托底、智能化赋能，铁旅融合发展撬动服务消费新增长 &nbsp;&nbsp; 中国科技网"
+    },
+    {
+      "title": "标普：若不限制老龄化开支 中国巴西等政府债务或飙升 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QYml4Y0VNT0pZa0xhTXFVNUxIelp4Y3RwUTlzWEtmWkcyUXNnT1ROcmFpVWpKelFPV29SblgtSy1faUNnblZyT1dvVkVZbnhjWS1PNmpuRk1mV0ZIQTg4cklQVDJOVm9HZ3huQ3BoMA?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-18 03:14 UTC",
+      "summary": "标普：若不限制老龄化开支 中国巴西等政府债务或飙升 &nbsp;&nbsp; 联合早报"
+    },
+    {
+      "title": "中国支付清算协会倡议提升支付服务适老化水平 - 移动支付网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjdPSkJqSFNzQ0JvMDNxMTYyOEJHZHBWZmtESXIzT3RmMndlX1dnR0RmUHU4ZXAwdjl0MDBmUUx2cVhoQzl5ZDUwWDdaNW1GSmtRUm1oWWJ0UzNDWElBaGhRYw?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-18 03:36 UTC",
+      "summary": "中国支付清算协会倡议提升支付服务适老化水平 &nbsp;&nbsp; 移动支付网"
+    },
+    {
+      "title": "老年癌症幸存者社会参与与抑郁症状：跨国际老龄化队列的协调多队列及时间方向研究 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4WEdhRG9KUVdDeThySmJGTmZqT29MTGJPd2xheUxjbWtaVTEzNWZVTXRXVlN6YTEyeVJWQXdvbkJ2azBkTVRtaGRTZ2NwMHFkNHhobHQ1a0xDR1FIdzNkZ2llekNheWZ1eTlYZ1Bn?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-18 00:08 UTC",
+      "summary": "老年癌症幸存者社会参与与抑郁症状：跨国际老龄化队列的协调多队列及时间方向研究 &nbsp;&nbsp; 生物通"
+    },
+    {
+      "title": "人保财险安顺分公司推进适老化服务提质增效 - https://www.gzastv.cn/",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtQ3l0RXljWXlxOFh5UG9LeU8yVVBRQUItbWRUd01EUnc5bzNKczdYNWFzb2owNXhkdzFGT0pXd21FRFB0YTBybDBkM21COUoxTVFrbkhDckhtYkZ0?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-17 06:11 UTC",
+      "summary": "人保财险安顺分公司推进适老化服务提质增效 &nbsp;&nbsp; https://www.gzastv.cn/"
+    },
+    {
+      "title": "中国支付清算协会：运用AI技术提升支付适老化水平 - 移动支付网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lNDk0WDBiM1R3OUlFbFBGWkVyR2xaVnJxUVUtbVNCeTE5cXFlM1V0dVM1RW1fSmotTmxwWVZwRk8xSG5ranF3OV9RQTdERG1mS29ZbFFmU3VIUWo4RnF2SkF5OA?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-18 02:23 UTC",
+      "summary": "中国支付清算协会：运用AI技术提升支付适老化水平 &nbsp;&nbsp; 移动支付网"
+    },
+    {
+      "title": "身心干预对老龄化人群脑结构与功能改变的系统综述：结构性与功能性神经影像证据 - 生物通",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oR0J1cWQzMEN3V2J4QmxXZ2VjWl9peXdYcFZULUJUQTNzZERUVFdhZFdfUXNkRGNzZmRIaVhFUkxQWUxubXA2QmNQWnpSRnE1YkZuMXNsZEVkVjh4aVI5X2I4bGZhMlV2d1N2SUpn?oc=5",
+      "source": "Google News: 银发经济老龄化适老化",
+      "published": "2026-12-18 00:06 UTC",
+      "summary": "身心干预对老龄化人群脑结构与功能改变的系统综述：结构性与功能性神经影像证据 &nbsp;&nbsp; 生物通"
+    },
+    {
+      "title": "九江宇成家政服务有限公司未履行承诺 浔阳区商务局介入后退费 - 凤凰网江西",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4yaDhMbV85Sm9kZElQODZVNkpEeVJIaUlFalZHNzVuZ2NDQ0JLY2NONFhVdmFUd1RwbWFZaVhBWUxLNXlZSXZMa2dn?oc=5",
+      "source": "Google News: 家政服务行业",
+      "published": "2026-12-17 06:58 UTC",
+      "summary": "九江宇成家政服务有限公司未履行承诺 浔阳区商务局介入后退费 &nbsp;&nbsp; 凤凰网江西"
+    },
+    {
+      "title": "上海：加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ueDhlaXdrWUtNOHAxT2cwZFBlMnNWVmM0NDRLWTNoMjVXQ1h0UWk4enNFTUVQZEExZVF2RmFDdmU4Ri05ZFZJOTFWQ3R5cndXZHYwT2VtRTNCVHZEcjlxVFBB?oc=5",
+      "source": "Google News: 养老机器人家政机器人",
+      "published": "2026-12-17 05:48 UTC",
+      "summary": "上海：加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用 &nbsp;&nbsp; 证券之星"
+    },
+    {
+      "title": "China shows off new humanoid war robot with surprising moves (Video) - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQS14eExvb0EyUksyYUN6RERHVG81b1g1cnBtQ0ZLd1RzMlhhOHRYOU9WMkwtOE1TSU5mWjZ6bEdvclI2RjZpblMwYVZPYUJfcUNyMGJzSHJ1cjN4VHdCNmJ5SVktaERDbDJWRGV2enFzenFvQy13ak8tNWV2ZkhwTHBxdEg2OVhDbWxybnhuZw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 15:47 UTC",
+      "summary": "China shows off new humanoid war robot with surprising moves (Video) &nbsp;&nbsp; New York Post"
+    },
+    {
+      "title": "China Debuts Armored Humanoid War Robot. Battlefield Use Is Years Away. - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORVcySG9ZRUFyQjBPNjlpQ3BSTUFYUnFMaHBkVmhsNFc0ekE1QjM4VHk0eTVibnZMN0E5VXhlaEtvVHJqUHNxUXBIcWNnMlNOYlFiZ3MyQlAxQlNJRFQ1RC13eXEwTzlRQk1hUXpmQ1NiV3g5d2kzdWpFM2sxcTBKWkZES2w5dGhMb2F0RzZvVFZkbHVD?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 19:35 UTC",
+      "summary": "China Debuts Armored Humanoid War Robot. Battlefield Use Is Years Away. &nbsp;&nbsp; Yahoo"
+    },
+    {
+      "title": "Agility Stock Soars on a $9 Billion Case for Humanoid Robots - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0QwbUFobUNnNWJqeEQtYWdVYjBieU1KY01XRUQ0V2w0STlPWjBDTjA4TmlQeFFlMURTUEhxMTBROG0wLWlkcDMwSm5TUlh5WnJ3SUJET0U4eTRUdUh1Q0pBYVZnVksxM3lFbTJDMk1mamZ4Y3NzS2NSc3pGZkJDTDlUZVQwX0FyaDY5NWdYZzhhRmM2OEtCQg?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 19:19 UTC",
+      "summary": "Agility Stock Soars on a $9 Billion Case for Humanoid Robots &nbsp;&nbsp; Barron's"
+    },
+    {
+      "title": "What a 96% Success Rate Doesn’t Tell You About Humanoid Robots - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16aEVvb1dQMmFkTV9DQXdfMFNrNThJdl9mSVZHS2lDSExsdnJubW9mVTNlNS1SY0NvMlZVbDlseWhWMUJXelUwaEN5V3MtSFlxMHBoSDJzZERLay1pOVNXT0RRMVVhNkhDT21DMVBXV2l6dUNm?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 19:14 UTC",
+      "summary": "What a 96% Success Rate Doesn’t Tell You About Humanoid Robots &nbsp;&nbsp; Unite.AI"
+    },
+    {
+      "title": "China Deepens Grip On Humanoid Robot Supply Chain - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VbnF2X2R0emU2ZDljYUY2dERNN25tbVZoczVfdDhFTUthc1RqOG0wOE1PSUY5alA3Z201ZGNqelJ3eWkxZGtrNkpvemJXSHhmOTFtNmpUNzdvQ2NtaWVvWkl5NEd6YzZBeWtsX3c3bjJEdFRv?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 11:40 UTC",
+      "summary": "China Deepens Grip On Humanoid Robot Supply Chain &nbsp;&nbsp; Businesskorea"
+    },
+    {
+      "title": "60 GHz Wireless Link Lets Humanoid Robot Offload AI Workloads - Assembly Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUQ0bm5mMV9qZGVLWGlSM0RPczNoMzhZcy1QUEJ5bmJxbnNSbmQ1MVg3ZDJxNFhHNmdpMnVQeG04ajFONFJDeFRYdkpJdlgtQl9IZ2lnLUFFZ0U0ejJfWXlNU3NCSmRsRThEYkxMaVgwVlBZcEhMYTVRTlhVNF9VdWpFcm9xOGZJUUw3RDAxVjB0RTBBRV9KRVBWajJrWVI3SWNBb0d2YzY?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 12:00 UTC",
+      "summary": "60 GHz Wireless Link Lets Humanoid Robot Offload AI Workloads &nbsp;&nbsp; Assembly Magazine"
+    },
+    {
+      "title": "Former Nvidia engineer launches humanoid robotics venture after leaving company - The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNekVCWEQ4U3V2LVpNTTllQnNqWGZuQmhNRmVHMjFidm1pdkZyMU00NU5PTzZJXzRjblgwcFduYzV6YTBSRmtnTG55LVBhazFNY3N5QXlMMkV4MHF1b2RFXzRIWmVmZ1FyQkhqdmVvdlkzcVROMGQ0TWU4Z0FUNl9pY0NpeGhzMUtwTzlwTnh4R1Fuemp1WVBTaUJpajhsRjZ1THZ4VTY5UEFJb3dRNVFFX3FHREttWVY3bkFSbHh3S1dIQlpLSE1IOFFZYw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 22:19 UTC",
+      "summary": "Former Nvidia engineer launches humanoid robotics venture after leaving company &nbsp;&nbsp; The American Bazaar"
+    },
+    {
+      "title": "Interview: Humanoid robot hands face a manufacturing test as production scales - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNTU0bTVmRW5Dc2g4OEJzeE9vYkg3RTN1Wi1waF94TTcyN29YZG1neVFVeUtYV2lRNzBiRkN0MHo2UWRSUURwYXlZR2stQ044a0J1U2ZVN2paeVZ5V0lqelFoZVhPWGpZSWtPXy04SVU2ZEF0SzdTa3dxMC1MN2VrRHJnazluT1hQWVFubzVUVjg0eUdEaVpBakNmSTd4Nk9FcDBrWWFkbTk4RDlRbkM0eWwxODhlVHpGZldCN24zQk9wUQ?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 18:14 UTC",
+      "summary": "Interview: Humanoid robot hands face a manufacturing test as production scales &nbsp;&nbsp; Robotics & Automation News"
+    },
+    {
+      "title": "Why XPENG Is Bringing Humanoid Robots Into Its Own Car Showrooms - Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDhTLXBIU2FWeDFzMm9nbWlqZVlNOHBQQkpYVEdETGRmckJGbGNhLUR4UGlEeVp2ZnQwVW9MY0Npb2NoRHo1alZuVXhha0dGSTBkVzJieTliUnE5UjBxODRYYUlydjc3TzBTbkw5SkNwXzVaOXl0eHdLR3o0Z2JDRUFHMXotSW9JSFJVOEhzUWJUVE95RVBSWVRlMWV0QW9kUXpLTENaRm1MMUpFNkdqTHo5QXBfQ2FzcmxDZkVhNWZhd0tr?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 03:29 UTC",
+      "summary": "Why XPENG Is Bringing Humanoid Robots Into Its Own Car Showrooms &nbsp;&nbsp; Gasgoo"
+    },
+    {
+      "title": "Nine Chinese Ministries Issue Humanoid Robot Standards Blueprint, Targeting 100 Key Standards and 200 Enterprises by 2028 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42U1VUX3pacUllQ1Z2QlFzaHI0VzQtNXB3aUE3X1k5dHluTGdJQy04bFpPRmdPcDk2NnFSY3dPOENSbWdtbWxtS1BGUlJhdGJsRncyQUR6ckliaEtMRHA4VDJIZHRpLXhYdndaU0xQN0xEcmd6TFE?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-18 02:25 UTC",
+      "summary": "Nine Chinese Ministries Issue Humanoid Robot Standards Blueprint, Targeting 100 Key Standards and 200 Enterprises by 2028 &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Humanoid robots in the automotive industry - Roland Berger",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVNQbDlOcDg5OTMxTVdLc09zNWFydzNCZm13b05ybVdMbTJram1BM0R6RWtKc0REY2FUNk42NmpsV1pJeXVzbDFyUzBwbEh3cUgybHBpYXh0QmZvOVU5clh5UFZnNXZVeDZYRUpiUE5yOEp6c19aRVNsSFVEQ1J4RkdwVWV0djhOSFFjYkFYTEJrUTBB?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 07:07 UTC",
+      "summary": "Humanoid robots in the automotive industry &nbsp;&nbsp; Roland Berger"
+    },
+    {
+      "title": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVVhiU3RuN25ueVVtSmQwQ0o1R3pYTWZadXdyMWUtN3d5S29lSWlQbnZ2SFBFZGEzbVlnZ1lSbGp3bUVGRjhCUGFVN0xDWmhvcVJEQ0h2TU9namVJa24tYWx5dDBCREtOelFJN3N5NFJYOGdQeTFxUXBDTlhWZ21EcUlWS3JPUVBkZWg3V0Y0ZThEeFBkeHY4MGMyZWpSNjA?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-18 02:37 UTC",
+      "summary": "Agility Robotics (AGLT) Shares On Fire After $9B Market Opportunity &nbsp;&nbsp; Yahoo Finance"
+    },
+    {
+      "title": "A California Woman Booked a Cleaning Company to Tidy Her Home, Then a Humanoid Robot in a Tau Robotics Shirt Waved at Her Door - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNE1GN3ZrQjB4Nm5IZjV1eC1PTVJxUGxMb2N3QmJHdlVPWGVFei1EYzNqcG1seFoySjd3RlZPN0c0UGd0SzVxc3pYYnU4aFJOVU9LR3JncnZYLTJUQVR4S1pPNDhSZ1lkcmhfTUkwLWNOQlE2bFFJa0c2ZzRCYll4S2pkUUJUekRJTGp4OWxaVzVpSlh5UTY3RFdMWG5nWThadERUbWtIazFIc1U4ZTZVUUZ4QmJQNHBRXzc2UTM1bDZ0dHBPZEwzX2NJbzEyaHlfLXRnbTBlTXhEU2J0NlgzZ29sZFZKcUM2ako3TzBCWklCMVNKMVJhS29rb1NkTl9aNVZlXzRHLXBjSXNNTVl3VlgtTWcwYkItQTBRc3UzUlFub00?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 15:36 UTC",
+      "summary": "A California Woman Booked a Cleaning Company to Tidy Her Home, Then a Humanoid Robot in a Tau Robotics Shirt Waved at Her Door &nbsp;&nbsp; NewsBreak: Local News & Alerts"
+    },
+    {
+      "title": "Agility Robotics Shares Hit Record High as Humanoid Robot Orders Top $300 Million - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdS14N01wU0E2MGJZbkhEX2dHdk1KTnpvOWJhNnJBRVhYZENLVTFSaVZaQmczUjNZTG4wcG5kMU1FSVB2MHRkSDdPSU1MTFVnNmhWaC1GRHpDc0xUdlFyN2c1TVVuaVJ4bFAwUnQzbWtDelJBQnc?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 18:05 UTC",
+      "summary": "Agility Robotics Shares Hit Record High as Humanoid Robot Orders Top $300 Million &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Boston Dynamics CEO wants Atlas in factories 'before everyone else' - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXB1Znh3elc3WkVCSW4tY0xjTFJSRXVUb2hvbjFmUXpfcXpEU19UYWZ5d3c4TFp4S1lycWtvdFZYU3B1VDFEdzFZU0J6RnRMejVzMjJZRTQ3d1c5cGZHVGEzWm5nWjRDU3Vjd0NLY1Vlbk5zYk1PdUFBcjFKZWU1czhOaDhhdXRudExBRUx4d0Y?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 18:21 UTC",
+      "summary": "Boston Dynamics CEO wants Atlas in factories 'before everyone else' &nbsp;&nbsp; The Next Web"
+    },
+    {
+      "title": "China aims to establish standards for humanoid robot industry by 2028 - 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMEVzYmhSX3FaZE0yZ0lRZ0xfejJndGJRbGI1a0pUUDZ2TjJLTEh4b2xXYlZmbDllMm1hZEtDblNXMHZDdE83ZWpKRzA5MnNjRjB0YmlSWmpnU1UxQmQxTHNTRWR2WUlENFdnS1FWTGREaW5aUVU2bTlpdXlDVGpOM3MyLUh4bXJKNUFsYWdfX0pSUXFpNVBKX1E4djFHa3Ru?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-18 02:08 UTC",
+      "summary": "China aims to establish standards for humanoid robot industry by 2028 &nbsp;&nbsp; 联合早报"
+    },
+    {
+      "title": "FDM CSS Insight: China to dominate humanoid robotics - New Electronics",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3RvLWU5YW9XaUdZWlZZb3lLYWx6bGFZLWRYRmhzLWFkdDQ5S3JNUzlMT3pkU191TVpPMTVWd2I2T1Y0YjFPejg1OG5FeTRvQl80N0R3Nzl2NlE5SEdhTGlxNHltUU95eHZJdjJ3ZWNNUTRTbjVndmpfczExZ1YtWnhEaW5PSVhOSnpqMWZPenRxRWFmR2ZwZzRMYUVFZ0E?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 07:43 UTC",
+      "summary": "FDM CSS Insight: China to dominate humanoid robotics &nbsp;&nbsp; New Electronics"
+    },
+    {
+      "title": "Tesla (TSLA US) Humanoid Robot: 2027 Is About Volume, Not Statements – Read-Across to Japan Parts - Smartkarma",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxON0JrOGhxTEJyUmJ0dkFrZU9aSHU1NlZBMWtfbFYwbEVscVdkTnoxd1RwUHpyMTlRNEhoeHluU2drMzBNQUloVEloakRUc3JRU09zU3g5QkYxcFBwTzBFd2Q2cWtIeF9WWmF1YU84S21NMEZsRmtidW40TGZkOW11amhIVG54MlRvRXBBRmN0dU44VEhKLVFpLTlWTkNNdjNnMmdWemhqMG8tQWZZM1hzampnQ3BjTGJNclUyQkNNY19zMF92NVRMSThESXdLbkd0UlFnNWZKSE5UNjlDT2pNTzFXSzNwM0pCa0Mtd0dRVQ?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-18 00:45 UTC",
+      "summary": "Tesla (TSLA US) Humanoid Robot: 2027 Is About Volume, Not Statements – Read-Across to Japan Parts &nbsp;&nbsp; Smartkarma"
+    },
+    {
+      "title": "Nearly 70% of humanoid robot shipments still go to research, demonstrations, and data collection - digitimes",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW5QQ0FPVWM5dXVvU2w3R0pBTmpiYk1ZYTNkSlI4aFllTW9IZXNqYUdBZGlpN2dWZmpXdUdsRkI4UkhNeFFsaUZMRE4xOHl0bHlMNUtvOVBiaXFlT18wLTFzZURGRWJmRzVDNjV5cGJma3VQN1hhR0xOR3VQdnJSQ0NZN09qRTdlNHRCMGJOZENINmc?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 08:25 UTC",
+      "summary": "Nearly 70% of humanoid robot shipments still go to research, demonstrations, and data collection &nbsp;&nbsp; digitimes"
+    },
+    {
+      "title": "Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test, Too Slow for Production - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTNoVTRQX1RoTFZhcWxEczJVbVhZNlZ6N29iOTFEeVJzTFE0OFY0MzBtankyRTE3X1gwRERvRkU2OVk5MTBZcUVTSzc1RWlWeFZJSnAyNlhwZjBCYnVEajNrWHRKSlNHZTItLTN1SGxCaE4zdkhjSm04NHlLNmJqVWZEVkxvcXR1TUVGUWpEVmxFSlhfbUZMTHV0NlNHWWx5QkZtX0JZdFJocm5Nb3Vtc0ZrR3h0WVhSMkhkTTRwZnNOaVZUWjN5THdmSExLaGw3YnQxYVVmeVRXa1Vx?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 09:55 UTC",
+      "summary": "Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test, Too Slow for Production &nbsp;&nbsp; Tech Times"
+    },
+    {
+      "title": "Boston Dynamic's Atlas robot sorts car parts with 98% accuracy - Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM0N3T1ZVWTdJWHBPdHpsZVd5bS1iYlpmZWxfN1l0TzJpeW5ocFZSLWtxMDcxanVIaXVtY0sydm1hUm1OMlRJdl8yY3ZmQVVDelItZmoyeXNwcm5fc25sRm5NZ2VvemZ1MGpfa29GRnNDZkZzeWF4M1dEV2lyS2o3WFNhSFdZMnRoY3VZMkRqWk1Xa1E?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 09:22 UTC",
+      "summary": "Boston Dynamic's Atlas robot sorts car parts with 98% accuracy &nbsp;&nbsp; Interesting Engineering"
+    },
+    {
+      "title": "Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02aGdkVkowMkVISWJqdzNBcFdtamJyZjB3Tk1wOUVhVnQ1SG1uVndyZmo4eENjd1BRcWlUNXdvWVlxbEhQSFFSUm14QS02YTlUeDMwS1hWc3BpLVN3QVh6OGFKdGlwQjVqa3BKSXBNd1l6WlRx?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 13:46 UTC",
+      "summary": "Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test &nbsp;&nbsp; International Business Times"
+    },
+    {
+      "title": "Upbeat Technology Debuts Trina Twins at CES 2027 to Help Humanoid Robots Detect Slip Before Objects Fall - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBHS2w1dV9TNm1oc2NuSnRnVm1uTEs0ankyM0JMeUFoaGRZSEJmemhQSnh1VXljSktUdHQw?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 13:05 UTC",
+      "summary": "Upbeat Technology Debuts Trina Twins at CES 2027 to Help Humanoid Robots Detect Slip Before Objects Fall &nbsp;&nbsp; Howl.Link"
+    },
+    {
+      "title": "SpaceX Employees Watch Humanoid Robots Fight in a Cage as Silicon Valley Goes All Out for Christmas - www.techtimes.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qRUdoQU9UR3ZqWjJwN3JoMU56eGVEZlUzTTNNcHlobUlLWjAtSEs0YnZhRGFmV3FTaktmcDRMcHJXUUtRbE5jMUhLV0lEMzZISmtIV3dsaWVvUHN4a0ozMm1ma1lMSGxyb3dWaGk1cnBJdUh5RlpvWTlRQmMwbzg?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 13:11 UTC",
+      "summary": "SpaceX Employees Watch Humanoid Robots Fight in a Cage as Silicon Valley Goes All Out for Christmas &nbsp;&nbsp; www.techtimes.co.uk"
+    },
+    {
+      "title": "Analysis: China leads humanoid robot shipments, but startup failures signal a looming industry shakeout - digitimes",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzhfaXNZdkZUaDdfeHB3SHdHUzZmcjV2UUpMOFJVc0FRUFlHMnBDMHMzaUtFOUt5SzBiSnF5bnc1aGJzWWpxYlNtQW0ySUdST1NneU5IaEZqTFdhaFdESy1IbzgxZ0t1XzZIYWlOcHlBOTU1THJITG8xaHBldHZlSnpSR0VzYzdENzN3WldjZlRBc3dBNldV?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-17 02:49 UTC",
+      "summary": "Analysis: China leads humanoid robot shipments, but startup failures signal a looming industry shakeout &nbsp;&nbsp; digitimes"
+    },
+    {
+      "title": "Agility Robotics Soars 24% on Upbeat Update Touting $9 Billion Humanoid Robot Opportunity - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkRrUVVGYkQ0Szc3NnVWczNUVk9pOF9kNjVWZEZMSFN1U054RzJRT1VmdzRiM2hyY1BWcXMzdi1lQ2l5QzkwOWtxUllsaXpkTk9HRk5Zck84Y3VFQXRqU21QRWdlTEl1VWExcE9ESEhJNDZzQ3NXekZ6c0RqQ0l5YnlvdE9UaHYwLWI2clFJVGdMVjlwTXl2bmVTWXpWZ1FXMTI0VTNoajZCeF9KMHpEUDh6NmJFalU?oc=5",
+      "source": "Google News: humanoid robot",
+      "published": "2026-12-18 00:12 UTC",
+      "summary": "Agility Robotics Soars 24% on Upbeat Update Touting $9 Billion Humanoid Robot Opportunity &nbsp;&nbsp; TIKR.com"
+    },
+    {
+      "title": "World models and the rise of physical AI for industry - IBM Research",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0ZKbDFLVUJ4dXpHYlhJbV84aXhINFlpMi1RYmxGakhzX3FpcUp6VUFBc0owQUU5OXl1M3ZnaS1UajdSc0psRGh0UkhEZTJjVFp5dl80TjlTcnVDUjVzR19jakdPLWhKVU45azB3eXRqeTFTdUdLNld1d3B2bXM3TXZIOXFWNW02ZHU0?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 13:00 UTC",
+      "summary": "World models and the rise of physical AI for industry &nbsp;&nbsp; IBM Research"
+    },
+    {
+      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOVhkWndzTGdKQTBCVUV4akI5VkNHYzhwMUFsTlJnN2ZnUXg0RFlvUHQ1Nno1M0hOdW9CR3FBTWR0VTRmX1o2QVdmWFpvenlmVTNTMXVISkh0a1JEeEJpOXIwMndZSXo5cEJTQV9JVE9hMkc0cnJyUjlmc3lmam0wcWFzV2h3SVpBeW5sLW9Rc1JSRm8yWC00RVd2N0VEaEJsTDVPcUFQMnkxRTJvQW56U2VpUXZXN3RWdW9vdDJ6VVl2ZXRDLU5xT2dpZlM?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 02:53 UTC",
+      "summary": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems &nbsp;&nbsp; Forbes"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 23:48 UTC",
+      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence &nbsp;&nbsp; Robotics Tomorrow"
+    },
+    {
+      "title": "Faraday Future Is Selling Its EV Business To Focus On 'Physical AI' - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd09uRDQ3RGVNODFHcFM2RXUxelZEM2tUM2lrdDBQMmdiSmhwOTIwMUZjRHd0aWhsSFprNlc2dkl2cVdibXVEbHNLdU1McTloZDdSc3VKLWpvODFRRVBSVnRkbHd5OEhhYklDa0dsZ3NFUnVlNFZTVEN4RzlqOVVlS25OVXRFSFdvOENaMjFhU01DR1J1QUtQTk9lTWJsUkZX?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 20:17 UTC",
+      "summary": "Faraday Future Is Selling Its EV Business To Focus On 'Physical AI' &nbsp;&nbsp; Engadget"
+    },
+    {
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORzVldDNuOU9HRGROSmp1MWNHZEQxMVFLRDFMVFdpUy1ZUmtIR3FibjZMWDdseHpxbEFwUk9BOFRlR1NEV0tCRzY4VXQyeVVVSmZQc21tbC1XNE9xZndNdncyTTRlMnNPZ25SN21EWXFqbW40Y01jMTBFT1VycVhLd05saDU3c2dqYXc?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 20:05 UTC",
+      "summary": "Intel’s VP of robotics on how physical AI can move from demos to deployments &nbsp;&nbsp; The Robot Report"
+    },
+    {
+      "title": "Practical approaches to physical AI manufacturers can take right now - Smart Industry",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWloZ1FlV3ZER1hxVWU2dkZvZXBTVnFOV3VydDB5MGV3R2EyRTRzMEpOOS1DNUZidGU1Z3lLdUtFTFU0U1FreUlPSEJzeW93ZUFLcHlGZENha2s0RVcyb1pidm15Y2dZeXFkdURUb0hESkV2NGxKVDFsTFc2eDg0c2EzbmxXOUQwQWNsdzdKVm1WSlhCSHNHVHRvS3BLVmVNdVJtTm9OM2lpdXBBUjB0bThCN09oaWFCX29rTzJ4THRReDdXRUV6SG5aTWxCTThoa2F4MHlwUHduN3JfcVM1LUVBLWRIUFduTlhSeXZBZVZNQXNwU3c?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 12:01 UTC",
+      "summary": "Practical approaches to physical AI manufacturers can take right now &nbsp;&nbsp; Smart Industry"
+    },
+    {
+      "title": "Synapticon Focuses on North America – Driving Growth in Physical AI through US-Based Manager and Production Capabilities - Roastbrief US",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOGVhUmFVNjlGdzI4dE84WUNDcGQ4QVB5Z3hKLTJrRG5ad3dicExEb2JXam1SVWR3el8xVk1UQ1NkRWUwZnROMWZrNUdicml2c1F0YXZoMlNvMlRpRVRrYng0SzBJOVEzOTZOclpUaE54MzNnR25aZFp3RDJlQ014bmg5bVlOdThKNUFTTGRmX21JX3ljZ080MjhUNzk0Ui05NUc2YU9rTjFxQ0hfR0ZQWGd2Y2JIVlp2cThpVEJKcGMwVWkza1d3TURWd1htOWF3TnM2NE43VFc?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 16:59 UTC",
+      "summary": "Synapticon Focuses on North America – Driving Growth in Physical AI through US-Based Manager and Production Capabilities &nbsp;&nbsp; Roastbrief US"
+    },
+    {
+      "title": "SNU and LG Electronics Plan Physical AI Joint Research Center - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjh2TlBieHdjWE9mejFzZW9PZUE2RUlxMnlla2tIYmNhYUVjcl9GV0t4Q3hqaHBzZm1mUlRDdFl5M05ZTEgzWE9uQ3RUS3FtNWRkVDdXMlIzZnplUFhZQmRUV2pMZWJRZVJpQVk2ZzZ3RFRuRXFRR1pKUEw2Ti1qeU9YWlFqRE1Kd29r?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 02:10 UTC",
+      "summary": "SNU and LG Electronics Plan Physical AI Joint Research Center &nbsp;&nbsp; Unite.AI"
+    },
+    {
+      "title": "Physical AI’s Next Challenge Is Learning How to Fail Safely - VMblog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT3FLbFdYSkRxczkzR2I4ZEk5MTVjZnF3ODIwRDRGcWdpYUpCdGdSb0NrWnJRWldJa1Z6OGpaWTk1bXRyRFh4LVhTandzejFRT29TcEh2aFEycVpadmtoQTVYNEdhYkxmVDBfeFFnaWtfOTNsMVF0Q3F5N25KWUtkR0JiMnNFNWJFOVBkV1RRVQ?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 13:21 UTC",
+      "summary": "Physical AI’s Next Challenge Is Learning How to Fail Safely &nbsp;&nbsp; VMblog"
+    },
+    {
+      "title": "DeepX to Discuss Commercializing Physical AI with AWS, Ericsson at CES 2027 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1faTZoNjJkWFE0LWlMdk1aUjdlM2xndUFGUHBfbkRGcF93OEhPQ1BIeThLdUNyMFgyR1lCbWZ4NGJpNEtHcUtVYzR2N21EXzVLUXVJczR3VFY2QTlhZXVBUjRrd2xtN3lLWjR0XzlBQ3Y0NldoZUE?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 01:35 UTC",
+      "summary": "DeepX to Discuss Commercializing Physical AI with AWS, Ericsson at CES 2027 &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Physical AI in retail supply chains: From the dashboard to the warehouse floor - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOC1qT2xNclR3MjgzbHJqQUxKNHltV2RFNGtRMG96NEZzeGZsd1l4eGRQU3JLZHdibHBTNlFTUWk2SWttakQtUjJ0MUJwQ3BGelJCTmZkODEtYXlPbWUwRC02WllEaEZ5U1k0WXFfdzVsOVR1N3dLVEdRUXdweG93VjVjNjVKZHRFeWVxbTRjbU9PaGNIaEM5N3FSQnQ?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 08:40 UTC",
+      "summary": "Physical AI in retail supply chains: From the dashboard to the warehouse floor &nbsp;&nbsp; The Robot Report"
+    },
+    {
+      "title": "DeepSeek invests in embodied AI startup Grid Robotics - TechNode",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 06:25 UTC",
+      "summary": "DeepSeek invests in embodied AI startup Grid Robotics &nbsp;&nbsp; TechNode"
+    },
+    {
+      "title": "Spacetime Insight: Born for Physical AI, Leading the Trillion-Dollar Cross-Era Market Driven by Earth Prediction - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINGRkMEZEOHJ6VExTaW96b3FSRnVYdm1zb3N4clBXNUxTSTEtRndUMTl3VWlLMWtFclhqT1JfRWJsazFNX1d3dmhBMEhQaDEzZ0FZ?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 02:24 UTC",
+      "summary": "Spacetime Insight: Born for Physical AI, Leading the Trillion-Dollar Cross-Era Market Driven by Earth Prediction &nbsp;&nbsp; 36Kr"
+    },
+    {
+      "title": "South Korea's LG Electronics to Launch Joint 'Physical AI' Research Center with Seoul National University, Accelerating Robot Commercialization - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43TndiaVMycVg2NUlkZHktdG1JX0xsQ3U3MURVRUtESDFINm55TFBjT0NsczdibEZnX2hFYTRoMWxGMDhQYXVPYmQxQW9NR1Nsdzkyc3cteUlDR1VJY2cwVVFFWENmWUNlaW5WTkhyaExEeC1yeWc?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 01:39 UTC",
+      "summary": "South Korea's LG Electronics to Launch Joint 'Physical AI' Research Center with Seoul National University, Accelerating Robot Commercialization &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Physical AI: How to tap human know-how on the factory floor - I by IMD",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3JxQzRYaElFOHl0OF9HaVdoUjE4VDl5VUdGbDBXSC1OcVFZbnNqQl9aZnllMXNCMHRlRy1jRnNOcm5vekQyRmNUSWp3TFl2SlhNc2JtOUI1WVlhN2p0STNHRlJNaHBWWjZoa0lIa2RDNW5zeGlpQ0lNNXVSUndTTjk0ZDFNM09PdlVqUWpwdEx1aGtpbkcwN1IwNTBPZHdpMHg5RVB3VFBINVBMc0Jj?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 08:12 UTC",
+      "summary": "Physical AI: How to tap human know-how on the factory floor &nbsp;&nbsp; I by IMD"
+    },
+    {
+      "title": "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTEdYRDd2ejVoZUdwWG5Vc19lNGVHbHVFRGJaR0ZRX2wzaVp4WUtGREVjNFI2TjcweEpHNjc3VXZKeDJxbmpDR0dyai1VWkhrWU5uejJEZmlWWHc5Y0huRC05STh4LWtZcS1saUItRjVaTU9mUU9ueGswYjJaenhRTlp6Tkd5T0Y1M3BFbTJDOEgwQUFBRG00TUpLYkNmTWtxUjNTUU80eU1rQ3pnX2hHaklTcG9YUG4xVFVz?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 13:59 UTC",
+      "summary": "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI? &nbsp;&nbsp; TradingView"
+    },
+    {
+      "title": "LG, Seoul Nat'l University to jointly establish physical AI research center - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR1hBNzhUTV9aejhQeWpWVm8tX2owVlo4TEItQ0RZRjRyOGZJNk5uenJIMjUtYWtDclVxUXdabGItMGxqMzE4MVBXOTROWDdfTEsxeHlSbjFEQ09lWVczYmVhdzY2M2t0SThvMlEybVRVd2E2ajNaUlZsWV9RSl9pNk5nSlFIbnYzQUR5S2cxSDhDZUpKcWZLWE9HdkFPczEzYWtLdWFUNGNuUVBkM1BYR0ZwcVAyeWpUYUhVTWY1b1Naei1EOE9fMVNlcWxEUdIB0wFBVV95cUxOUW5weXlNZlVOeldrWEtQQWxpS2E1VDBHdUxYeFJEYndpSXcxZFVsS0t4QVhJSWQ5djVYRThzaEdDQ3JJQTk2cHBzcGZWRFN6anNzdDNZSjUxX3VNOC01T3NOMk9JeURrRW9WRVdpMTBGbGlzanlsQk1lQ0hMbWF4cHU4ZGZ6aXloLUdVX0FyRjF0a3FadmhtTWJYck9GMWowUVVEZm54OE9ueXZwSjlTeEN5Ul84NDlGRDFKeVR3VXExREJ1dm5SYUx5NTBDWXlUTy1z?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 02:14 UTC",
+      "summary": "LG, Seoul Nat'l University to jointly establish physical AI research center &nbsp;&nbsp; The Korea Times"
+    },
+    {
+      "title": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids - AiThority",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkNST2hQbnZSSzBQQ0JOWjdLWENCUXlmS1VyUGJLdGhaUTBQSGNiTWdqZHNxTEJLcGFldUJPeG1wbzM2MWN4YWN1RndLMWZuVDNmM2hsVmxsTDJHTkN3cGxFRF9OOWg5YXZva2lyRUZuT19TRjBaVXdTME5TSjFWQzZpSmV0eEVrRXRWZmpNWHVib3BEZVdMY0hfcmkzR2dtSVdfQm5rdW84bEh3aXB5Q1BYRUxLYk5aM1RXaVZ6bFE5TVRfRWNtbHFRam16eFB3TmZNOEVNQmlITjc2UjJtVzZiZUYzSlRWMHFoYjE5ZW8?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 09:47 UTC",
+      "summary": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids &nbsp;&nbsp; AiThority"
+    },
+    {
+      "title": "Inside Kristin Company’s ambitious plan to automate footwear factories with physical AI - DealStreetAsia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVdmMEZCZm1CbmwwT2h4dFlseVd2NUpINkc3VWFrVklqTDZ6dmVVUWRLb1U1RzRjTV9rZ1B2RGtSUXRfS3RJYkVfcWRKd2Mwc1VYVUhYV0U3cWN4cDJhNHRDRjNlWEZrb2FmU2ZVMUdRY1lPTThSMENmRThxYkI3QWJ1aU5HbnA1dWs1cWZVZVl2X3pRcXhfeVk3WWtieGV5ZG04MTU2WTYzekRfX2gyU2JFNDVnOGozY0V0WG5hQldDNkpHTjYtZXJxYk0wZw?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 02:06 UTC",
+      "summary": "Inside Kristin Company’s ambitious plan to automate footwear factories with physical AI &nbsp;&nbsp; DealStreetAsia"
+    },
+    {
+      "title": "Berlin start-up Yaak challenges Nvidia with smaller physical AI model - New Electronics",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0x0MTFxbnlKU2NqZkpZeW1EMGptQVU3ZXhseENUQXJWS2RwVGsySkdQdDlIdFh0bEtRaFE4S3hpMDhRaUJDbDVjcG5LTERucWdnRlBEMXEyN2steUFUUkUtR1NrSmFqYTVQcUZ3SmstSk1INXVaRnR3YzgxX1B6dHl6SzUzWjNUTkx1T0ZkVG1tT1ZnOXBDa1ZHeUpJVmlydUUtM2kzc2xlZVZmYk1SVWItZ25ydw?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 08:49 UTC",
+      "summary": "Berlin start-up Yaak challenges Nvidia with smaller physical AI model &nbsp;&nbsp; New Electronics"
+    },
+    {
+      "title": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart Region - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlZGanQ3MmlMTGN1bWJyaEVhYjRWRVJTS0hxUDA3U3ZkLVV0VG5LUTNPUnZjbDNIdXBWdUQzN2FPUkpyU1dWaU5LQUwtVkJXZHZnZmFJRzMyWENVY3p2Tkg1OGpUcU5DbWFZREFKY0RjR1h1S3ltbEU5bDJLNmdueTBoamkydi1OaDVPUVhrUURpN1djcExGREdUeGxPTW0zRDdnX1ktT0NGQzRkZFo4SXpLeWJhSThRN0Vwdk9rTXNpUQ?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 10:25 UTC",
+      "summary": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart Region &nbsp;&nbsp; AI Insider"
+    },
+    {
+      "title": "NVDA: Robotics training spend may rise 5x–10% in 12 months as physical AI advances - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNl8wM3RNZk9zZ2o4VXVWSEpNblhfOUJscWNRbVNFYVU5eXdxUXhublVEdW1DNVRzYThRU1dvQmU0cklhX0tQR0lZeE1JVjdEVEpoamgta00yQlVLeEJFVURWcVEyQnptS3lUUkZRWGtXS2UybDJ0UjEwcFdub1pkYU52ZXhJSTdSZmhlbjNfTmphZ2pZTnNMeTdpSllyT01Vcmx0aTRJWFdQekhSRVhveHVtRDdEMjU5VmFRRU9EY3FjaXI4cDQ5TG9kRERYeUxNTHFSUEtCZXl1MTUzUmgyZW9fV2d6a1hGaDVQMnBTcnpWNjdUYkFXaTRIcw?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 22:09 UTC",
+      "summary": "NVDA: Robotics training spend may rise 5x–10% in 12 months as physical AI advances &nbsp;&nbsp; TradingView"
+    },
+    {
+      "title": "Seres' robotics brand AIROB unveils first consumer product Brio as 'all-around physical AI assistant' - CnEVPost",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbmYzOHhWTENJdXlOY2Z3bzQtQ3dQRmFVWldCREh6S19RNk5LUTRMa3NQaGh5YVVyVnhHMnA4YnlNelJfYWdyRTdpUHRlUUhuUUN4YmhkS0p1cnZXUlNBZWh2MklGSHpHQ2xrLTl5MVdUeVBJR0dwM1lHT1g?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 09:33 UTC",
+      "summary": "Seres' robotics brand AIROB unveils first consumer product Brio as 'all-around physical AI assistant' &nbsp;&nbsp; CnEVPost"
+    },
+    {
+      "title": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea - BioSpectrum Asia",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPazBaTHh6NTFYN1NkRm4zVHlJUV9uQTNQUGFYZVljb0pFZ0ctSTVtUWZ6N0VTdTA3T1BNdHJBQzJSQjR1amN5bzhiMjNWcm9Za3N6LVlTMEh2clV1Y1hrZmt4N3IwMFdUSWNCU2VtRHVNcUpxZE1UUVAwZEhjV09Zckc5R1JiMUZWSkxKSzlVdUxOOUhfN0gyOWIyeGtJWWNPOW9JOUVIQXhIZkM2TTI5X1o3bUwxNHJlS3BmVjJOTEtaeXp1VG9Denc0eGpwd3lIaXEtQWVQNy16Z0gzb08yemVJOXYxZGVsalliZHpkeHdpdFpKMXI5QjlOY1k5LTV3STVV?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 07:27 UTC",
+      "summary": "XtalPi and JW Holdings announce partnership to roll out Physical AI Labs for pharma and materials discovery in South Korea &nbsp;&nbsp; BioSpectrum Asia"
+    },
+    {
+      "title": "DEEPX to discuss physical AI commercialization with global firms at CES 2027 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IYlZHZzVmUktpQmlLU0ZWVHlobFpnVU5sclRpTlRRLTU1Tl9ibDh0Q3UteE1jQklFa2tpbnhBSkY0UWt1TzE3T21PMGZPSXhlSW51b0xDTVU5b0JCMEo2SVRVWlVMOUc2dTE4aWt5UTlHWDl0NUk2Nnpn0gGOAUFVX3lxTE9rWTdlTTRtRGJFMEVDSDllb3RTTk1KUV9SRV9idDFaUTBkVXhxMWd6VlZpNlV3aHVlanhCd2VCNm5rNk1tM1BSblpqaHg1R2l3QVBBUlI5MDRwYk1XSmFPMFk1cWh0WWpaVXlzc0NhaDZwZUZpSHd1QWhUaS13azFlcnNfVGtBRTB5T3RMRXc?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 01:10 UTC",
+      "summary": "DEEPX to discuss physical AI commercialization with global firms at CES 2027 &nbsp;&nbsp; Chosunbiz"
+    },
+    {
+      "title": "NVIDIA at NewStreet Big Idea Series: physical ai gains ground By Investing.com - Investing.com Australia",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQnhUdmJTTllRWEhSQ2tGUjNrWlJPeUlYdGdWRHVyVmdKYlhvYUZsVjZRb2taWjlEVUFVZl93RXAtLVdSeDJkTVQyOGstb2xPeFRJZjZlWTN1WDVtYlRYNEFDWXpTVWpJRy01eGJsOElseU1Ea2dYNF83Q1FTbWJMR2J4X25rcjZ6VUl5UVY4R2c2VU1rWk9rb0JnclNTN3hJU1hPajVJRktuc0IyZ1YxcTcyUF9wQVZVTFE0aVdR?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 21:09 UTC",
+      "summary": "NVIDIA at NewStreet Big Idea Series: physical ai gains ground By Investing.com &nbsp;&nbsp; Investing.com Australia"
+    },
+    {
+      "title": "Hwaseung Breaks Ground on 37 Billion-Won Physical AI Demonstration Center in Gijang, Busan - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xTm81aldoVmx4TW9DWUttQzVDRFVoWDRTSzB0UzB0aUl5ZWtyaUd2Rll5akFXRGowVUhZV3JwVENDQXVpWUFxU20xU1QzQ1hCZ3c?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 00:53 UTC",
+      "summary": "Hwaseung Breaks Ground on 37 Billion-Won Physical AI Demonstration Center in Gijang, Busan &nbsp;&nbsp; 매일경제"
+    },
+    {
+      "title": "Artly Raises $8.8 Million To Scale Physical AI Platform And Robotic Barista Business - Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTlPZmdLYWJvbDl0Tkdqd3BoUmNnal9zSHl3TzR2U1IyQ2dRcE9VVnhYblU4cmZHZ2czX0dkYnJyRmVnUDBUNWhaZTFjczRSSktkc1FYUnJQWnNxaFVTeUxYdnlVSnVycmc4ZE5XNmliM0NyRkwyQXJ3YUlhV0FfMTdVOGZnVWFUd2VPYW15Vlc3ZW5vZzkxNzFFTmhtRTF2RHFDR3V3?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 19:29 UTC",
+      "summary": "Artly Raises $8.8 Million To Scale Physical AI Platform And Robotic Barista Business &nbsp;&nbsp; Pulse 2.0"
+    },
+    {
+      "title": "DeepSeek & Tech Giants Rush to Develop Embodied Brains: Why Embodied AI Companies Face Urgent Market Pressure - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GdmZ2Q1ZSR3N5QXA3NUZpQTZWZWFmS1YwZVM2Rk5FUnlEcF9acF9WR1F4YU1rVWlsczBxZ3N3c3EzbkUtUkVhNU5fQy1fTm9WcEY0?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 04:42 UTC",
+      "summary": "DeepSeek & Tech Giants Rush to Develop Embodied Brains: Why Embodied AI Companies Face Urgent Market Pressure &nbsp;&nbsp; 36Kr"
+    },
+    {
+      "title": "Mohammad Noshad’s Shyld AI Brings Physical AI to HLTH USA 2026 and Beyond - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmlnYUhkamY5X0ZHa2ZQUW1LS28xN3pseDF4aF9udDVod1dHZTU5b3drNEVXblpjWkh3OVd5SjU3d0s1ZGt5Mnlta3R6cExXdl9pMTZWVENNcjZ0XzlYTUpGbTFHMGtTcDMxWHlzNlYzdmdncDdPaEVzandhNzRjN3pNb2UyNFpPM0NvczBvZVdsWFUtRHdKNV8zU3dxQQ?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 06:47 UTC",
+      "summary": "Mohammad Noshad’s Shyld AI Brings Physical AI to HLTH USA 2026 and Beyond &nbsp;&nbsp; TechBullion"
+    },
+    {
+      "title": "LG Electronics and Seoul National University Join Forces on 'Physical AI' to Strengthen Robotics Competitiveness - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UXdtYkZlREltOUVpU2Q3NkVSdkFSTDhDdG5oS3h3aDdyT25vTFdZVk5GcTBpYTZqQks1d2dpdUMwY2cxSHk1MUNLTFREaUpUNW5wMlh1ODQ5ZE1WbGdPcWdSNnpjTGtMbVBzanJ6S1k?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 01:00 UTC",
+      "summary": "LG Electronics and Seoul National University Join Forces on 'Physical AI' to Strengthen Robotics Competitiveness &nbsp;&nbsp; 머니투데이"
+    },
+    {
+      "title": "Physical AI Theme Sweeps Greater China Stock Markets: China's Shoukai Shares Hits Fourth Straight Limit-Up, Galaxis Technology Jumps 15% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVWRfdlRpeU8xNTlhNWZjRFdZNUcydHpUZGcyY2duaFpZc0hXYnMtb21YSGExREJQSjBtcFpSMWJtRmhmYXRSNlJ5Yll3NkFVT0JBM0hlaWtsRlcwTVpma1NWdlFwS0N5My1RbVBtSFhYbmNfREE?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 06:05 UTC",
+      "summary": "Physical AI Theme Sweeps Greater China Stock Markets: China's Shoukai Shares Hits Fourth Straight Limit-Up, Galaxis Technology Jumps 15% &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "title": "Physical AI set to reshape factory automation in 2027 - New Electronics",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQblZWRnRqQlYzU2NHRThPTlgxd3VQSHVaQWhJdVZFT3RzS094dTZfYTNoOTV1VnBXeXJBbVN4T3h4T3JmbktBQ0xTLWZyR3VSR2ZOUDBaWDVNU1lieGswbjg3NEU0ZlRhTTFSN2ZobEtvQjV2SDQ5WGdvcUp4OG01eFNnSEJ6WWY5Vk9vbVRMb21WQ09lM3F1bXlCTnRNVEtTT3d5dVZ3?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 07:43 UTC",
+      "summary": "Physical AI set to reshape factory automation in 2027 &nbsp;&nbsp; New Electronics"
+    },
+    {
+      "title": "a16z Leads $30M Pre-Seed in World Mechanics to Bring Interpretability to Physical AI - AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVVlS1d2d1I4YUxUd1U5NDFjcTJtTUh2YkFIY0dQbkhGS1Z2QjkxYmd6MzVJR3FjZkVRdldXLTJsbzBRSzJSWjRlOUpyVTlNcFJqVk5lVDdHUWluMWZuNXVxVXEzVVpDQkVpNzhoVGVvejhWSGlKOS1WeFhfcjM5OHJ5bHZiLURRZklOWEhrMDZlaC1OSlpWTFpZdzVJTkVEeHNOd1NVclUzTHNOSFBVa2RiRWpnR1ItaTd1NGdR?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 09:50 UTC",
+      "summary": "a16z Leads $30M Pre-Seed in World Mechanics to Bring Interpretability to Physical AI &nbsp;&nbsp; AI Insider"
+    },
+    {
+      "title": "LG Electronics, Seoul National University Team Up on Physical AI... Put Robots to the Test in Simulated Living Spaces - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PNGJIcWljTVJPWjBwVTVhckU2S1JFTl9XdWtLQU1xVFFxeDl4QTJsSFVlMnBmczlrVkhHajZ2ZU9SeFZBRjhRWGgwVVcwY0JQNVBwaFJ2Zi0yeXdWYVpnX0FnTVN0VkVE?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-18 01:00 UTC",
+      "summary": "LG Electronics, Seoul National University Team Up on Physical AI... Put Robots to the Test in Simulated Living Spaces &nbsp;&nbsp; 아시아경제"
+    },
+    {
+      "title": "femtoAI Announces the Availability of the SPU-150 Delivering Compressed, Physical AI for Everyday Devices - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOEJVSHVPdGZ0RXRoLXJvVlp3Vmlrel9uUFRlNzJQdHlyRm5lMUhudkJZcEpWaXpYVnRXTmoyZ3prRmZ0ODlwZldNcHhDRVJHV09naW1fX0lURWJZR3l1dzQwNzJUbXduNDV0emNyMm9KWWVQNzhZTnJJTmozOEFNX2RnMlA0T0doV2dfNlhPUHVVUXFlRFZUSE55czdjc0I5bmxLX0NwOVpKSS1lOTBfVnZ3Y052TkZjVzF3YXEwbk9qVUtzb0oyZXdYQU9rSUg3QUZ0bEZaN1RpN0RMTk9SdTF6UkFTRVB1cmlUUnI4QlZmdw?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 16:00 UTC",
+      "summary": "femtoAI Announces the Availability of the SPU-150 Delivering Compressed, Physical AI for Everyday Devices &nbsp;&nbsp; PR Newswire"
+    },
+    {
+      "title": "South Korea's KT Expands AI Safety Evaluations to Agentic and Physical AI, Refining Risk Items to 592 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80YkVLX1RXeERFSmF2LV85RGdpMXQ4RUtaempnVnpvMzllbUpaNy0wTEIyUENnRU5ILVl2aUVaaklJdHJCZ2ZKb3h2OUJxcm1ZcHBjQk5tcE00VXpRT3NnbDNHeDZGeXM1Q0V2VlpJMlo1RDFRLWc?oc=5",
+      "source": "Google News: physical AI embodied",
+      "published": "2026-12-17 03:05 UTC",
+      "summary": "South Korea's KT Expands AI Safety Evaluations to Agentic and Physical AI, Refining Risk Items to 592 &nbsp;&nbsp; BigGo Finance"
+    }
+  ]
+}
